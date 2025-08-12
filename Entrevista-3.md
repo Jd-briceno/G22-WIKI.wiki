@@ -1,10 +1,10 @@
-# Entrevista 3 – Realizada por Maria Paula Almeciga
-## Estructura de la entrevista
+# Interview 3 – Conducted by Maria Paula Almeciga
+## Structure of the interview
 
-| **Fase**                                 | **Objetivo**                                               | **Preguntas clave**                                                                                                                                                                                                    | **Notas del entrevistador**                                  |
+| **Phase**                                 | **Objective**                                               | **Key Questions**                                                                                                                                                                                                    | **Interviewer's notes**                                  |
 | ---------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| **Introducción** (2 min)                 | | | |
-| **Curiosidad General** (5–7 min)         | | | |
-| **Curiosidad Focalizada** (7–10 min)     | | | |
-| **Curiosidad Confrontacional** (5–7 min) | | | |
-| **Cierre** (2 min)                       | | | |
+| **Introduction** (2 min)                 | | | |
+| **General Curiosity** (5–7 min)         | | | |
+| **Focused Curiosity** (7–10 min)     | | | |
+| **Confrontational Curiosity** (5–7 min) | | | |
+| **Closure** (2 min)                       | | | |
