@@ -11,12 +11,12 @@
 
 **Entrevistas realizadas:**
 
-[Entrevista 1 – Realizada por Juan David Briceño] ([Entrevista 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-1))
-- Entrevista 2 – Realizada por: [Rafael Bernal]
-- Entrevista 3 – Realizada por: [Maria Paula Almeciga]
-- Entrevista 4 – Realizada por: [Santiago Osorio]  
-- Entrevista 5 – Realizada por: [Carlos Peñuela]
-- Entrevista 6 – Realizada por: [Santiago Carrillo]
+- Entrevista 1 – Realizada por: Juan David Briceño ([Entrevista 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-1))
+- Entrevista 2 – Realizada por: Rafael Bernal (https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-2)
+- Entrevista 3 – Realizada por: Maria Paula Almeciga (https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-3)
+- Entrevista 4 – Realizada por: Santiago Osorio (https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-4)
+- Entrevista 5 – Realizada por: Carlos Peñuela (https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-5)
+- Entrevista 6 – Realizada por: Santiago Carrillo (https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-6)
 
 ---
 
