@@ -10,8 +10,7 @@
 ## 2. Estructura de entrevistas
 
 **Entrevistas realizadas:**
-- Entrevista 1 – Realizada por: [Juan David Briceño]
-[Entrevista 1 – Realizada por Juan David Briceño] (Entrevista 1)
+[Entrevista 1 – Realizada por Juan David Briceño] ([Entrevista 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-1))
 - Entrevista 2 – Realizada por: [Rafael Bernal]
 - Entrevista 3 – Realizada por: [Maria Paula Almeciga]
 - Entrevista 4 – Realizada por: [Santiago Osorio]  
