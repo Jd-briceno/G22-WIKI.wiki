@@ -9,17 +9,9 @@
 
 ## 2. Estructura de entrevistas
 
-### Ejemplo de formato:
-| Pregunta | Propósito |
-|----------|-----------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
 **Entrevistas realizadas:**
-- Entrevista 1 – Realizada por: [Juan David Briceño]  
+- Entrevista 1 – Realizada por: [Juan David Briceño]
+[Entrevista 1 – Realizada por Juan David Briceño] (Entrevista 1)
 - Entrevista 2 – Realizada por: [Rafael Bernal]
 - Entrevista 3 – Realizada por: [Maria Paula Almeciga]
 - Entrevista 4 – Realizada por: [Santiago Osorio]  
