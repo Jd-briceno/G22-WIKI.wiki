@@ -20,17 +20,22 @@
 
 **Entrevistas realizadas:**
 - Entrevista 1 – Realizada por: [Juan David Briceño]  
-- Entrevista 2 – Realizada por: [Nombre]
-- Entrevista 3 – Realizada por: [Nombre]
-- Entrevista 4 – Realizada por: [Nombre]  
-- Entrevista 5 – Realizada por: [Nombre]
-- Entrevista 6 – Realizada por: [Nombre]
+- Entrevista 2 – Realizada por: [Rafael Bernal]
+- Entrevista 3 – Realizada por: [Maria Paula Almeciga]
+- Entrevista 4 – Realizada por: [Santiago Osorio]  
+- Entrevista 5 – Realizada por: [Carlos Peñuela]
+- Entrevista 6 – Realizada por: [Santiago Carrillo]
 
 ---
 
 ## 3. Resumen de entrevistas (Audio máx. 5 min)
 
-- **Audio resumen (máx. 5 min):** [Enlace al archivo]  
+- **Audio resumen entrevista 1 (máx. 5 min):** [Enlace al archivo]
+- **Audio resumen entrevista 2 (máx. 5 min):** [Enlace al archivo]
+- **Audio resumen entrevista 3 (máx. 5 min):** [Enlace al archivo]
+- **Audio resumen entrevista 4 (máx. 5 min):** [Enlace al archivo]
+- **Audio resumen entrevista 5 (máx. 5 min):** [Enlace al archivo]
+- **Audio resumen entrevista 6 (máx. 5 min):** [Enlace al archivo]  
 - **Entrevista completa 1:** [Enlace]  
 - **Entrevista completa 2:** [Enlace]  
 - …  
@@ -38,16 +43,17 @@
 ---
 
 ## 4. Situaciones identificadas (What – How – Why)
-> Mínimo 4 situaciones por entrevista.
 
 | Situación | What (Qué pasó) | How (Cómo pasó) | Why (Por qué pasó) |
 |-----------|-----------------|-----------------|--------------------|
 | Ejemplo: Usuario no logra… | No pudo… | Se quedó atascado en… | Porque la interfaz… |
-
+| | |
+| | |
+| | |
+| | |
 ---
 
 ## 5. Journey Maps (mínimo 2)
-> Basados en las entrevistas, incluir imágenes, fotos o bocetos.
 
 **Journey Map 1**
 ![Imagen Journey Map 1](ruta/imagen1.png)
@@ -58,7 +64,6 @@
 ---
 
 ## 6. Proceso de Brainstorming y soluciones
-> Describir el proceso de lluvia de ideas y cómo se llegó a las soluciones.
 
 **Proceso:**
 - [Técnicas utilizadas: e.g., Crazy 8’s, SCAMPER, etc.]
