@@ -33,18 +33,18 @@
 
 ---
 
-## 4. Situaciones identificadas (What – How – Why)
+## 4. Identified situations (What – How – Why)
 
-| Situación | What (Qué pasó) | How (Cómo pasó) | Why (Por qué pasó) |
+| Situation| What | How | Why |
 |-----------|-----------------|-----------------|--------------------|
-| Ejemplo: Usuario no logra… | No pudo… | Se quedó atascado en… | Porque la interfaz… |
+| Example: User unable to... | He couldn't... | He got stuck in... | Because the interface... |
 | | |
 | | |
 | | |
 | | |
 ---
 
-## 5. Journey Maps (mínimo 2)
+## 5. Journey Maps (At least 2)
 
 **Journey Map 1**
 ![Imagen Journey Map 1](ruta/imagen1.png)
@@ -54,24 +54,24 @@
 
 ---
 
-## 6. Proceso de Brainstorming y soluciones
+## 6. Brainstorming process and solutions
 
-**Proceso:**
-- [Técnicas utilizadas: e.g., Crazy 8’s, SCAMPER, etc.]
-- [Cantidad de ideas generadas]
-- [Criterios de selección]
+**Process:**
+- [Techniques used: e.g., Crazy 8’s, SCAMPER, etc.]
+- [Number of ideas generated]
+- [Selection criteria]
 
-**Soluciones seleccionadas:**
-1. [Solución 1: descripción breve]
-2. [Solución 2: descripción breve]
+**Selected solutions:**
+1. [Solution 1: brief description]
+2. [Solution 2: brief description]
 
 ---
 
-## 7. Video del prototipo y descripción
-> Debe mostrar el blueprint o prototipo. Todos los miembros deben participar.
+## 7. Video of the prototype and description
+> You must show the blueprint or prototype. All members must participate.
 
-- **Video del prototipo:** [Enlace al video]
-- **Descripción:**  
-  [Breve descripción de la funcionalidad y cómo responde a las situaciones detectadas.]
+- **Video of the prototype:** [Link to the video]
+- **Description:**  
+  [Brief description of the functionality and how it responds to detected situations.]
 
 ---
