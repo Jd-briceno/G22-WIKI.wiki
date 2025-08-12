@@ -38,10 +38,14 @@
 | Situation| What | How | Why | Who |
 |-----------|-----------------|-----------------|--------------------|--------------------|
 | Example: User unable to... | He couldn't... | He got stuck in... | Because the interface... | Who does that... |
-| | |
-| | |
-| | |
-| | |
+
+-  Insights Interview 1:  ([Interview 1 Insights](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-1-Insights))
+-  Insights Interview 2:  ([Interview 2 Insights](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-2-Insights))
+-  Insights Interview 3:  ([Interview 3 Insights](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-3-Insights))
+-  Insights Interview 4:  ([Interview 4 Insights](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-4-Insights))
+-  Insights Interview 5:  ([Interview 5 Insights](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-5-Insights))
+-  Insights Interview 6:  ([Interview 6 Insights](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-6-Insights))
+
 ---
 
 ## 5. Journey Maps (At least 2)
