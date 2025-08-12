@@ -7,4 +7,4 @@
 | **General Curiosity** (5–7 min)         | | | |
 | **Focused Curiosity** (7–10 min)     | | | |
 | **Confrontational Curiosity** (5–7 min) | | | |
-| **Closure** (2 min)                       | | | |                      | | | |
+| **Closure** (2 min)                       | | | |                      
