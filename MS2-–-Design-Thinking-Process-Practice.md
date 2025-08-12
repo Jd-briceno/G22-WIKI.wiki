@@ -1,7 +1,7 @@
 ## 1. Problemas seleccionados en O1
 
 1. **Problema 1:** [Handbook of Errands to Run]
-2. **Problema 2:** [Descripción breve]
+2. **Problema 2:** [Application for emotional management through music]
 3. **Problema 3:** [Descripción breve]
 4. **Problema 4:** [Descripción breve]
 
