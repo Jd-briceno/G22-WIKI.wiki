@@ -20,17 +20,16 @@
 
 ---
 
-## 3. Resumen de entrevistas (Audio máx. 5 min)
+## 3. Summary of interviews (Audio)
 
-- **Audio resumen entrevista 1 (máx. 5 min):** [Enlace al archivo]
-- **Audio resumen entrevista 2 (máx. 5 min):** [Enlace al archivo]
-- **Audio resumen entrevista 3 (máx. 5 min):** [Enlace al archivo]
-- **Audio resumen entrevista 4 (máx. 5 min):** [Enlace al archivo]
-- **Audio resumen entrevista 5 (máx. 5 min):** [Enlace al archivo]
-- **Audio resumen entrevista 6 (máx. 5 min):** [Enlace al archivo]  
-- **Entrevista completa 1:** [Enlace]  
-- **Entrevista completa 2:** [Enlace]  
-- …  
+
+
+- **Audio interview 1:** [Link to file]
+- **Audio interview 2:** https://github.com/user-attachments/assets/5e3b1e78-e20a-46fe-9229-4201b0425822
+- **Audio interview 3:** [Link to file]
+- **Audio interview 4:** [Link to file]
+- **Audio interview 5:** [Link to file]
+- **Audio interview 6:** [Link to file]
 
 ---
 
