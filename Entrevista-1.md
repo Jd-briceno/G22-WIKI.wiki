@@ -1,4 +1,4 @@
-# Entrevista 1 – Realizada por [Juan David Briceño]
+# Entrevista 1 – Realizada por Juan David Briceño
 
 ## Estructura de la entrevista
 
