@@ -1,4 +1,4 @@
-# Entrevista 1 – Realizada por Rafael Bernal
+# Entrevista 2 – Realizada por Rafael Bernal
 ## Estructura de la entrevista
 
 | **Fase**                                 | **Objetivo**                                               | **Preguntas clave**                                                                                                                                                                                                    | **Notas del entrevistador**                                  |
