@@ -33,11 +33,11 @@
 
 ---
 
-## 4. Identified situations (What – How – Why)
+## 4. Identified situations (What – How – Why-Who)
 
-| Situation| What | How | Why |
-|-----------|-----------------|-----------------|--------------------|
-| Example: User unable to... | He couldn't... | He got stuck in... | Because the interface... |
+| Situation| What | How | Why | Who |
+|-----------|-----------------|-----------------|--------------------|--------------------|
+| Example: User unable to... | He couldn't... | He got stuck in... | Because the interface... | Who does that... |
 | | |
 | | |
 | | |
