@@ -1,22 +1,22 @@
-## 1. Problemas seleccionados en O1
+## 1. Selected problems in O1
 
-1. **Problema 1:** [Application for emotional management through music]
-2. **Problema 2:** [Handbook of Errands to Run]
-3. **Problema 3:** [Academic Tracking]
-4. **Problema 4:** [Descripción breve]
+1. **Problem 1:** [Application for emotional management through music]
+2. **Problem 2:** [Handbook of Errands to Run]
+3. **Problem 3:** [Academic Tracking]
+4. **Problem 4:** [Brief description]
 
 ---
 
-## 2. Estructura de entrevistas
+## 2. Interview structure
 
-**Entrevistas realizadas:**
+**Interviews conducted:**
 
-- Entrevista 1 – Realizada por: Juan David Briceño ([Entrevista 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-1))
-- Entrevista 2 – Realizada por: Rafael Bernal ([Entrevista 2](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-2))
-- Entrevista 3 – Realizada por: Maria Paula Almeciga ([Entrevista 3](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-3))
-- Entrevista 4 – Realizada por: Santiago Osorio ([Entrevista 4](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-4))
-- Entrevista 5 – Realizada por: Carlos Peñuela ([Entrevista 5](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-5))
-- Entrevista 6 – Realizada por: Santiago Carrillo ([Entrevista 6](https://github.com/Jd-briceno/G22-WIKI/wiki/Entrevista-6))
+- Interview 1 – Conducted by: Juan David Briceño ([Interview 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-1))
+- Interview 2 – Conducted by: Rafael Bernal ([Interview 2](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-2))
+- Interview 3 – Conducted by: Maria Paula Almeciga ([Interview 3](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-3))
+- Interview 4 – Conducted by: Santiago Osorio ([Interview 4](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-4))
+- Interview 5 – Conducted by: Carlos Peñuela ([Interview 5](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-5))
+- Interview 6 – Conducted by: Santiago Carrillo ([Interview 6](https://github.com/Jd-briceno/G22-WIKI/wiki/Interview-6))
 
 ---
 
