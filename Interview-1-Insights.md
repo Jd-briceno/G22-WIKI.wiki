@@ -9,4 +9,4 @@
 
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
-User listens to music or goes for a walk when stressed | Listens to calm instrumental tracks or takes outdoor walks to decompress | Plays music through headphones, often in a quiet environment; walking is slow-paced and unhurried, sometimes while looking at surroundings
+ |  | |  | 
