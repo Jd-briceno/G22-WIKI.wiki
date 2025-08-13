@@ -57,7 +57,7 @@
 ## 5. Journey Maps (At least 2)
 
 **Journey Map 1**
-<img width="1500" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/de34aa6d-02c1-4519-8816-398d0286a24b" />
+<img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/de34aa6d-02c1-4519-8816-398d0286a24b" />
 
 **Journey Map 2**
 ![Imagen Journey Map 2](ruta/imagen2.png)
