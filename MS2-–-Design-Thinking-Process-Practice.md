@@ -60,7 +60,8 @@
 <img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/de34aa6d-02c1-4519-8816-398d0286a24b" />
 
 **Journey Map 2: Handbook for Errands to Run**
-<img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/files/21780065/JMETR.pdf" />
+<img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/a6543963-9338-4c9a-8154-be3552d9f20d" />
+
 
 
 
