@@ -24,8 +24,8 @@
 
 
 
-- **Audio interview 1:** [Summary]()
-- **Complete Audio interview 1:** [Audio]()
+- **Audio interview 1:** [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_briceno_uniandes_edu_co/ETKiNeFv8Q9Lss5tp6md4N4BoWF1Tp9TjfPScFRi10gOSg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MkGhsn)
+- **Complete Audio interview 1:** [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_briceno_uniandes_edu_co/EeZOw8hJE4tKsLFNktLGTjcB9SJ0bUUSlDSFX9IcTghnUA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rSgP2O)
 - **Audio interview 2:** [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/r_bernaln_uniandes_edu_co/ETLqbTFegLZMuOxAt52MlB4B7UFtZRwvVJTd-uPpnYiodQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PVETOZ)
 - **Complete Audio interview 2:** [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/r_bernaln_uniandes_edu_co/ER1Ne-mIqeNClm99dwSJE4cBEdn3EpZ8DTo4zh-wQNQKBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CtkzUH)
 - **Audio interview 3:** [Link to file]
