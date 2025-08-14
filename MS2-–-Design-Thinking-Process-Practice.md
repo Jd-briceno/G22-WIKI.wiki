@@ -60,8 +60,6 @@
 <img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/de34aa6d-02c1-4519-8816-398d0286a24b" />
 
 **Journey Map 2**
-<img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/83d1d415-49b5-491e-8882-3cb23c250f0d"/>
-
 
 ---
 
