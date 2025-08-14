@@ -59,7 +59,9 @@
 **Journey Map 1: Application for emotional management through music**
 <img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/de34aa6d-02c1-4519-8816-398d0286a24b" />
 
-**Journey Map 2**
+**Journey Map 2: Handbook for Errands to Run**
+<img width="1280" height="720" alt="Journey Map" src="https://github.com/user-attachments/assets/620c63fb-d9c2-4773-9d66-ad830ffe7298" />
+
 
 ---
 
