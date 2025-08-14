@@ -1,12 +1,7 @@
-## **Title**
-> This document presents key insights gathered from an interview with a university student in their early 20s, focusing on daily experiences.  
-> Using the *What–How-Why-Who* method, the observations highlight .
+## Insights de la entrevista
 
-
-<details> <summary><strong>Table 1 – Title</strong></summary>
-
-# *Insights based on observed behaviors and coping strategies during the interview.*
-
-Situation | What? | How? | Why? | Who?
--- | -- | -- | -- | --
- |  | |  | 
+| **Situation** | **What** | **How** | **Why** | **Who** |
+|---------------|----------|---------|---------|---------|---------|
+| Trámite de pasaporte en Colombia | La entrevistada necesitó sacar su pasaporte y enfrentó problemas para agendar la cita en la página de la Cancillería | Buscó información en Google, revisó la página oficial, consultó varias páginas adicionales, y terminó pagando a un tercero para obtener la cita | La página oficial se caía constantemente y el agendamiento era difícil; la información oficial no era suficientemente clara | Estudiante universitaria que realiza trámites administrativos |
+| Necesidad de mejorar la experiencia de trámites | Propone que una aplicación guíe paso a paso con información clara, enlaces y documentos | Sugiere que la app sea intuitiva, amigable, con un botón para cada trámite, evitando búsquedas dispersas en Google | Facilitar el acceso a información confiable y concentrada en un solo lugar para evitar pérdida de tiempo y dependencia de terceros | Usuarios que realizan trámites administrativos en Colombia |
+| Desconfianza en aplicaciones con datos personales | Preocupación por seguridad y privacidad de la información sensible solicitada en trámites | Expone que su desconfianza surge cuando una app solicita datos personales sin garantías claras de uso | Para trámites como pasaporte se requiere información sensible; teme que se use de forma indebida | Cualquier usuario que deba entregar datos sensibles en un trámite |
