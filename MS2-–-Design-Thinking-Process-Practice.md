@@ -72,7 +72,8 @@
 ## 6. Brainstorming process and solutions
 
 <img width="1681" height="573" alt="image" src="https://github.com/user-attachments/assets/a635bc51-6c68-4603-b701-c31419896cc2" />
-[Link to mural](https://app.mural.co/t/isis21031491/m/isis21031491/1755091260207/6868574c66112d33335fde96ff32b1d0fe0cd005?sender=ub0fc2cbb3496c4a406259570)
+
+([Link to mural](https://app.mural.co/t/isis21031491/m/isis21031491/1755091260207/6868574c66112d33335fde96ff32b1d0fe0cd005?sender=ub0fc2cbb3496c4a406259570))
 
 
 **Process:**
