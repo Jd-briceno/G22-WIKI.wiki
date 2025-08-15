@@ -120,7 +120,37 @@ From the brainstorming process, the following features and design concepts were 
 > You must show the blueprint or prototype. All members must participate.
 
 - **Video of the prototype:** [Link to the video](https://youtu.be/t-YA9TZ9s8Q)
-- **Description:**  
-  [Brief description of the functionality and how it responds to detected situations.]
+- **Prototype Description – OrbitSounds**  
+  
+The prototype transforms the selected solutions into a space-themed interactive experience, guiding users through a personalised emotional journey with music. It combines visually rich elements, gamified exploration, and mental health tracking to make emotional management both engaging and intuitive.
+The user experience begins with emotion selection, where two primary tools are offered:
+## Prototype Description – Emotional Music App
+
+- **Synth-Pad Emotion Launcher** – An interactive synthesizer pad where each section corresponds to a different emotion. Users can tap their current and desired feelings, triggering sound cues and animations that set the tone for their journey.  
+
+- **Constellation Emotion Selector** – Emotions are represented as constellations in the night sky. Users select their current and target emotion by connecting stars, unlocking the path for their music journey.  
+
+Once emotions are selected, the **Mood-to-Music Engine** generates a playlist designed to transition the listener from their current mood to the desired one. This journey is visualised through **Emotional Journey Maps**, which display each stage of the transition as a glowing path through galaxies and nebulas.  
+
+### Immersive Navigation System
+- **Planetary Genre Navigation** – Each music genre is a planet orbiting a central sun. Users can “travel” between them, with each planet’s visual style and ambient sound reflecting its genre.  
+- **Vinyl Nebula Library** – A cosmic collection of floating vinyl records. Users swipe through them in zero gravity to choose tracks or albums.  
+
+### Emotional Tracking & Reflection
+- **Captain’s Logbook** – A space-themed record of the user’s musical voyages. It logs emotions, listening context, and playlists accessed, displayed on a holographic star map. Users can revisit past “missions,” observe mood changes over time, and view **mood visualisation graphs** that highlight emotional patterns.  
+
+### Engagement & Personalisation
+- **Cosmic Achievements / Mood Milestones** – Rewards for completing emotional journeys or discovering new genres.  
+- **Interactive Emotional Synthesizer** – Real-time audio layers change as emotions are selected, letting users hear their mood as sound before the playlist begins.  
+- **Context-Based Recommendations** – Playlists that adapt to time of day, weather, or location.  
+- **Integrated Relaxation Tools** – Breathing exercises or short meditations before/after playlists to reinforce emotional wellbeing.  
+- **Custom Mood Tags** – Users can name moods (e.g., “pre-exam”) for more personalised journeys.  
+
+---
+
+**Overall**, the prototype captures the **look, feel, and core functionality** of the final product, combining aesthetics inspired by space exploration with tools designed to promote emotional awareness and wellbeing through music.
+
+
+
 
 ---
