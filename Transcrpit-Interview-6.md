@@ -44,13 +44,13 @@ Yes, honestly, it would be more useful to have something that tells me how much 
 Yes, I see that. And speaking specifically about your overall performance in your degree—how’s it going? Which courses have you completed? Which requirements have you met? Which ones haven’t you? Do you know of any tool to track this progress, or how do you manage it?  
 
 **Interviewee**  
-No, honestly, you don’t really know. I recently found out there’s an option in Banner which is very hidden, by the way—where you can click, and it takes a while to load, but eventually it tells you which course replaced which. So, it’s useful, but one, not many people know about it; two, it takes a long time; and three, it’s not very well designed, because sometimes you can’t clearly understand what each thing means. And yeah, that’s about it.  
+No, honestly, you don’t really know. I recently found out there’s an option in Banner which is very hidden, by the way where you can click, and it takes a while to load, but eventually it tells you which course replaced which. So, it’s useful, but one, not many people know about it; two, it takes a long time; and three, it’s not very well designed, because sometimes you can’t clearly understand what each thing means. And yeah, that’s about it.  
 
 **Interviewer**  
 Yes, that’s exactly what I wanted to talk about. Have you felt the need given that the university has many rules for certain electives and requirements—to talk to someone in person because you can’t really find this information online?  
 
 **Interviewee**  
-Well, I’ve never gotten to the point of doing a formal review—I can’t remember the exact name but it’s something you can do by going to the department. I haven’t done it, but maybe I should have, because this semester I realized I took a class I shouldn’t have; it was already replaced by another, and I was missing another credit. So, there’s a lack of knowing exactly what’s been replaced and what hasn’t. In my case, I should’ve gone somewhere to check, but yes, it’s something that’s missing.  
+Well, I’ve never gotten to the point of doing a formal review I can’t remember the exact name but it’s something you can do by going to the department. I haven’t done it, but maybe I should have, because this semester I realized I took a class I shouldn’t have; it was already replaced by another, and I was missing another credit. So, there’s a lack of knowing exactly what’s been replaced and what hasn’t. In my case, I should’ve gone somewhere to check, but yes, it’s something that’s missing.  
 
 **Interviewer**  
 Yes, so you would find it quite useful to have an app that lets you track your complete academic record, see your progress in relation to graduation requirements, and have more clarity about what you still need.  
