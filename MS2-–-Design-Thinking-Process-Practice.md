@@ -37,8 +37,8 @@
 - Transcript Interview 4: [Transcript Interview 4](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-4)
 - **Audio interview 5:** [Link to file]
 - **Complete Audio interview 5:** [Link to file]
-- **Audio interview 6:** [Link to file]
-- **Complete Audio interview 6:** [Link to file]
+- **Audio interview 6:** [Summary](https://jumpshare.com/share/pnACCr5GONOiQYgrg53S)
+- **Complete Audio interview 6:** [Audio](https://jumpshare.com/share/BQQFQk6JvXFqyGl9nhj5)
 - Transcript Interview 6: [Transcript Interview 6](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-6)
 
 ---
