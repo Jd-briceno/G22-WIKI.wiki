@@ -26,16 +26,20 @@
 
 - **Audio interview 1:** [Summary](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_briceno_uniandes_edu_co/Ee70EF1OoqlIiLn1CVXh0w8BFPPgzdhUEx6JACQZ2773xQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bQJIz8)
 - **Complete Audio interview 1:** [Audio](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_briceno_uniandes_edu_co/ER4i3StpQ-1FlP-TP_ns_4EBKYqlnMJvBKl5VMSPMf9D1A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=J04HJa)
+Transcript Interview 1: [Transcript Interview 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-1)
 - **Audio interview 2:** [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/r_bernaln_uniandes_edu_co/ETLqbTFegLZMuOxAt52MlB4B7UFtZRwvVJTd-uPpnYiodQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PVETOZ)
 - **Complete Audio interview 2:** [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/r_bernaln_uniandes_edu_co/ER1Ne-mIqeNClm99dwSJE4cBEdn3EpZ8DTo4zh-wQNQKBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CtkzUH)
 - **Audio interview 3:** [Link to file]
 - **Complete Audio interview 3:** [Link to file]
+Transcript Interview 3: [Transcript Interview 3](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-3)
 - **Audio interview 4:** [Link to file]
 - **Complete Audio interview 4:** [Link to file]
+Transcript Interview 4: [Transcript Interview 4](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-4)
 - **Audio interview 5:** [Link to file]
 - **Complete Audio interview 5:** [Link to file]
 - **Audio interview 6:** [Link to file]
 - **Complete Audio interview 6:** [Link to file]
+Transcript Interview 6: [Transcript Interview 6](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-6)
 
 ---
 
