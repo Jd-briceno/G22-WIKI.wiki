@@ -119,7 +119,7 @@ From the brainstorming process, the following features and design concepts were 
 ## 7. Video of the prototype and description
 > You must show the blueprint or prototype. All members must participate.
 
-- **Video of the prototype:** [Link to the video]
+- **Video of the prototype:** [Link to the video](https://youtu.be/t-YA9TZ9s8Q)
 - **Description:**  
   [Brief description of the functionality and how it responds to detected situations.]
 
