@@ -75,7 +75,8 @@
 
 ## 6. Brainstorming process and solutions
 
-<img width="1681" height="573" alt="image" src="https://github.com/user-attachments/assets/a635bc51-6c68-4603-b701-c31419896cc2" />
+
+![Mural](https://github.com/user-attachments/assets/757c473d-a8a1-46fa-81dc-a5a39ec41e9e)
 
 [Link to mural](https://app.mural.co/t/isis21031491/m/isis21031491/1755091260207/6868574c66112d33335fde96ff32b1d0fe0cd005?sender=ub0fc2cbb3496c4a406259570)
 > **Note:** The activity's deliverable specifies that pixelated or illegible images are not allowed. However, due to GitHub's file size limitations, the image quality may appear reduced. Please either open the provided link or view the image in a separate tab for better clarity.
