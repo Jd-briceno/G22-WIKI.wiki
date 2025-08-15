@@ -93,25 +93,26 @@ Once we had a broad pool of ideas, we moved into a convergent thinking phase to 
 4.	The Long Shot – The high-risk, high-reward idea.
 This structured approach allowed us to not only generate a wide variety of creative ideas but also prioritise them strategically, balancing feasibility, user appeal, team motivation, and potential impact.
 ________________________________________
-**Selected Solutions – Emotional Music App**
+## **Selected Solutions – Emotional Music App**
 
 From the brainstorming process, the following features and design concepts were selected as the most promising and aligned with our goals:
-•	Planetary Genre Navigation – Music genres represented as planets orbiting a central sun.
-•	Vinyl Nebula Library – Swipe through records floating in space, like collecting vinyls in a cosmic environment.
-•	Synth-Pad Emotion Launcher – Select emotions via an interactive synthesizer pad interface.
-•	Cosmic Achievements / Mood Milestones – Unlockable achievements based on emotional journeys completed.
-•	Constellation Emotion Selector – Desired emotions appear as constellations in the sky.
-•	Space-Time Logbook Interface – Record emotions and listening context on a holographic star panel.
-•	Interactive Emotional Synthesizer – As emotions are chosen, the synth adapts in real-time, layering sounds that match the mood.
-•	Personal Mood Timeline – Scroll through past logs to see patterns between emotions and music choices.
-•	Mood-to-Music Engine – User selects current and desired mood; app generates a playlist guiding them along that emotional transition.
-•	Context-Based Recommendations – Playlists adapt based on time of day, weather, or location.
-•	"Emotional Journey" Maps – Visual flow from current mood to desired mood, showing music phases along the way.
-•	AI Mood Prediction – Listening history + emotion log used to suggest playlists automatically.
-•	Emotion Logbook with Visualization – Graphs showing mood changes over time, highlighting triggers or patterns.
-•	Quick Mood Check-In – One-tap mood selection for instant playlist generation.
-•	Integrated Relaxation Tools – Breathing exercises or short meditations before/after playlists.
-•	Custom Mood Tags – Users create personalised emotion labels (e.g., “pre-exam”) for tailored playlists.
+
+- **Planetary Genre Navigation** – Music genres represented as planets orbiting a central sun.
+- **Vinyl Nebula Library** – Swipe through records floating in space, like collecting vinyls in a cosmic environment.
+- **Synth-Pad Emotion Launcher** – Select emotions via an interactive synthesizer pad interface.
+- **Cosmic Achievements / Mood Milestones** – Unlockable achievements based on emotional journeys completed.
+- **Constellation Emotion Selector** – Desired emotions appear as constellations in the sky.
+- **Space-Time Logbook Interface** – Record emotions and listening context on a holographic star panel.
+- **Interactive Emotional Synthesizer** – As emotions are chosen, the synth adapts in real-time, layering sounds that match the mood.
+- **Personal Mood Timeline** – Scroll through past logs to see patterns between emotions and music choices.
+- **Mood-to-Music Engine** – User selects current and desired mood; app generates a playlist guiding them along that emotional transition.
+- **Context-Based Recommendations** – Playlists adapt based on time of day, weather, or location.
+- **"Emotional Journey" Maps** – Visual flow from current mood to desired mood, showing music phases along the way.
+- **AI Mood Prediction** – Listening history + emotion log used to suggest playlists automatically.
+- **Emotion Logbook with Visualization** – Graphs showing mood changes over time, highlighting triggers or patterns.
+- **Quick Mood Check-In** – One-tap mood selection for instant playlist generation.
+- **Integrated Relaxation Tools** – Breathing exercises or short meditations before/after playlists.
+- **Custom Mood Tags** – Users create personalised emotion labels (e.g., “pre-exam”) for tailored playlists.
 
 ---
 
