@@ -117,10 +117,11 @@ From the brainstorming process, the following features and design concepts were 
 ---
 
 ## 7. Video of the prototype and description
-> You must show the blueprint or prototype. All members must participate.
+
 
 - **Video of the prototype:** [Link to the video](https://youtu.be/t-YA9TZ9s8Q)
-- **Prototype Description – OrbitSounds**  
+- **Prototype Figma link**: [Figma link](https://www.figma.com/design/ReOnb2deBNpSpVoOQ3Ux4v/OrbitSounds?node-id=0-1&t=ifKAUeT3hpBaIYaO-1)
+- **Prototype Description – OrbitSounds**
   
 The prototype transforms the selected solutions into a space-themed interactive experience, guiding users through a personalised emotional journey with music. It combines visually rich elements, gamified exploration, and mental health tracking to make emotional management both engaging and intuitive.
 The user experience begins with emotion selection, where two primary tools are offered:
