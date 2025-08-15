@@ -156,6 +156,7 @@ Once emotions are selected, the **Mood-to-Music Engine** generates a playlist de
 
 <img width="1280" height="720" alt="Diapositiva3" src="https://github.com/user-attachments/assets/08713248-1716-4a9e-887d-90a6b71a2959" />
 
+> **Note:** The activity's deliverable specifies that pixelated or illegible images are not allowed. However, due to GitHub's file size limitations, the image quality may appear reduced. Please view the image in a separate tab for better clarity.
 
 
 
