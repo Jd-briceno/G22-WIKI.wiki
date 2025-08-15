@@ -1,7 +1,7 @@
-## Insights de la entrevista
+## Interview Insights
 
 | Situation | What | How | Why | Who |
 |---|---|---|---|---|
-| Trámite de pasaporte en Colombia | Necesitó sacar pasaporte y tuvo problemas para agendar la cita | Buscó en Google, revisó la página de Cancillería y otras; terminó pagando a un tercero para obtener la cita | La página oficial se caía y el agendamiento era difícil; la información no era lo suficientemente clara | Estudiante universitaria que realiza trámites |
-| Necesidad de mejorar la experiencia de trámites | Propone una app que guíe paso a paso con enlaces y documentos | App intuitiva y amigable; acceso por botón a cada trámite; evitar búsquedas dispersas en Google | Centralizar información confiable, ahorrar tiempo y evitar depender de terceros | Usuarios que realizan trámites en Colombia |
-| Desconfianza al entregar datos personales | Preocupación por seguridad y privacidad de datos sensibles | Desconfía si una app pide datos sin garantías claras de uso | Evitar uso indebido de información requerida para trámites | Cualquier usuario que deba entregar datos sensibles |
+| Passport procedure in Colombia | Needed to get a passport and had trouble scheduling the appointment | Searched on Google, checked the Foreign Ministry’s website and others; ended up paying a third party to get the appointment | The official website kept crashing and scheduling was difficult; the information was not clear enough | University student carrying out errands |
+| Need to improve the errands experience | Proposes an app that guides step-by-step with links and documents | Intuitive and user-friendly app; button access to each errand; avoid scattered searches on Google | Centralize reliable information, save time, and avoid relying on third parties | Users carrying out errands in Colombia |
+| Distrust when providing personal data | Concern about security and privacy of sensitive data | Distrusts if an app requests data without clear guarantees of its use | Avoid misuse of information required for errands | Any user who must provide sensitive data |
