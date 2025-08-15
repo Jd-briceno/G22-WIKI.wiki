@@ -9,4 +9,4 @@
 | **Confrontational Curiosity** (5–7 min) | | | |
 | **Closure** (2 min)                           | | | |
 
-## Interview
+## [Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/ce_penuela20_uniandes_edu_co/EdhDYBbvnIJBjfDiwttsOAEB--5GBTuhGCWOnKnSXpltZQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=z1NFB7)
