@@ -76,13 +76,20 @@
 [Link to mural](https://app.mural.co/t/isis21031491/m/isis21031491/1755091260207/6868574c66112d33335fde96ff32b1d0fe0cd005?sender=ub0fc2cbb3496c4a406259570)
 
 **Process:**
-- [Techniques used: e.g., Crazy 8’s, SCAMPER, etc.]
-- [Number of ideas generated]
-- [Selection criteria]
+- Brainstorming Technique Description
+As a group, we conducted a brainstorming session to develop ideas for two mobile applications: one focused on emotional wellbeing through personalised music recommendations, and another aimed at guiding users through bureaucratic processes in Colombia.
+We began with a divergent thinking phase, where all members contributed ideas freely and without judgement. This included suggestions on features, design, aesthetics, style, and user flow. Every participant shared equally, building on each other’s proposals to expand the range of possibilities.
+Once we had a broad pool of ideas, we moved into a convergent thinking phase to filter and categorise them according to four criteria:
+1.	The Rational Choice – The idea most feasible and achievable with current conditions and resources.
+2.	The Most Likely to Delight – The one expected to engage or please users the most.
+3.	The Darling – The team’s personal favourite based on interest and passion.
+4.	The Long Shot – The high-risk, high-reward idea.
+This structured approach allowed us to not only generate a wide variety of creative ideas but also prioritise them strategically, balancing feasibility, user appeal, team motivation, and potential impact.
+
 
 **Selected solutions:**
-1. [Solution 1: brief description]
-2. [Solution 2: brief description]
+1. [Application for emotional management through music]
+2. [Handbook of Errands to Run]
 
 ---
 
