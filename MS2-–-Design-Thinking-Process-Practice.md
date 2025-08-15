@@ -151,6 +151,7 @@ Once emotions are selected, the **Mood-to-Music Engine** generates a playlist de
 
 **Overall**, the prototype captures the **look, feel, and core functionality** of the final product, combining aesthetics inspired by space exploration with tools designed to promote emotional awareness and wellbeing through music.
 
+________________________________________
 **Prototype Preview**
 <img width="1280" height="720" alt="Diapositiva1" src="https://github.com/user-attachments/assets/100caaa7-6f24-4515-88be-00b7a0105e70" />
 
