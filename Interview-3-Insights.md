@@ -1,4 +1,4 @@
-<h2><strong>Emotional Wellbeing &amp; Academic Life – Interview Insights</strong></h2>
+<h2><strong>Emotional Wellbeing – Interview Insights</strong></h2>
 <blockquote>
 <p>This document presents key insights gathered from an interview with a master’s student in their early 30s who also works in education, focusing on daily experiences, emotional responses, and stress management strategies.<br>
 Using the <em>What–How–Why–Who</em> method, the observations highlight coping mechanisms, personal values, and moments of emotional strain, revealing opportunities for designing solutions that support mental health, academic performance, and overall quality of life.</p>
