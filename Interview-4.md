@@ -3,8 +3,8 @@
 
 | **Phase**                                 | **Objective**                                               | **Key Questions**                                                                                                                                                                                                    | **Interviewer's notes**                                  |
 | ---------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| **Introduction** (2 min)                 | | | |
-| **General Curiosity** (5–7 min)         | | | |
-| **Focused Curiosity** (7–10 min)     | | | |
-| **Confrontational Curiosity** (5–7 min) | | | |
-| **Closure** (2 min)                       | | | |                      
+| **Introduction** (to complete)                 | | | |
+| **General Curiosity** (to complete)         | | | |
+| **Focused Curiosity** (to complete)     | | | |
+| **Confrontational Curiosity** (to complete) | | | |
+| **Closure** (to complete)                       | | | |                      
