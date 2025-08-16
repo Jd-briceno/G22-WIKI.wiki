@@ -20,3 +20,14 @@ Prefers simple tools for emotional tracking | Would like an automatic mood recor
 Seeks patterns in emotional history | Interested in seeing long-term mood changes | Would use visual/emotional history as self-reflection | Helps identify triggers, supports personal growth | Same person; motivated by improvement and personal insight
 Key supports on bad days | Relies on music and trusted conversations with close friends | Chooses favorite tracks; talks only with people she deeply trusts | Combines emotional self-care with social support | Same person; values intimacy, not quantity, in relationships
 Views music as emotional refuge | Sees music as constant companion in good and bad times | Turns to playlists at home, during work stress, or in solitude | Music provides comfort, consistency, and safe space | Same person; strong emotional attachment to music, views it as healing tool
+
+<h1><em>Insights focusing on situations that cause emotional strain and potential opportunities for support.</em></h1>
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+Work-related pressure creates stress | Feels overwhelmed by workload and responsibilities | Withdraws, listens to calming music, meditates, or takes walks | Needs to reduce mental overload and regain control | Early 30s master’s student, works in education; diligent and responsible
+Conflicts with close people affect emotions | Arguments with friends or family cause strong emotional reactions | Feels upset and seeks solitude before reconnecting | Relationships hold high emotional value; conflicts disrupt balance | Same person; empathetic, sensitive to interpersonal dynamics
+Difficulty maintaining journaling routine | Struggles to consistently record emotions in writing | Finds it hard to set aside time daily; feels pressured to “write properly” | Competing demands and discomfort in expressing feelings in words | Same person; reflective but prefers flexible methods
+Finding the right time to express emotions is hard | Hesitates to write or talk when not in the right mood | Waits until feeling comfortable, often delaying reflection | Needs a safe and calm setting to open up emotionally | Same person; values authenticity, cautious in emotional expression
+Low moods triggered by stress at work | Feels agitated and anxious during heavy tasks | Plays favorite songs to quickly shift mood | Music provides immediate relief and sense of lightness | Same person; deeply reliant on music for mood regulation
+Unexpected emotional triggers from music | Old songs bring strong nostalgia and sudden emotional shifts | Smiles or feels transported to past experiences | Music taps into memory and identity; creates instant mood change | Same person; emotionally connected to past moments
