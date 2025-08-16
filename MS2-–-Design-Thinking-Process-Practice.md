@@ -29,8 +29,8 @@
 - Transcript Interview 1: [Transcript Interview 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-1)
 - **Audio interview 2:** [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/r_bernaln_uniandes_edu_co/ETLqbTFegLZMuOxAt52MlB4B7UFtZRwvVJTd-uPpnYiodQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PVETOZ)
 - **Complete Audio interview 2:** [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/r_bernaln_uniandes_edu_co/ER1Ne-mIqeNClm99dwSJE4cBEdn3EpZ8DTo4zh-wQNQKBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CtkzUH)
-- **Audio interview 3:** [Link to file]
-- **Complete Audio interview 3:** [Link to file]
+- **Audio interview 3:** [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/m_almeciga_uniandes_edu_co/ERB-k9zL0WlIiV3cZ4HNKZoB7HW2UIqQsCjC4oj5zgHLMA?e=luZr40&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- **Complete Audio interview 3:** [Audio](https://uniandes-my.sharepoint.com/:u:/r/personal/m_almeciga_uniandes_edu_co/Documents/Full%20interview.mp3?csf=1&web=1&e=Rqo4wq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - Transcript Interview 3: [Transcript Interview 3](https://github.com/Jd-briceno/G22-WIKI/wiki/Transcrpit-Interview-3)
 - **Audio interview 4:** [Link to file]
 - **Complete Audio interview 4:** [Link to file]
