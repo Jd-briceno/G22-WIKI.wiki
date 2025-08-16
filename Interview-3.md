@@ -1,5 +1,7 @@
 # Interview 3 – Conducted by Maria Paula Almeciga
-## Structure of the interviewPhase | Objective | Key questions | Interviewer's notes
+## Structure of the interview
+
+Phase | Objective | Key questions | Interviewer's notes
 -- | -- | -- | --
 Introduction (2 min) | Break the ice and build trust before getting into personal topics. | - “In your daily life, what do you usually do to relax or improve your mood?” | The interviewee usually listens to music or goes for a walk to relax when feeling stressed.
 General Curiosity (5–7 min) | Explore general experiences with managing emotions. | - “What situations tend to affect you emotionally the most?”- “Do you have any routines or activities to manage stress, anxiety, or emotional lows?”- “Have you ever kept a diary or journal?” | Arguments with close people and pressure at work affect her the most. To manage stress, she meditates, spends time alone, or does light exercise. She once kept a journal, which helped her understand her emotions better, but found it difficult to express herself and to find the right time to write daily.
