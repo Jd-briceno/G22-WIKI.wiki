@@ -1,8 +1,4 @@
-## **Title**
-> This document presents key insights gathered from an interview with a university student in their early 20s, focusing on housing search experiences in Bogotá.  
-> Using the *What–How–Why–Who* method, the observations highlight patterns in challenges, decision-making, and coping strategies.
-
-<details> <summary><strong>Table 1 – Housing Search Insights</strong></summary>
+## Table 1 – Housing Search Insights
 
 # *Insights based on observed behaviors, decision-making processes, and coping strategies during the interview.*
 
