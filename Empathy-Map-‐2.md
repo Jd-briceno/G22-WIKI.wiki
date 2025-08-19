@@ -23,6 +23,7 @@ Jihoon recently moved from Seoul to Bogotá for his studies. He faces cultural a
 
 ---
 
+
 ## **What is their Goal?**
 The Korean student in Bogotá needs to find ways to manage **academic stress, cultural adaptation, and feelings of isolation**.  
 Their goals are to:  
@@ -104,7 +105,7 @@ Ultimately, their success is measured by **thriving academically while feeling e
 ---
 
 📎 **Evidence / Screenshots**  
-![Empathy Map 1 – Jiwoo Kim Park](link-to-image-1)  
+![Empathy Map 1 – Jiwoo Kim Park](<img width="806" height="916" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/736f17f5-0a0e-424d-bb7c-947e37ed124e" />)  
 
 ---
 
