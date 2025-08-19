@@ -214,5 +214,6 @@ For Alejandro, success means **excelling in his academic career while nurturing 
 
 ---
 📎 **Empathy Map 2 – Daniel Alejandro Rojas**  
-<img width="589" height="674" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/a645b93c-76a9-4036-b645-1ee77482d5b4" />
+<img width="786" height="897" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/52800df3-1d5f-4ba1-b3af-ed5bee7250a7" />
+
 
