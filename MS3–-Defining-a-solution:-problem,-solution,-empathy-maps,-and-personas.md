@@ -21,12 +21,12 @@
 ## **3. Empathy Maps**
 Each team member has their own empathy map. Click below to navigate:  
 
-- [**Empathy Map - Member 1**](Empathy-Map-Member1.md)  
-- [**Empathy Map - Member 2**](Empathy-Map-Member2.md)  
-- [**Empathy Map - Member 3**](Empathy-Map-Member3.md)  
-- [**Empathy Map - Member 4**](Empathy-Map-Member4.md)  
-- [**Empathy Map - Member 5**](Empathy-Map-Member5.md)  
-- [**Empathy Map - Member 6**](Empathy-Map-Member6.md)  
+- [**Empathy Map - Juan David Briceño **](Empathy-Map-Member1.md)  
+- [**Empathy Map - Rafael Bernal**](Empathy-Map-Member2.md)  
+- [**Empathy Map - Maria Paula Almeciga**](Empathy-Map-Member3.md)  
+- [**Empathy Map - Santiago Osorio**](Empathy-Map-Member4.md)  
+- [**Empathy Map - Carlos Peñuela**](Empathy-Map-Member5.md)  
+- [**Empathy Map - Santiago Carrillo**](Empathy-Map-Member6.md)  
 
 ---
 
