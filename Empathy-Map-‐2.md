@@ -17,7 +17,7 @@ Each map is structured with project information, user description, goals, insigh
 ---
 
 ## **Who are you empathising with?**
-We are empathizing with **Jihoon**, a 21-year-old Korean exchange student currently studying International Business at Universidad de los Andes in Bogotá.  
+We are empathizing with **Jiwoo**, a 21-year-old Korean exchange student currently studying International Business at Universidad de los Andes in Bogotá.  
 
 Jihoon recently moved from Seoul to Bogotá for his studies. He faces cultural and language barriers, while also dealing with academic pressure and homesickness. He often feels stressed and isolated, and music has become one of his main tools to cope, relax, and feel connected to home.  
 
@@ -104,8 +104,11 @@ Ultimately, their success is measured by **thriving academically while feeling e
 
 ---
 
-📎 **Empathy Map 1 – Jiwoo Kim Park**  
-<img width="806" height="916" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/736f17f5-0a0e-424d-bb7c-947e37ed124e" />
+
+📎 **Empathy Map 1 – Jiwoo Kim Park**
+<img width="783" height="897" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/7f463f45-9f7d-4d8b-8417-e20d923eeebf" />
+
+
 
 *📝 Note: The image may appear too large and some text might be hard to read here.  
 Please refer to the PDF at the end for a complete and clear version.*  
@@ -227,6 +230,6 @@ Please refer to the PDF at the end for a complete and clear version.*
 ## 📄 Full PDF
 For better visualization of both empathy maps in high quality:  
 
-[👉 Download Empathy Maps PDF](https://github.com/user-attachments/files/21863356/Empathy.MAPS.pdf))
+[👉 Download Empathy Maps PDF](https://github.com/user-attachments/files/21899181/Empathy.MAPS_Final.pdf))
 
 
