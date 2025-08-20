@@ -50,3 +50,13 @@
 
 
 <img width="740" height="846" alt="image" src="https://github.com/user-attachments/assets/af767f34-c3dd-4536-9eb2-411ea3663a36" />
+*📝 Note: The image may appear too large and some text might be hard to read here.  
+Please refer to the PDF at the end for a complete and clear version.* 
+
+
+---
+
+## 📄 Full PDF
+For better visualization of both empathy maps in high quality:  
+
+[👉 Download Empathy Maps PDF]([Empathy Map Rock.pdf](https://github.com/user-attachments/files/21899797/Empathy.Map.Rock.pdf))
