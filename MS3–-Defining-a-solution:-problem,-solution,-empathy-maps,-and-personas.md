@@ -21,7 +21,7 @@
 ## **3. Empathy Maps**
 Each team member has their own empathy map. Click below to navigate:  
 
-- [**Empathy Map - Juan David Briceño**](Empathy-Map-Member1.md)  
+- [**Empathy Map - Juan David Briceño**](https://github.com/Jd-briceno/G22-WIKI/wiki/Empathy-Map-‐-1)  
 - [**Empathy Map - Rafael Bernal**](https://github.com/Jd-briceno/G22-WIKI/wiki/Empathy-Map-‐2)  
 - [**Empathy Map - Maria Paula Almeciga**](Empathy-Map-Member3.md)  
 - [**Empathy Map - Santiago Osorio**](Empathy-Map-Member4.md)  
