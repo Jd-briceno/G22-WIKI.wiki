@@ -1,3 +1,3 @@
 <img width="1522" height="1696" alt="PersonaAlex" src="https://github.com/user-attachments/assets/2fb36fdf-1159-40a5-b5d9-6102ba03b321" />
 
-*Alex Torres is a 26-year-old undergraduate student and rock enthusiast who uses music as both an escape and a tool to manage stress. Passionate about heavy rock and alternative genres, he seeks personalized playlists that reflect his emotions and help him stay balanced during academic pressure, while staying true to his rocker identity.
+* Alex Torres is a 26-year-old undergraduate student and rock enthusiast who uses music as both an escape and a tool to manage stress. Passionate about heavy rock and alternative genres, he seeks personalized playlists that reflect his emotions and help him stay balanced during academic pressure, while staying true to his rocker identity.
