@@ -90,5 +90,6 @@ His decision-making revolves around **balancing study, self-care, and staying mo
 - A sense of belonging and joy by sharing music with others  
 
 ---
-<img width="2248" height="2850" alt="Research Kit - Empathy Map (Community)" src="https://github.com/user-attachments/assets/175e829d-9775-40a9-80d2-1b2585287c1c" />
+<img width="684" height="787" alt="Screenshot from 2025-08-20 21-21-28" src="https://github.com/user-attachments/assets/9972f22c-079a-49cd-8d9b-91247756a2fb" />
+
 
