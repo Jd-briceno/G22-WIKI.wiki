@@ -121,8 +121,79 @@ A set of global personas based on the empathy maps.
 ---
 
 ## **5. Solution Description**
-- **Problem Chosen**: Briefly restate the problem identified.  
-- **Proposed Solution**: High-level explanation of how your solution addresses the problem.  
-- **General Workflow**: Summarize how the user would interact with the solution.  
-- **Evidence/Visuals**: Include supporting diagrams, mockups, or images.  
-  - Example: ![Solution Diagram](link-to-image)
+
+## Problem Chosen  
+University students face constant academic pressure, cultural adaptation challenges (especially international students), and overwhelming schedules. These stressors often lead to **anxiety, lack of motivation, and reduced wellbeing**, which directly impact their academic performance and personal growth.  
+
+While many students naturally turn to **music as a coping mechanism**, current streaming platforms (Spotify, YouTube, Apple Music) are not designed with **emotional wellbeing** in mind. They provide generic playlists that may not address the user’s specific state of mind or their need to transition emotionally (e.g., from anxious to calm, or from sad to motivated).  
+
+This creates a gap:  
+- **Music is powerful for emotional regulation**, but there is no platform that uses it intentionally to help students navigate their mental health.  
+- Students lack a **safe digital space** to reflect on their emotions and track how they evolve over time.  
+- There is little personalization that combines **mental health, music, and self-growth** in a holistic way.  
+
+---
+
+## Proposed Solution  
+Our proposed solution is a **mobile application that merges music recommendation with emotional self-reflection**, designed specifically for university students.  
+
+The application works as a **wellbeing companion** that uses emotions as the entry point. Users select how they currently feel (e.g., stressed, tired, nostalgic, happy) and how they want to feel (e.g., focused, relaxed, energetic). Based on this input, the app curates **personalized music journeys** that guide users from one state to another.  
+
+Key elements of the solution:  
+- **Emotion-centered design:** Every interaction starts with the user’s feelings.  
+- **Tailored recommendations:** Instead of generic playlists, music is chosen to support emotional transitions.  
+- **Cultural inclusivity:** Music from different cultures is included, making the platform relevant for a global student audience.  
+- **Personal logbook:** Users can record reflections after each session, creating a space for journaling and self-discovery.  
+- **Learning system:** Over time, the app learns from user preferences and emotional patterns, improving recommendations and offering deeper personalization.  
+
+This solution leverages music’s natural ability to regulate emotions, while adding a reflective layer that promotes **mental resilience, mindfulness, and growth**.
+
+---
+
+## General Workflow  
+
+The user journey within the app can be summarized in **five main steps**:
+
+1. **Emotion Selection**  
+   - When opening the app, users are welcomed with a set of visual cards or icons representing emotions.  
+   - They select their **current state** (e.g., anxious, sad, happy, tired).  
+   - Then they choose a **desired state** (e.g., calm, motivated, relaxed, energetic).  
+   - This dual selection frames the “emotional journey” the app will guide them through.  
+
+2. **Personalized Music Recommendations**  
+   - The app generates a **curated playlist or track sequence** that gradually leads the user toward their desired mood.  
+   - For example:  
+     - From **stressed → calm**: soothing ambient or lo-fi tracks.  
+     - From **sad → motivated**: uplifting, energetic tracks with positive rhythms.  
+   - Recommendations are based on tempo, danceability, cultural diversity, and emotional tone of lyrics (when applicable).  
+
+3. **Emotional Journey Experience**  
+   - While listening, users are immersed in a **visual journey** (minimal animations, themed designs like stars, darumas, or cosmic landscapes).  
+   - This transforms a normal playlist into a guided emotional experience.  
+   - The app encourages mindfulness: users are invited to focus on breathing, relax, or simply immerse in the music.  
+
+4. **Logbook & Reflection**  
+   - After each session, the app offers a **logbook entry page** where users can:  
+     - Write about how they feel now.  
+     - Track emotional transitions over time.  
+     - Optionally add notes, goals, or inspirations.  
+   - This builds a **timeline of emotions**, helping users identify triggers, progress, and resilience strategies.  
+
+5. **Continuous Support & Learning**  
+   - Over repeated use, the app analyzes emotional patterns and preferences.  
+   - It learns:  
+     - Which transitions work best for each user.  
+     - Which genres, tempos, or lyrics have stronger effects.  
+   - This makes recommendations increasingly **personalized and effective**, turning the app into a trusted companion for emotional wellbeing.  
+
+---
+
+## Summary  
+This solution is not “just another music app.” It is a **personalized emotional wellbeing platform** that:  
+- Helps students **navigate stress, loneliness, and motivation struggles** through the universal language of music.  
+- Encourages **self-reflection** with the logbook, building emotional intelligence and awareness.  
+- Provides a **culturally inclusive space**, supporting students from diverse backgrounds.  
+- Evolves with the user, becoming more accurate and helpful over time.  
+
+Ultimately, the app empowers students to **take control of their emotions** in a healthy way, transforming music from passive entertainment into an **active tool for resilience and growth**.  
+
