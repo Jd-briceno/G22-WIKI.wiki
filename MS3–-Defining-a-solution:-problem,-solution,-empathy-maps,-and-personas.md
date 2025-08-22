@@ -66,6 +66,8 @@ Key user pain points were highlighted, such as:
 
 🔗 *[Link to Mural](https://app.mural.co/t/moviles6675/m/moviles6675/1755625103196/383a39dc64182cf7a247317763720728e628c0fa?sender=u74447fe45e2e2753fcf71876)*
 
+> **Note:** The activity's deliverable specifies that pixelated or illegible images are not allowed. However, due to GitHub's file size limitations, the image quality may appear reduced. Please either open the provided link or view the image in a separate tab for better clarity.
+
 
 ---
 
