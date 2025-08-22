@@ -9,7 +9,7 @@ Each map is structured with project information, user description, goals, insigh
 
 ## **Project Information**
 - **Project Name:** OrbitSounds  
-- **Persona’s User:** Jiwoo Kim Park  
+- **Persona’s User:** Laura Martinez  
 - **Date:** 21/08/2025  
 - **Designed For:** OrbitSounds  
 - **Designed By:** Santiago Andres Osorio Osorio  
