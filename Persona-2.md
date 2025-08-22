@@ -3,7 +3,7 @@
 ## Jiwoo Kim Park  
 We are empathizing with **Jiwoo**, a 21-year-old Korean exchange student currently studying International Business at *Universidad de los Andes* in Bogotá. Jiwoo recently moved from Seoul to Bogotá for his studies. He faces cultural and language barriers, while also dealing with academic pressure and homesickness. He often feels stressed and isolated, and music has become one of his main tools to cope, relax, and feel connected to home.  
 
-![Jiwoo Persona](<img height="1000" alt="Persona 1 (1)" src="https://github.com/user-attachments/assets/0c62a531-5b37-4107-a927-e6284c8080a2" />)
+<img height="1000" alt="Persona 1 (1)" src="https://github.com/user-attachments/assets/0c62a531-5b37-4107-a927-e6284c8080a2" />
 
 ---
 
