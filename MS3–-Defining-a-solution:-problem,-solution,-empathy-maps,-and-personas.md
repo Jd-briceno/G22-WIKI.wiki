@@ -32,21 +32,12 @@ Each team member has their own empathy map. Click below to navigate:
 
 ## **4. Personas**
 A set of global personas based on the empathy maps.  
-- [**Persona 1 - Juan David Briceño**](*📝 Note: The image may appear too large and some text might be hard to read here.  
-Please refer to the PDF at the end for a complete and clear version.* 
-
-
----
-
-## 📄 Full PDF
-For better visualization of both empathy maps in high quality:  
-
-[👉 Download Empathy Maps PDF]([Empathy Map Rock.pdf](https://github.com/user-attachments/files/21899797/Empathy.Map.Rock.pdf)))  
-- [**Persona 2- Rafael Bernal**]()  
-- [**Persona 3 - Maria Paula Almeciga**]()  
-- [**Persona 4 - Santiago Osorio**]()  
-- [**Persona 5 - Carlos Penuela**]()
-- [**Persona 6 - Santiago Carrillo**]()  
+- [**Persona 1 - Juan David Briceño**](https://github.com/Jd-briceno/G22-WIKI/wiki/Persona-1)  
+- [**Persona 2- Rafael Bernal**](https://github.com/Jd-briceno/G22-WIKI/wiki/Persona-2)  
+- [**Persona 3 - Maria Paula Almeciga**](https://github.com/Jd-briceno/G22-WIKI/wiki/Persona-3)  
+- [**Persona 4 - Santiago Osorio**](https://github.com/Jd-briceno/G22-WIKI/wiki/Persona-4)  
+- [**Persona 5 - Carlos Penuela**](https://github.com/Jd-briceno/G22-WIKI/wiki/Persona-5)
+- [**Persona 6 - Santiago Carrillo**](https://github.com/Jd-briceno/G22-WIKI/wiki/Persona-6)  
 ---
 
 ## **5. Solution Description**
