@@ -9,5 +9,5 @@ Please refer to the PDF at the end for a complete and clear version.*
 ## 📄 Full PDF
 For better visualization of the persona:  
 
-[👉 Download Persona PDF]([Empathy Map Rock.pdf]([PersonaAlex.pdf](https://github.com/user-attachments/files/21944046/PersonaAlex.pdf)))
+[👉 Download Persona PDF]([PersonaAlex.pdf](https://github.com/user-attachments/files/21944046/PersonaAlex.pdf))
 
