@@ -60,7 +60,7 @@ Key user pain points were highlighted, such as:
 ---
 
 ## Mural
-<img width="3719" height="2301" alt="MS3_2025-08-22_14-00-06" src="https://github.com/user-attachments/assets/bd7d0c88-eabd-4dc2-9ff3-ec8a83e7183c" />
+<img src="https://github.com/user-attachments/assets/bd7d0c88-eabd-4dc2-9ff3-ec8a83e7183c" alt="MS3_2025-08-22_14-00-06" width="600" />
 
 
 
@@ -72,10 +72,29 @@ Key user pain points were highlighted, such as:
 ---
 
 ## **2. Decision Process**
-- **Method Used**: Describe the converge/diverge strategy or technique applied (e.g., Dot Voting, Six Thinking Hats, SCAMPER).  
-- **Decision Justification**: Explain why your team selected the final idea for the semester.  
-- **Evidence**: Add supporting material (e.g., images of the voting process, meeting notes).  
-  - Example: ![Decision Process Screenshot](link-to-image)
+## Method Used  
+For the **convergence and divergence stages**, our team applied the **Dot Voting technique**.  
+
+We began with **divergent thinking**, where the goal was to generate as many ideas as possible without judgment or limitation. This allowed us to explore a wide range of possibilities around how **music, technology, and emotional wellbeing** could be connected. Each idea was written down on individual post-its and placed on the brainstorming mural, creating a visual space for creativity.  
+
+Once we had gathered a broad pool of concepts, we shifted into **convergent thinking**. This stage involved clustering similar ideas together, identifying themes, and highlighting the most relevant directions. To prioritize, each team member received a fixed number of votes (represented as dots) and was asked to place them on the ideas they felt had the greatest potential and strongest alignment with the project’s objectives.  
+
+This structured approach ensured both inclusivity during idea generation and clarity when narrowing down to the most promising solution.
+
+---
+
+## Decision Justification  
+The idea that received the highest number of votes was the development of an **application that connects emotional wellbeing and music**.  
+
+This decision was justified for several reasons:  
+
+- **Relevance:** It directly addressed the challenges faced by university students, particularly issues such as academic stress, anxiety, and cultural adjustment.  
+- **Accessibility:** Music was identified as a universal and easily accessible tool that students already rely on to regulate their emotions.  
+- **Feasibility:** The idea is technically achievable within the scope of the project and adaptable to future iterations.  
+- **Differentiation:** By incorporating an **“emotional journey” approach** combined with a **logbook feature for self-reflection**, the idea stood out from existing music platforms.  
+
+Overall, the chosen concept aligned perfectly with the semester’s goal of designing a tool that contributes to **mental health, emotional regulation, and personal growth**, while remaining practical and innovative.
+
 
 ---
 
