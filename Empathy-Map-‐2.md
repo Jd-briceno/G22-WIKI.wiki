@@ -106,7 +106,7 @@ Ultimately, their success is measured by **thriving academically while feeling e
 
 
 📎 **Empathy Map 1 – Jiwoo Kim Park**
-<img width="783" height="897" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/7f463f45-9f7d-4d8b-8417-e20d923eeebf" />
+<img height="1000" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/7f463f45-9f7d-4d8b-8417-e20d923eeebf" />
 
 
 
@@ -220,7 +220,7 @@ For Alejandro, success means **excelling in his academic career while nurturing 
 
 ---
 📎 **Empathy Map 2 – Daniel Alejandro Rojas**  
-<img width="786" height="897" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/52800df3-1d5f-4ba1-b3af-ed5bee7250a7" />
+<img height="1000" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/52800df3-1d5f-4ba1-b3af-ed5bee7250a7" />
 
 *📝 Note: The image may appear too large and some text might be hard to read here.  
 Please refer to the PDF at the end for a complete and clear version.*  
