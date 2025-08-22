@@ -136,7 +136,7 @@ Influencers say:
 
 ---
 
-<img width="2254" height="2487" alt="Empathy Map Template" src="https://github.com/user-attachments/assets/dce0b96e-f520-4ff2-b9b4-950fc8f09586" />
+<img height="1000" alt="Empathy Map Template" src="https://github.com/user-attachments/assets/dce0b96e-f520-4ff2-b9b4-950fc8f09586" />
 
 [Empathy Map Member 4.pdf](https://github.com/user-attachments/files/21929453/Empathy.Map.Template.pdf)
 
