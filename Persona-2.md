@@ -12,4 +12,5 @@ We are empathizing with **Jiwoo**, a 21-year-old Korean exchange student current
 ## Alejandro Ramírez  
 We are empathizing with **Alejandro**, a 39-year-old Colombian physics professor at a *major University*, who has a strong passion for progressive and heavy metal music. Alejandro balances a demanding teaching and research schedule with family life. His days are filled with academic commitments, grading, and mentoring graduate students. He relies on music, especially metal, not only as an outlet for stress but also as a source of inspiration and energy while working late hours or preparing complex lectures.  
 
-![Alejandro Persona](path/to/alejandro-image.png)
+<img height="1000" alt="Persona 2 (1)" src="https://github.com/user-attachments/assets/c5c84ef1-9af5-4f12-996a-a2a775ee9d8c" />
+
