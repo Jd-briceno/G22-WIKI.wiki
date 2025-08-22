@@ -60,7 +60,7 @@ Key user pain points were highlighted, such as:
 ---
 
 ## Mural
-<img src="https://github.com/user-attachments/assets/bd7d0c88-eabd-4dc2-9ff3-ec8a83e7183c" alt="MS3_2025-08-22_14-00-06" width="600" />
+<img src="https://github.com/user-attachments/assets/bd7d0c88-eabd-4dc2-9ff3-ec8a83e7183c" alt="MS3_2025-08-22_14-00-06" width="1000" />
 
 
 
