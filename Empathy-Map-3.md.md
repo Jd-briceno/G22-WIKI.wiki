@@ -1,11 +1,8 @@
-# **Empathy Maps**
+# **Empathy Map**
 
-This page contains two empathy maps created for **OrbitSounds**.  
-Each map is structured with project information, user description, goals, insights, and evidence.  
+This page contains an empathy map created for **OrbitSounds**, which is structured with project information, user description, goals, insights, and evidence.  
 
 ---
-
-# **Empathy Map 1**
 
 ## **Project Information**
 - **Project Name:** OrbitSounds  
