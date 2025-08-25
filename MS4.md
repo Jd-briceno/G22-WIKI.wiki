@@ -49,22 +49,24 @@ Axel Gilberto, a 28-year-old Colombian Master’s degree student in **Data Scien
 
 ## 3. Problems–Alternatives–Solutions (PAS Diagram)  
 
-*(At least 12 PAS for groups of 6. Fill the table below.)*  
-
 | Problem | Alternative(s) | Proposed Solution |
 |---------|----------------|-------------------|
-| P1.     |                |                   |
-| P2.     |                |                   |
-| P3.     |                |                   |
-| P4.     |                |                   |
-| P5.     |                |                   |
-| P6.     |                |                   |
-| P7.     |                |                   |
-| P8.     |                |                   |
-| P9.     |                |                   |
-| P10.    |                |                   |
-| P11.    |                |                   |
-| P12.    |                |                   |
+| P1. Users cannot find music that matches their real-time emotions in existing platforms. | Rely on generic playlists, mood tags, or manually searching songs. | OrbitSounds applies NLP-based sentiment analysis of multilingual lyrics combined with metadata (tempo, energy) to classify songs into emotion categories and generate context-aware playlists. |
+| P2. International students (e.g., Jiwoo) face cultural and language barriers when trying to discover relatable music abroad. | Use local playlists or switch platforms depending on region. | Integrate Spotify API and multilingual lyric databases to recommend songs across cultures, making emotional discovery independent of language or location. |
+| P3. Users experience information overload when presented with millions of tracks on streaming platforms. | Follow curated playlists or trending charts, which often ignore personal needs. | Implement an adaptive recommendation engine that filters songs based on emotion, cultural relevance, and personal history stored in the Longbook. |
+| P4. Current platforms fail to provide continuity or reflection on users’ emotional journeys with music. | Users manually track playlists or journals. | OrbitSounds introduces a **Longbook**, a personal log that records mood selections, playlists, and emotional shifts over time, enabling longitudinal self-reflection and analytics. |
+| P5. Not all users are comfortable with emotion-based personalization at first. | Use standard streaming apps as traditional players. | OrbitSounds offers a **dual mode**: a standard music player for regular use and an emotion-based recommender for users who want deeper personalization. |
+| P6. Users in areas with limited internet access cannot rely on streaming-only platforms. | Download songs manually or use alternative offline players. | Enable **offline mode** with encrypted local caching of playlists, ensuring uninterrupted access to emotion-based recommendations. |
+| P7. Friends and communities lack integrated tools to share music experiences in real time. | Use third-party apps (e.g., Discord, Zoom) to share sessions. | OrbitSounds implements **“Listen Together”** and **mixed sessions** features, synchronizing playback across devices with low-latency protocols. |
+| P8. Heavy music listeners (e.g., Alejandro) need focus-oriented playlists that balance intensity and duration. | Build playlists manually or use limited “focus” categories. | Enhance recommendations by combining audio features (BPM, loudness, complexity) with user context (time, workload) to deliver personalized focus sessions. |
+| P9. Current recommender systems are opaque (“black box”) and do not provide users with transparency. | Blind trust in algorithmic suggestions. | OrbitSounds incorporates explainable AI techniques, showing users why a track is recommended (e.g., “This song matches your selected emotion: energetic + progressive metal”). |
+| P10. Emotion detection is often limited to pre-labeled genres or vague “mood” tags. | Platforms rely on simplistic labels like “Happy” or “Chill.” | OrbitSounds leverages a hybrid model: sentiment analysis of lyrics, acoustic features (tempo, key, energy), and user-tagged emotions for precise classification. |
+| P11. Users may struggle to transition emotionally through music (e.g., from stress to calmness). | Manually switch between unrelated playlists. | OrbitSounds implements **emotional trajectory modeling**, creating playlists that gradually shift users from one state to another (e.g., stress → relaxation). |
+| P12. Multilingual lyrics remain underutilized in recommendation engines. | Users are restricted to songs in languages they understand. | Perform cross-lingual sentiment analysis using NLP models trained on multilingual corpora, enabling recommendations independent of language barriers. |
+| P13. Current platforms rarely provide advanced analytics to stakeholders (e.g., analysts, researchers). | Analysts use third-party tools with limited granularity. | OrbitSounds generates anonymized usage dashboards (e.g., correlations between mood and genre, cultural patterns) accessible to researchers and industry stakeholders. |
+| P14. Users may be concerned about privacy when providing personal emotional data. | Avoid emotion-based services due to trust issues. | Ensure **data privacy and compliance** by anonymizing mood data, applying encryption for logs, and allowing users full control over what is stored in their Longbook. |
+| P15. Integration with external APIs (Spotify, lyrics DBs) may create dependency risks. | Depend solely on single APIs, leading to limitations if access changes. | OrbitSounds adopts a modular architecture, integrating Spotify API for tracks but maintaining backup access to open-source datasets and internal metadata pipelines. |
+
 
 ---
 
