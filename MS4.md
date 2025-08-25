@@ -16,15 +16,34 @@ To complement the recommendation system, OrbitSounds also provides a **Longbook*
 
 ## 2. Extra Persona (Analytics Persona)  
 
-| Attribute            | Description |
-|----------------------|-------------|
-| **Name**             |             |
-| **Age**              |             |
-| **Role/Occupation**  |             |
-| **Goals**            |             |
-| **Frustrations**     |             |
-| **Expectations**     |             |
-| **Quote**            |             |
+
+<img width="1000" alt="Axel" src="https://github.com/user-attachments/assets/9afcfbdd-bab3-4079-bb29-c56603dc106e" />
+
+## Basic Info
+- **Name:** Axel Gilberto  
+- **Age:** 28  
+- **Location:** Colombia  
+- **Occupation:** Master’s student in Data Science and Human-Computer Interaction, Part-time Teaching Assistant  
+- **Devices:** OPPO Find X6 Pro, ASUS TUF Gaming 15, Sony WH-1000XM5 headphones  
+
+## Persona Description
+Axel Gilberto, a 28-year-old Colombian Master’s degree student in **Data Science and Human-Computer Interaction**. Unlike direct users of OrbitSounds, Axel plays the role of an **analyst and observer**: his interest is in how people interact emotionally with technology and music. **Bold, unconventional, and curious**, Axel questions standards and breaks molds in order to discover deeper insights about user behavior. His focus is on **measuring emotional impact, validating hypotheses, and improving the emotional-music journey** through evidence-based findings.
+
+## Goals
+- Develop new models that link **data science and emotional well-being**.  
+- Discover patterns in how music influences user moods.  
+- Translate research into **better emotional AI experiences**.  
+
+## Desires
+- To challenge conventional UX evaluation methods.  
+- To build tools that can capture **subtle emotional shifts**.  
+- To merge academic research with **real-world applications**.  
+
+## Pain Points
+- Struggles with **bridging quantitative data and human emotion**.  
+- Finds current tools for emotional validation **too rigid or incomplete**.  
+- Needs constant balance between **academic theory and practical impact**.  
+
 
 ---
 
