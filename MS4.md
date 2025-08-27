@@ -89,7 +89,16 @@ Axel Gilberto, a 28-year-old Colombian Master’s degree student in **Data Scien
 ## 5. Business Questions  
 
 You need **10 questions**, distributed as:  
-- Type 1: 1 question  
+- Type 1: 
+
+* What is the average time users spend per session listening to music in the app?
+
+Why Type 1? This focuses on usage metrics (session duration), which are part of the technical telemetry of the app and help understand engagement at a quantitative level.
+
+* How long does it take on average for the app to load and recommend a playlist after the user inputs their current emotion?
+
+Why Type 1? This is a performance measurement question (latency/load time), directly related to technical efficiency and responsiveness of the app.
+
 - Type 2: 4 questions  
 - Type 3: 3 questions  
 - Type 4: 1 question  
