@@ -96,23 +96,26 @@ Axel Gilberto, a 28-year-old Colombian Master’s degree student in **Data Scien
 - **Question 2:** How long does it take on average for the app to load and recommend a playlist after the user inputs their current emotion?  
   - **Why Type 1?** This is a performance measurement question (latency/load time), directly related to technical efficiency and responsiveness of the app.  
 
-- Type 2: 4 questions  
-- Type 3: 3 questions  
-- Type 4: 1 question  
-- Type 5: 1 question  
 
-**Format (fill in below):**  
+### Type 2
+- **Question 1:** 
 
-1. **Type 1 (Descriptive):** …  
-2. **Type 2 (Diagnostic):** …  
-3. **Type 2 (Diagnostic):** …  
-4. **Type 2 (Diagnostic):** …  
-5. **Type 2 (Diagnostic):** …  
-6. **Type 3 (Predictive):** …  
-7. **Type 3 (Predictive):** …  
-8. **Type 3 (Predictive):** …  
-9. **Type 4 (Prescriptive):** …  
-10. **Type 5 (Strategic):** …  
+  - **Why Type 2?
+
+### Type 3
+- **Question 1:** 
+
+  - **Why Type 3?
+
+### Type 4
+- **Question 1:** 
+
+  - **Why Type 4?
+
+### Type 5
+- **Question 1:** 
+
+  - **Why Type 5?
 
 ---
 
