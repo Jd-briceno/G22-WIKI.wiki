@@ -261,6 +261,8 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 ## Type 5
 **Q1:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
 *Explanation:* Combines feature improvement with revenue opportunities from aggregated insights. (Feeds Circle 3 & 5 – Playlist Usage & Selection / Social & Mood Correlation)
+
+---
 <img width="1891" alt="VDMap (1)" src="https://github.com/user-attachments/assets/2a07438f-7b30-4520-a637-1099412477fe" />
 
 
