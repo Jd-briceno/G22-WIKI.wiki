@@ -141,9 +141,25 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
   - **Why Type 2?
 
 ### Type 3
-- **Question 1:** 
+- **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?
 
-  - **Why Type 3?
+  - **Why Type 3?** Measuring early engagement with the Longbook is critical to determine whether the feature delivers initial value. If weekly adoption is low, this may indicate the need to redesign its onboarding flow, improve integration with the main experience, or even reconsider its presence in the product roadmap.
+
+- **Question 2:** What fraction of playback sessions start with a manual emotional state selection versus automatic recommendations?
+
+  - **Why Type 3?** This metric identifies whether users prefer to explicitly control their emotional input or rely on the system’s automation. Understanding this balance helps prioritize development efforts—either improving the user interface for manual input or investing further in the accuracy of automatic emotion detection.
+
+- **Question 3:** How many users rely exclusively on the traditional player mode after 30 days of usage?
+
+  - **Why Type 3?** By measuring the proportion of users who never interact with the emotion-based features, OrbitSounds can evaluate whether maintaining the dual approach (traditional playback + emotion-aware experience) is justified. If the percentage is high, it validates the coexistence of both modes; if low, simplification may be considered.
+
+- **Question 4:** Which genres or artists discovered through emotion-based recommendations are replayed within the following 7 days?
+
+  - **Why Type 3?** This question validates the effectiveness of the cultural discovery feature. If recommendations drive repeated engagement with new music, it confirms the feature’s value in user retention and differentiation. Conversely, if replay rates are minimal, adjustments to recommendation algorithms or feature relevance should be evaluated.
+
+- **Question 5:** What is the rate of users consulting their emotional history in the Longbook after receiving a weekly summary notification?
+
+  - **Why Type 3?** This analysis measures the impact of notifications in driving interaction with the Longbook. High consultation rates justify keeping or enhancing notifications, while low engagement may suggest revisiting their frequency, format, or necessity.
 
 ### Type 4
 - **Question 1:** 
