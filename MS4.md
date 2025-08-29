@@ -128,102 +128,124 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 
 ## 5. Business Questions  
 
-### Type 1
+# 5. Business Questions
+
+## Type 1 – App's Telemetry
 
 - **Question 1:** What is the average time users spend per session listening to music in the app?  
-  - **Why Type 1?** This focuses on usage metrics (session duration), which are part of the technical telemetry of the app and help understand engagement at a quantitative level.  
+  -**Why Type 1?** This focuses on usage metrics (session duration), which are part of the technical telemetry of the app and help understand engagement at a quantitative level.
 
 - **Question 2:** How long does it take on average for the app to load and recommend a playlist after the user inputs their current emotion?  
-  - **Why Type 1?** This is a performance measurement question (latency/load time), directly related to technical efficiency and responsiveness of the app.  
+  -**Why Type 1?** This is a performance measurement question (latency/load time), directly related to technical efficiency and responsiveness of the app.
 
 - **Question 3:** How often does the app experience crashes or unexpected stops during peak usage hours?  
-  - **Why Type 1?** Monitoring crash frequency helps the development team understand stability issues and identify areas for technical improvements.  
+  -**Why Type 1?** Monitoring crash frequency helps the development team understand stability issues and identify areas for technical improvements.
 
 - **Question 4:** What percentage of users encounter slow streaming or buffering issues in offline mode?  
-  - **Why Type 1?** This measures system performance under offline caching constraints, helping developers optimize local storage and playback efficiency.  
+  -**Why Type 1?** This measures system performance under offline caching constraints, helping developers optimize local storage and playback efficiency.
 
 ---
 
-### Type 2
+## Type 2 – Direct User Experience Improvement
 
-- **Question 1:** Do users feel the emotion-based playlist recommendations accurately reflect their current mood?  
-  - **Why Type 2?** This question focuses on direct user experience and evaluates whether the feature aligns with the user’s emotional context, improving daily interactions.  
+- **Question 1:** How accurately do users perceive that emotion-based playlist recommendations reflect their current mood?  
+  -**Why Type 2?** Understanding the perceived accuracy of emotion-based recommendations allows the team to align the app’s suggestions with real user emotions. This feedback is essential for refining recommendation algorithms and ensuring the app provides a satisfying and emotionally resonant experience.
 
 - **Question 2:** How many users interact with the Longbook after receiving a reminder notification?  
-  - **Why Type 2?** Understanding engagement with notifications helps improve user experience by adjusting timing and format for better daily usage.  
+  -**Why Type 2?** Tracking engagement after notifications informs whether reminder timing, content, and presentation effectively encourage users to explore the Longbook, helping to increase feature adoption and retention.
 
 - **Question 3:** Which UI elements are most frequently used to select or adjust mood inputs?  
-  - **Why Type 2?** This insight helps refine the interface for smoother, more intuitive daily interaction with the app.  
+  -**Why Type 2?** Analyzing user interactions with UI components provides insight into usability and intuitiveness. This information guides design improvements to make mood selection seamless and enjoyable.
 
-- **Question 4:** Are users completing collaborative playlist sessions with friends, and how often?  
-  - **Why Type 2?** Observing social interaction frequency informs enhancements to shared playlist features for improved engagement.  
+- **Question 4:** How often do users complete collaborative playlist sessions with friends?  
+  -**Why Type 2?** Measuring social interactions highlights the importance of collaborative features. Frequent usage indicates strong social engagement, while low participation signals potential for redesigning or better promoting these features.
 
 - **Question 5:** How satisfied are users with playlist transitions between focus and relaxation modes?  
-  - **Why Type 2?** This addresses the daily experience of mood-based transitions, helping optimize the algorithm for a smoother user journey.  
+  -**Why Type 2?** Satisfaction with mood transitions reflects the quality of the user experience. Feedback helps the team fine-tune algorithmic adjustments and ensures the app supports smooth emotional journeys for users.
 
 ---
 
-### Type 3
+## Type 3 – Features Analysis
 
 - **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
-  - **Why Type 3?** Measuring early engagement with the Longbook is critical to determine whether the feature delivers initial value. If weekly adoption is low, this may indicate the need to redesign its onboarding flow, improve integration with the main experience, or even reconsider its presence in the product roadmap.  
+  -**Why Type 3?** Measuring early engagement with the Longbook is critical to determine whether the feature delivers initial value. If weekly adoption is low, this may indicate the need to redesign its onboarding flow, improve integration with the main experience, or even reconsider its presence in the product roadmap.
 
 - **Question 2:** What fraction of playback sessions start with a manual emotional state selection versus automatic recommendations?  
-  - **Why Type 3?** This metric identifies whether users prefer to explicitly control their emotional input or rely on the system’s automation. Understanding this balance helps prioritize development efforts—either improving the user interface for manual input or investing further in the accuracy of automatic emotion detection.  
+  -**Why Type 3?** This metric identifies whether users prefer to explicitly control their emotional input or rely on the system’s automation. Understanding this balance helps prioritize development efforts—either improving the user interface for manual input or investing further in the accuracy of automatic emotion detection.
 
 - **Question 3:** How many users rely exclusively on the traditional player mode after 30 days of usage?  
-  - **Why Type 3?** By measuring the proportion of users who never interact with the emotion-based features, OrbitSounds can evaluate whether maintaining the dual approach (traditional playback + emotion-aware experience) is justified. If the percentage is high, it validates the coexistence of both modes; if low, simplification may be considered.  
+  -**Why Type 3?** By measuring the proportion of users who never interact with the emotion-based features, OrbitSounds can evaluate whether maintaining the dual approach (traditional playback + emotion-aware experience) is justified. If the percentage is high, it validates the coexistence of both modes; if low, simplification may be considered.
 
 - **Question 4:** Which genres or artists discovered through emotion-based recommendations are replayed within the following 7 days?  
-  - **Why Type 3?** This question validates the effectiveness of the cultural discovery feature. If recommendations drive repeated engagement with new music, it confirms the feature’s value in user retention and differentiation. Conversely, if replay rates are minimal, adjustments to recommendation algorithms or feature relevance should be evaluated.  
+  -**Why Type 3?** This question validates the effectiveness of the cultural discovery feature. If recommendations drive repeated engagement with new music, it confirms the feature’s value in user retention and differentiation. Conversely, if replay rates are minimal, adjustments to recommendation algorithms or feature relevance should be evaluated.
 
 - **Question 5:** What is the rate of users consulting their emotional history in the Longbook after receiving a weekly summary notification?  
-  - **Why Type 3?** This analysis measures the impact of notifications in driving interaction with the Longbook. High consultation rates justify keeping or enhancing notifications, while low engagement may suggest revisiting their frequency, format, or necessity.  
+  -**Why Type 3?** This analysis measures the impact of notifications in driving interaction with the Longbook. High consultation rates justify keeping or enhancing notifications, while low engagement may suggest revisiting their frequency, format, or necessity.
 
 - **Question 6:** Which new app features (e.g., mood challenges, collaborative sessions) receive the highest adoption within 30 days of release?  
-  - **Why Type 3?** Evaluating early adoption rates helps the business decide whether to expand, adjust, or remove newly implemented features.  
+  -**Why Type 3?** Early adoption metrics indicate whether newly introduced features resonate with users. High adoption suggests strong interest and justifies further development, while low adoption can guide feature refinement or removal to focus resources efficiently.
 
-- **Question 7:** How does the use of wearable integration (heart rate/activity) impact engagement with emotion-adaptive playlists?  
-  - **Why Type 3?** This insight helps assess the value of the wearable-based feature, guiding decisions about future enhancements or UI improvements.  
-
----
-
-### Type 4
-
-- **Question 1:** What are the geographical patterns of user engagement across different cities and times?  
-  - **Why Type 4?** Understanding user distribution allows the business to identify high-demand markets for potential monetization, partnerships, or targeted marketing campaigns.  
-
-- **Question 2:** Which demographic groups interact most with premium features, and how can this data be used for strategic collaborations?  
-  - **Why Type 4?** Identifying profitable user segments helps the business develop third-party partnerships or marketing strategies to maximize revenue.  
+- **Question 7:** How does wearable integration (heart rate/activity) affect engagement with emotion-adaptive playlists?  
+  -**Why Type 3?** Tracking engagement with wearable-linked features shows whether these integrations enhance the emotional personalization of playlists. Insights from this analysis guide both feature expansion and marketing strategies for connected device users.
 
 ---
 
-### Type 5
+## Type 4 – Benefits from Data
 
-- **Question 1:** Which social features (friend playlists, constellation achievements, collaborative sessions) drive the highest user retention and engagement, and how can partnerships with music labels amplify this effect?  
-  - **Why Type 5?** This merges **feature analysis (Type 3)**—evaluating the effectiveness of social features—with **benefits from data (Type 4)**—exploring how strategic partnerships can leverage these insights to increase engagement and revenue.  
+- **Question 1:** What are the geographical patterns of user engagement across cities and times?  
+  -**Why Type 4?** Understanding where and when users are most active allows the team to tailor content, plan targeted campaigns, and identify emerging markets. These insights can support monetization, regional promotions, or infrastructure optimization to handle peak loads effectively.
 
-- **Question 2:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to create monetizable insights for third-party wellness or lifestyle apps?  
-  - **Why Type 5?** Combines **feature analysis (Type 3)**—assessing how well the playlist recommendation feature adapts to user context—with **benefits from data (Type 4)**—examining how aggregated insights can create additional revenue streams while respecting privacy.
+- **Question 2:** Which demographic groups interact most with premium features, and how can this inform strategic collaborations?  
+  -**Why Type 4?** Identifying which user segments are most engaged with paid features helps the business prioritize partnerships and marketing. For example, collaborations with brands or lifestyle apps can be designed to appeal to the most profitable demographics, maximizing ROI and long-term retention.
 
+---
+
+## Type 5 – Mixed / Strategic Insight
+
+- **Question 1:** Which social features (friend playlists, constellation achievements, collaborative sessions) drive the highest user retention, and how can partnerships with music labels amplify this effect?  
+  -**Why Type 5?** This combines analysis of feature effectiveness (Type 3) with strategic data benefits (Type 4). By understanding which social interactions keep users engaged, and then leveraging partnerships with music labels, the app can create more compelling experiences while opening opportunities for co-branded promotions or exclusive content.
+
+- **Question 2:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
+  -**Why Type 5?** Integrating behavioral and wearable data with emotion-based features enables highly personalized recommendations. This not only improves the user experience but also creates valuable insights that can be offered to partners in wellness, lifestyle, or mental health sectors, generating revenue opportunities while maintaining user privacy.
 
 ---
 
 ## 6. VD Map  
 
-*(Map the Business Questions to Data Sources. Fill the table below.)*  
+## Type 1
+**Q1:** What is the average time users spend per session listening to music in the app?  
+*Explanation:* Measures app session duration to monitor performance and user engagement. (Feeds Circle 1 – App Session Analysis)
 
-| Business Question | Data Source(s) |
-|-------------------|----------------|
-| Q1                |                |
-| Q2                |                |
-| Q3                |                |
-| Q4                |                |
-| Q5                |                |
-| Q6                |                |
-| Q7                |                |
-| Q8                |                |
-| Q9                |                |
-| Q10               |                |
+## Type 2
+**Q1:** Do users feel the emotion-based playlist recommendations accurately reflect their current mood?  
+*Explanation:* Evaluates user perception of playlist relevance, improving daily interaction with the app. (Feeds Circle 4 – Mood & Context Analysis)
+
+**Q2:** How many users interact with the Longbook after receiving a reminder notification?  
+*Explanation:* Tracks engagement with reminders to optimize notification strategy and user experience. (Feeds Circle 2 – Longbook Engagement)
+
+**Q3:** Which UI elements are most frequently used to select or adjust mood inputs?  
+*Explanation:* Helps refine the interface for smoother, more intuitive daily interactions. (Feeds Circle 4 – Mood & Context Analysis)
+
+**Q4:** Are users completing collaborative playlist sessions with friends, and how often?  
+*Explanation:* Observes social interaction to enhance shared playlist features and engagement. (Feeds Circle 5 – Social & Mood Correlation)
+
+## Type 3
+**Q1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
+*Explanation:* Evaluates early adoption and value of the Longbook feature. (Feeds Circle 2 – Longbook Engagement)
+
+**Q2:** What fraction of playback sessions start with a manual emotional state selection versus automatic recommendations?  
+*Explanation:* Determines user preference for manual vs automatic playlist selection. (Feeds Circle 3 – Playlist Usage & Selection)
+
+**Q3:** Which new app features (e.g., mood challenges, collaborative sessions) receive the highest adoption within 30 days of release?  
+*Explanation:* Assesses success of new features to guide future updates. (Feeds Circle 3 – Playlist Usage & Selection)
+
+## Type 4
+**Q1:** What are the geographical patterns of user engagement across different cities and times?  
+*Explanation:* Identifies high-demand markets for potential monetization or strategic partnerships. (Feeds Circle 1 – App Session Analysis)
+
+## Type 5
+**Q1:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
+*Explanation:* Combines feature improvement with revenue opportunities from aggregated insights. (Feeds Circle 3 & 5 – Playlist Usage & Selection / Social & Mood Correlation)
+
 
 ---
