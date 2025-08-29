@@ -18,6 +18,54 @@ To complement the recommendation system, OrbitSounds also provides a **Longbook*
 ## 3. Context Canvas
 
 
+## Problem
+Users are overwhelmed by digital music content and recommendation systems that fail to capture real-time emotional context. Those seeking music as an emotional companion often face dissatisfaction, as current platforms rely on historical listening data and popularity trends, neglecting emotional nuances, cultural diversity, and multilingual lyrics.
+
+## Solution Statement
+OrbitSounds delivers adaptive, emotion-aware playlists while enabling users to log and reflect on emotional journeys in the Longbook. OpenAI integration provides real-time sentiment analysis, predictive insights, and pattern detection. Offline support ensures accessibility, and wearable, calendar, and Bluetooth/QR interactions provide a personalized music experience for focus, stress relief, and emotional well-being.
+
+## Personas & Features
+
+**Jiwoo Kim Park (21, Exchange Student):** Adjusting to Bogotá, coping with homesickness and academic stress. *Feature:* Emotion-adaptive playlists for study and relaxation. *Interaction:* Tap or swipe to select mood. *Outcome:* Improved focus and emotional balance.
+
+**Daniel Alejandro Rojas (39, Professor):** Balances teaching, research, and mentoring. *Feature:* Concentration and stress-relief playlists. *Interaction:* Schedule or select adaptive playlists. *Outcome:* Maintains productivity and emotional regulation.
+
+**Ana (20, Engineering Student):** Faces high academic pressure. *Feature:* Rapid mood management. *Interaction:* Slider or shake for quick mood selection. *Outcome:* Efficient transition between study and relaxation.
+
+**Axel Gilberto (28, Analyst):** Observes emotional-music interactions for research. *Feature:* Analytics & emotional journey dashboard. *Interaction:* Filter, export charts, review trends. *Outcome:* Generates insights and validates emotional UX models.
+
+### Environmental Conditions
+Libraries, dorms, classrooms, labs, commuting, home, cafés, and outdoor spaces. Variable light, noise, and network conditions. Social use: shared playlists, joint listening, mood challenges. Private use: Longbook entries, offline listening.
+
+### Data & Periodicity
+Real-time mood inputs, continuous playlist interactions, daily or per-session Longbook entries, periodic or real-time wearable data, and social interactions such as friend suggestions and constellation achievements.
+
+### Constraints
+Offline playback, local caching, low-latency performance, battery efficiency, GDPR-compliant handling of personal, emotional, and social data. Scalable friend-based interactions and playlist sharing.
+
+## App
+OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for friend interactions. It stores mood logs, playlist activity, Longbook entries, offline music caches, and social data locally. Queries system sensors (accelerometer, gyroscope, GPS, microphone) for interactions and context. Unlike similar apps (Spotify, Apple Music, Calm), OrbitSounds combines real-time emotion-aware recommendations, Longbook reflection, and interactive social features with offline support.
+
+## Backend Services
+
+**Spotify API:** Streams songs, retrieves metadata, manages playlists via REST API.  
+
+**OpenAI API:** Performs sentiment analysis, emotion prediction, Longbook insights, and playlist optimization via REST API.  
+
+**Cloud Database (Firebase/Supabase):** Stores moods, Longbook entries, preferences, and analytics; synchronizes offline data via REST API/SDK.  
+
+**Analytics Dashboard:** Visualizes trends, engagement, and playlist performance via REST API/SDK.  
+
+**Notification Service (FCM):** Sends mood-based nudges, adaptive playlist suggestions, and achievement updates via REST API.  
+
+**Constraints:** High concurrency, GDPR-compliant storage, offline caching sync, and low-latency playlist adaptation.
+
+
+
+<img width="1000"  alt="ContextCanvas" src="https://github.com/user-attachments/assets/8094bd61-1848-40f4-a1f8-2e57d2b2a31a" />
+
+
+
 ---
 ## 4. Personas
 
