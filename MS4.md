@@ -212,6 +212,21 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 
 ## 6. VD Map  
 
+> **Note:**  
+> For this exercise, we selected a total of **10 business questions** as recommended.  
+> The distribution of questions per type is as follows:
+> 
+> - **Type 1 (App Telemetry):** 1 question  
+> - **Type 2 (Direct User Experience Improvement):** 4 questions  
+> - **Type 3 (Feature Analysis):** 3 questions  
+> - **Type 4 (Benefits from Data / Monetization):** 1 question  
+> - **Type 5 (Combined Insights / Multi-Purpose):** 1 question  
+> 
+> These questions were chosen to provide a comprehensive overview of app performance, user experience, feature utilization, and potential monetization opportunities. Each question is mapped to the VD Map to show its corresponding **input databases, transformations (aggregates), and visualizations**.
+
+---
+
+
 ## Type 1
 **Q1:** What is the average time users spend per session listening to music in the app?  
 *Explanation:* Measures app session duration to monitor performance and user engagement. (Feeds Circle 1 – App Session Analysis)
@@ -246,6 +261,9 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 ## Type 5
 **Q1:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
 *Explanation:* Combines feature improvement with revenue opportunities from aggregated insights. (Feeds Circle 3 & 5 – Playlist Usage & Selection / Social & Mood Correlation)
+<img width="1891" alt="VDMap (1)" src="https://github.com/user-attachments/assets/2a07438f-7b30-4520-a637-1099412477fe" />
+
+
 
 
 ---
