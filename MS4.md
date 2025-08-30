@@ -208,6 +208,21 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 - **Question 2:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
   - **Why Type 5?** Integrating behavioral and wearable data with emotion-based features enables highly personalized recommendations. This not only improves the user experience but also creates valuable insights that can be offered to partners in wellness, lifestyle, or mental health sectors, generating revenue opportunities while maintaining user privacy.
 
+- **Question 3:** What is the correlation between notification-triggered Longbook visits, the frequency of emotional history consultation, and potential revenue opportunities from mindfulness or journaling partnerships?
+  - **Why Type 5?** This combines direct user experience improvement (Type 2) by checking if notifications drive Longbook use, feature analysis (Type 3) by measuring how often emotional history is revisited, and benefits from data (Type 4) by identifying opportunities to monetize journaling behavior via partnerships. It shows whether notifications are effective, whether the Longbook delivers real engagement value, and whether that behavior can support external partnerships, strengthening both retention and revenue streams.
+
+- **Question 4:** Which demographic groups show the strongest engagement with emotion trajectory modeling, and how does this impact average session stability and crash frequency, shaping where to allocate engineering resources?
+  - **Why Type 5?** This links demographic insights (Type 4) with feature engagement (Type 3) and technical telemetry (Type 1). It asks not just who uses emotion trajectory modeling, but how their usage impacts app performance. Helps the team prioritize engineering resources by understanding which demographic-feature combinations create the heaviest technical demands. Strategically, it aligns product optimization with profitable user groups.
+
+- **Question 5:** Which cultural discovery playlists have the highest replay rate within 7 days, and how does streaming performance across regions influence opportunities for regional partnerships?
+  - **Why Type 5?** This ties feature success (Type 3) with user experience signals (Type 2), adds in technical performance by geography (Type 1), and extends to partnership opportunities (Type 4). Provides a data-driven path to expand cultural discovery by identifying both strong user interest (high replay) and regional technical readiness (performance). This creates a foundation for regional label or festival partnerships.
+
+- **Question 6:** How does collaborative listening session stability (latency/crash rates) influence completion rates, and what role do these sessions play in driving retention that can support label partnerships?
+  - **Why Type 5?** It combines telemetry (Type 1) for session stability, user experience (Type 2) for completion, feature analysis (Type 3) for retention, and data benefits (Type 4) for potential industry collaborations. Shows whether collaborative listening is technically robust, whether users finish sessions, and whether the feature keeps people coming back. This insight can justify investment in better infrastructure and pitch collaborations to music labels.
+
+- **Question 7:** How does session length vary depending on whether users are in traditional playback mode or emotion-adaptive mode, and how can this insight guide premium feature promotion strategies?
+  - **Why Type 5?** This connects telemetry (Type 1) on session duration with feature preference (Type 3), then uses that insight to shape business strategy (Type 4) for promoting premium features. If emotion-adaptive mode drives longer sessions, it’s a clear signal to market premium subscriptions around that feature. If traditional mode dominates, it suggests refining adaptive recommendations or positioning them differently.
+
 ---
 
 ## 6. VD Map  
