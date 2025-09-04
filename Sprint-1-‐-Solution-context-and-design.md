@@ -88,7 +88,7 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 
 
 
-<img width="1800" alt="Context Canvas Final" src="https://github.com/user-attachments/assets/22727297-241c-43a8-8f71-c1d67b2d3832" />
+<img heigth="1600" alt="Context Canvas Final" src="https://github.com/user-attachments/assets/22727297-241c-43a8-8f71-c1d67b2d3832" />
 
 
 
