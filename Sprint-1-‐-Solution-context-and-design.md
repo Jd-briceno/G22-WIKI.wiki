@@ -173,7 +173,7 @@ Ana is a 20-year-old Colombian student from Medellín, currently studying System
 - Difficulty balancing ambition with personal well-being  
 - Loneliness after moving away from her family  
 - Challenges adjusting socially in a new city  
-<img height="1600" alt="Persona 3" src="https://github.com/user-attachments/assets/76fe2b50-f382-4e09-98bc-0b8e49a4873a" />
+<img width="1600" alt="Persona 3" src="https://github.com/user-attachments/assets/76fe2b50-f382-4e09-98bc-0b8e49a4873a" />
 ---
 
 ### Analytics
