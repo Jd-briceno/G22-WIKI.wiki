@@ -72,6 +72,8 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 ### Prospective
 
 ### Analytics
+<img width="1600" alt="Axel Definitive" src="https://github.com/user-attachments/assets/1ed04ac8-932f-4188-af20-32084fd0812d" />
+
 
 ---
 ## 5. Empathy Maps
