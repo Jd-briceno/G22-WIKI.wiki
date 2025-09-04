@@ -87,7 +87,7 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 **Constraints:** High concurrency, GDPR-compliant storage, offline caching sync, and low-latency playlist adaptation.
 
 
-<img width="1800" alt="Canvas Final" src="https://github.com/user-attachments/assets/f67047ca-2bf6-4b4f-9d05-c180b719c1dd" />
+<img width="2000" alt="Canvas Final" src="https://github.com/user-attachments/assets/f67047ca-2bf6-4b4f-9d05-c180b719c1dd" />
 
 
 
