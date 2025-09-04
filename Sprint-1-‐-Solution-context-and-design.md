@@ -122,6 +122,7 @@ Jiwoo is a 21-year-old South Korean exchange student living in Bogotá and study
 - Overwhelmed by university workload without strong support  
 
 
+<img width="1600" alt="Persona 1 (1)" src="https://github.com/user-attachments/assets/024d6cbb-59e9-46a3-a735-e38d0f09abcb" />
 
 
 ---
