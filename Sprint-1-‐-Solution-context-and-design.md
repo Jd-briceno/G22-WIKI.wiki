@@ -213,7 +213,81 @@ Unlike direct users of OrbitSounds, Axel plays the role of an **analyst and obse
 - [**Empathy Map 5**](https://github.com/Jd-briceno/G22-WIKI/wiki/Empathy-Map-%E2%80%90-Carlos-Penuela)
 
 ---
-## 6. Business Questions
+# 6. Business Questions
+
+For this project, we selected a total of **14 business questions** as required.  
+The distribution across types is as follows:
+
+- **Type 1 (App’s Telemetry):** 2 questions  
+- **Type 2 (Direct User Experience Improvement):** 4 questions  
+- **Type 3 (Features Analysis):** 4 questions  
+- **Type 4 (Benefits from Data):** 2 questions  
+- **Type 5 (Mixed / Strategic Insight):** 2 questions  
+
+These questions provide a comprehensive perspective, covering app performance, user experience, feature evaluation, monetization insights, and strategic opportunities.
+
+---
+
+## Type 1 – App’s Telemetry
+
+- **Question 1:** What is the average time users spend per session listening to music in the app?  
+  - **Why Type 1?** This is purely about app resources and performance monitoring. It involves telemetry data like session length, which is useful for developers but not directly for end users.  
+
+- **Question 2:** How often does the app accomplish its goal of loading playlists within 2 seconds after a mood input?  
+  - **Why Type 1?** This measures latency and technical efficiency. It directly evaluates the system’s performance, based only on telemetry data.  
+
+---
+
+## Type 2 – Direct User Experience Improvement
+
+- **Question 1:** Do users feel the emotion-based playlist recommendations accurately reflect their current mood?  
+  - **Why Type 2?** This is about subjective user feedback. It focuses on how users perceive recommendations, shaping their daily experience.  
+
+- **Question 2:** How many users interact with the Longbook after receiving a reminder notification?  
+  - **Why Type 2?** It evaluates how nudges affect engagement with a specific feature, directly tied to user interaction.  
+
+- **Question 3:** Which UI elements are most frequently used to select or adjust mood inputs?  
+  - **Why Type 2?** This measures usability and highlights which design elements users prefer when expressing emotions.  
+
+- **Question 4:** How often are collaborative playlist sessions with friends completed successfully?  
+  - **Why Type 2?** It directly evaluates the user’s social experience by measuring the success of interactive sessions.  
+
+---
+
+## Type 3 – Features Analysis
+
+- **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
+  - **Why Type 3?** This examines the value of the Longbook as a feature, helping decide if it supports retention or needs changes.  
+
+- **Question 2:** What fraction of playback sessions start with manual emotional input versus automatic recommendations?  
+  - **Why Type 3?** This identifies the balance between user-driven vs system-driven features, shaping future development priorities.  
+
+- **Question 3:** Which new app features (e.g., mood challenges, collaborative sessions) receive the highest adoption within 30 days of release?  
+  - **Why Type 3?** It evaluates the success of newly launched features, guiding whether to invest more or discontinue them.  
+
+- **Question 4:** How many users rely exclusively on traditional playback mode after 30 days of usage?  
+  - **Why Type 3?** This checks whether adaptive features are gaining traction, helping prioritize the product roadmap.  
+
+---
+
+## Type 4 – Benefits from Data
+
+- **Question 1:** What are the geographical patterns of user engagement across different cities and times?  
+  - **Why Type 4?** This uses engagement data to identify regional patterns, opening opportunities for location-based monetization.  
+
+- **Question 2:** Which demographic groups interact most with premium features, and how can this inform potential collaborations?  
+  - **Why Type 4?** This focuses on identifying high-value groups, using the insights for external partnerships and monetization.  
+
+---
+
+## Type 5 – Mixed / Strategic Insight
+
+- **Question 1:** Which social features (friend playlists, constellation achievements, collaborative sessions) drive the highest retention, and how can partnerships with music labels amplify this effect?  
+  - **Why Type 5?** This combines feature effectiveness (Type 3) with data benefits (Type 4). It explores user retention drivers while pointing toward monetization opportunities through industry partnerships.  
+
+- **Question 2:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
+  - **Why Type 5?** This merges feature optimization (Type 3), UX improvement (Type 2), and external data value (Type 4). It highlights both user benefits and monetization potential in wellness and lifestyle sectors.  
+
 
 ---
 ## 7. VD Map
