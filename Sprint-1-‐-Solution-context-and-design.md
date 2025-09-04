@@ -240,7 +240,7 @@ These questions provide a comprehensive perspective, covering app performance, u
 
 ## Type 2 – Direct User Experience Improvement
 
-- **Question 1:** Do users feel the emotion-based playlist recommendations accurately reflect their current mood?  
+- **Question 1:**How accurately do users perceive the emotion-based playlist recommendations reflect their current mood?  
   - **Why Type 2?** This is about subjective user feedback. It focuses on how users perceive recommendations, shaping their daily experience.  
 
 - **Question 2:** How many users interact with the Longbook after receiving a reminder notification?  
