@@ -72,7 +72,29 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 ### Prospective
 
 ### Analytics
-<img width="1600" alt="Axel Definitive" src="https://github.com/user-attachments/assets/1ed04ac8-932f-4188-af20-32084fd0812d" />
+
+# Axel Gilberto – Analytics Persona  
+
+Axel Gilberto, a **28-year-old Colombian Master’s degree student in Data Science and Human-Computer Interaction**.  
+Unlike direct users of OrbitSounds, Axel plays the role of an **analyst and observer**: his interest lies in how people interact emotionally with technology and music. **Bold, unconventional, and curious**, Axel questions standards and breaks molds to discover deeper insights about user behavior. His focus is on **measuring emotional impact, validating hypotheses, and improving the emotional-music journey** through evidence-based findings.  
+
+## Goals
+- Develop new models that link **data science and emotional well-being**.  
+- Discover patterns in how music influences user moods.  
+- Translate research into **better emotional AI experiences**.  
+
+## Desires
+- To challenge conventional UX evaluation methods.  
+- To build tools that can capture **subtle emotional shifts**.  
+- To merge academic research with **real-world applications**.  
+
+## Pain Points
+- Struggles with **bridging quantitative data and human emotion**.  
+- Finds current tools for emotional validation **too rigid or incomplete**.  
+- Needs constant balance between **academic theory and practical impact**.  
+
+<img width="1600" alt="Axel Definitivo" src="https://github.com/user-attachments/assets/0370cffd-b5c1-439a-8bb5-0b09c98033a7" />
+
 
 
 ---
