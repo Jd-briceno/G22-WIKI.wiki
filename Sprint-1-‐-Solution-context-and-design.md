@@ -88,7 +88,7 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 
 
 
-<img width="1600" alt="Context Canvas Definitivo" src="https://github.com/user-attachments/assets/7ba999d1-1c48-4a88-9dd7-18b11bdd9c0f" />
+<img width="1800" alt="Context Canvas Final" src="https://github.com/user-attachments/assets/22727297-241c-43a8-8f71-c1d67b2d3832" />
 
 
 
@@ -119,9 +119,12 @@ Jiwoo is a 21-year-old South Korean exchange student living in Bogotá and study
 - Struggles with cultural differences and social anxiety  
 - Overwhelmed by university workload without strong support  
 
-<img width="1600" alt="Persona 1 (1)" src="https://github.com/user-attachments/assets/f904e669-a49d-4a35-928a-c5cfaa00a79a" />
+
+
 
 ---
+
+
 
 ### Daniel Alejandro Rojas
 
