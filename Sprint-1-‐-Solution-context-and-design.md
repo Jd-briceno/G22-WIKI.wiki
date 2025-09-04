@@ -70,6 +70,79 @@ OrbitSounds connects with Spotify, Deezer, calendars, and uses Bluetooth/QR for 
 ## 4. Personas
 
 ### Prospective
+### Jiwoo Kim Park
+
+**Description**  
+Jiwoo is a 21-year-old South Korean exchange student living in Bogotá and studying International Business. Living far from home, he struggles with stress, loneliness, and the challenges of adapting to Colombian culture. He wants to succeed academically while finding his place socially and emotionally. Music, meditation, and journaling are his main coping tools, helping him maintain balance and identity. He seeks friendship, belonging, and opportunities to grow while improving his Spanish.
+
+**Goals**  
+- Succeed academically in a foreign country  
+- Adapt smoothly to Colombian culture while maintaining his Korean roots  
+- Build real friendships and avoid feeling isolated  
+- Improve Spanish for better opportunities  
+
+**Desires**  
+- Use music playlists to regulate emotions and stay focused  
+- Stay connected with both Colombian and Korean communities  
+- Create reliable coping mechanisms for stress and homesickness  
+
+**Pain Points**  
+- Language barriers limit deeper connections  
+- Homesickness and time-zone differences affect focus and friendships  
+- Struggles with cultural differences and social anxiety  
+- Overwhelmed by university workload without strong support  
+
+<img width="1600" alt="Persona 1 (1)" src="https://github.com/user-attachments/assets/f904e669-a49d-4a35-928a-c5cfaa00a79a" />
+
+---
+
+### Daniel Alejandro Rojas
+
+**Description**  
+Daniel is a 39-year-old Colombian physics professor at a major university in Bogotá. His structured academic career is filled with teaching, research, and mentoring, leaving little personal time. Music, especially Metal, is his emotional escape, a way to release stress and stay inspired. He wants to balance intellectual rigor with creativity, showing students that science and art can coexist. His motivation lies in avoiding burnout and inspiring others beyond the classroom.
+
+**Goals**  
+- Maintain harmony between work and personal passions  
+- Use music as an outlet for stress and creativity  
+- Inspire students academically and personally  
+
+**Desires**  
+- Demonstrate that science and art can coexist  
+- Use music to channel emotions and sharpen focus  
+- Find structured yet flexible ways to balance work and relaxation  
+
+**Pain Points**  
+- Long work hours reduce personal time for hobbies  
+- Academic deadlines and student expectations create stress  
+- Students often perceive professors as distant authority figures  
+- Difficulty disconnecting from work at home  
+
+<img width="1600" alt="Persona 2 (1)" src="https://github.com/user-attachments/assets/92c42bc5-2092-4cd0-81b8-abef0b15cb1c" />
+
+---
+
+### Ana Rodríguez
+
+**Description**  
+Ana is a 20-year-old Colombian student from Medellín, currently studying Systems and Computing Engineering at Universidad de los Andes in Bogotá. Having recently moved away from her family for the first time, she is highly ambitious but struggles with the fast-paced academic environment and competitive atmosphere. She feels pressure to succeed academically while adapting to Bogotá’s social and cultural scene. Music has become her safe space, helping her concentrate when coding, relax during stressful nights, and feel grounded in her independence.
+
+**Goals**  
+- Adapt to Bogotá’s academic and social environment  
+- Achieve strong academic performance in engineering  
+- Build independence while staying emotionally grounded  
+
+**Desires**  
+- Use music as a tool for focus and emotional regulation  
+- Find balance between academic competitiveness and personal well-being  
+- Create meaningful friendships and a support network  
+
+**Pain Points**  
+- Pressure to succeed creates stress and anxiety  
+- Difficulty balancing ambition with personal well-being  
+- Loneliness after moving away from her family  
+- Challenges adjusting socially in a new city  
+<img height="1600" alt="Persona 3" src="https://github.com/user-attachments/assets/76fe2b50-f382-4e09-98bc-0b8e49a4873a" />
+---
 
 ### Analytics
 
