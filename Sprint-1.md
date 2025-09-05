@@ -10,6 +10,10 @@ OrbitSounds addresses this gap by providing a mobile application designed to del
 
 To complement the recommendation system, OrbitSounds also provides a **Longbook**, a personal log that records the emotional journeys and listening patterns of each user over time. This feature allows users to revisit past experiences, observe changes in their moods, and reflect on how music has influenced their emotional well-being. At the same time, the application includes the possibility of functioning as a **traditional music player**, recognizing that not every user may initially feel comfortable embarking on such a personal and emotion-driven journey. By offering both pathways—the standard playback experience and the emotion-based exploration—OrbitSounds ensures accessibility, inclusivity, and adaptability to different user preferences. This dual approach reinforces the solution’s versatility, making it suitable for casual listeners as well as those seeking a deeper emotional connection with their music.  
 
+### Revenue Model
+
+
+### Value Proposal
 ---
 ## 2. Problems – Alternatives – Solutions (Diagram)
 
