@@ -431,6 +431,10 @@ The VD Map is structured around **5 analytical circles**, each responsible for a
 ---
 ## 8. Functional Scenarios
 
+**Note:**  
+> These scenarios are described using the book’s framework: **User Action**, **System Response**, and **Execution Context**. They illustrate how different users interact with the system to achieve specific goals.
+
+
 # Functional Scenarios (FS)
 
 | ID   | User Story                                                                 | User Action                                                                 | System Response                                                                                                                                         | Execution Context                                                                 |
@@ -453,6 +457,10 @@ The VD Map is structured around **5 analytical circles**, each responsible for a
 
 ---
 ## 9. Quality Scenarios
+
+**Note:**  
+> These scenarios are described using the book’s framework: **Scenario Name**, **Quality Attributes**, **App Status and Context**, **Changes in the Context**, and **System Reaction**. They illustrate how the system maintains quality under different conditions.
+
 
 | ID   | Scenario Name                       | Quality Attributes              | App Status & Context                                                      | Context Change / Event                                          | System Reaction                                                                                  | Caching & Storage Strategy                              |
 |------|------------------------------------|--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------------------------|
