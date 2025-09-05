@@ -296,6 +296,117 @@ These questions provide a comprehensive perspective, covering app performance, u
 ---
 ## 7. VD Map
 
+The VD Map is structured around **5 analytical circles**, each responsible for aggregating and transforming data into insights that answer our business questions.
+
+- **Circle 1: Performance & Engagement Patterns**  
+  Focuses on app performance and user activity patterns. Includes session durations, latency benchmarks, and regional engagement trends.
+
+- **Circle 2: Longbook Adoption & Notifications**  
+  Analyzes how users engage with the Longbook feature, adoption during the first month, and notification-driven activity.
+
+- **Circle 3: Feature & Interaction Preferences**  
+  Tracks how users interact with different playback modes and new features, identifying adoption, preferences, and resistance patterns.
+
+- **Circle 4: Mood Input & Perceived Accuracy**  
+  Evaluates the accuracy and usability of mood-based features, including mood input quality, playlist relevance, and UI element usage.
+
+- **Circle 5: Social & Collaborative Dynamics**  
+  Examines group and social behaviors, from collaborative playlist sessions to premium adoption, retention, and partnerships.
+
+---
+
+## Distribution of Business Questions
+
+> **Note:**  
+> A total of **14 business questions** were selected.  
+> The distribution across the 5 types is as follows:
+>
+> - **Type 1 (App Telemetry):** 2 questions  
+> - **Type 2 (Direct User Experience Improvement):** 4 questions  
+> - **Type 3 (Feature Analysis):** 4 questions  
+> - **Type 4 (Benefits from Data / Monetization):** 2 questions  
+> - **Type 5 (Combined Insights / Multi-Purpose):** 2 questions  
+
+---
+
+## Type 1
+
+**Q1:** What is the average time users spend per session listening to music in the app?  
+*Explanation:* Measures session duration to monitor performance and engagement.  
+*(Feeds Circle 1 – Performance & Engagement Patterns)*  
+
+**Q2:** How often does the app accomplish its goal of loading playlists within 2 seconds after a mood input?  
+*Explanation:* Evaluates responsiveness to maintain smooth user experience.  
+*(Feeds Circle 1 – Performance & Engagement Patterns)*  
+
+---
+
+## Type 2
+
+**Q1:** How accurately do users perceive that emotion-based playlist recommendations reflect their current mood? 
+*Explanation:* Assesses user perception of recommendation accuracy.  
+*(Feeds Circle 4 – Mood Input & Perceived Accuracy)*  
+
+**Q2:** How many users interact with the Longbook after receiving a reminder notification?  
+*Explanation:* Tracks Longbook re-engagement triggered by notifications.  
+*(Feeds Circle 2 – Longbook Adoption & Notifications)*  
+
+**Q3:** Which UI elements are most frequently used to select or adjust mood inputs?  
+*Explanation:* Identifies the most intuitive interaction points.  
+*(Feeds Circle 4 – Mood Input & Perceived Accuracy)*  
+
+**Q4:** How often are collaborative playlist sessions with friends completed successfully?  
+*Explanation:* Measures the effectiveness of shared music experiences.  
+*(Feeds Circle 5 – Social & Collaborative Dynamics)*  
+
+---
+
+## Type 3
+
+**Q1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
+*Explanation:* Measures early adoption and sustained use of Longbook.  
+*(Feeds Circle 2 – Longbook Adoption & Notifications)*  
+
+**Q2:** What fraction of playback sessions start with manual emotional input versus automatic recommendations?  
+*Explanation:* Evaluates user control preferences over playback.  
+*(Feeds Circle 3 – Feature & Interaction Preferences)*  
+
+**Q3:** Which new app features (e.g., mood challenges, collaborative sessions) receive the highest adoption within 30 days of release?  
+*Explanation:* Monitors feature success to guide development.  
+*(Feeds Circle 3 – Feature & Interaction Preferences)*  
+
+**Q4:** How many users rely exclusively on traditional playback mode after 30 days of usage?  
+*Explanation:* Identifies segments resistant to emotion-based recommendations.  
+*(Feeds Circle 3 – Feature & Interaction Preferences)*  
+
+---
+
+## Type 4
+
+**Q1:** What are the geographical patterns of user engagement across different cities and times?  
+*Explanation:* Reveals regional demand for potential partnerships.  
+*(Feeds Circle 1 – Performance & Engagement Patterns)*  
+
+**Q2:** Which demographic groups interact most with premium features, and how can this inform collaborations?  
+*Explanation:* Aligns premium usage with target marketing strategies.  
+*(Feeds Circle 5 – Social & Collaborative Dynamics)*  
+
+---
+
+## Type 5
+
+**Q1:** Which social features (friend playlists, constellation achievements, collaborative sessions) drive the highest retention, and how can partnerships with music labels amplify this effect?  
+*Explanation:* Connects social engagement with retention and monetization.  
+*(Feeds Circle 5 – Social & Collaborative Dynamics)*  
+
+**Q2:** How can emotion-based playlist recommendations be optimized using wearable and behavioral data to generate monetizable insights for third-party wellness or lifestyle apps?  
+*Explanation:* Merges personalization with external partnership opportunities.  
+*(Feeds Circle 3 & 5 – Feature & Interaction Preferences / Social & Collaborative Dynamics)*  
+
+
+<img width="1800" alt="VD Map Final" src="https://github.com/user-attachments/assets/7590db56-339d-49a4-84f0-7223ca6895fb" />
+
+
 ---
 ## 8. Functional Scenarios
 
