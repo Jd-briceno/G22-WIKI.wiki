@@ -14,7 +14,7 @@ To complement the recommendation system, OrbitSounds also provides a **Longbook*
 
 ---
 
-## Revenue Model
+### Revenue Model
 
 OrbitSounds employs a **freemium model** akin to leading streaming services, providing free access with limited features such as a shortened Longbook history, reduced collaborative session capabilities, and standard playlists. Premium subscribers gain unlimited access to **emotion-adaptive playlists**, full Longbook histories, advanced mood analytics, and unrestricted collaborative sessions.  
 
@@ -24,7 +24,7 @@ Additional monetization avenues include **B2B partnerships**, such as licensing 
 
 ---
 
-## Value Proposition
+### Value Proposition
 
 OrbitSounds delivers a **highly personalized and emotionally intelligent music experience** by integrating user-provided mood inputs, playlist metadata (tempo, energy, genre), and social listening behaviors. Users can receive playlists that not only reflect their current emotional state but also guide them toward desired emotional outcomes, such as relaxation, motivation, or nostalgia.  
 
@@ -38,7 +38,7 @@ By combining advanced analytics, privacy-conscious data handling, social interac
 ---
 ## 2. Problems – Alternatives – Solutions (Diagram)
 
-# Problems – Alternatives – Solutions (PAS)
+### Problems – Alternatives – Solutions (PAS)
 
 | Problem | Alternative(s) | Proposed Solution |
 |---------|----------------|-------------------|
