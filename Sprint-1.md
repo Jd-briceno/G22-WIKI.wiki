@@ -404,7 +404,7 @@ The VD Map is structured around **5 analytical circles**, each responsible for a
 *(Feeds Circle 3 & 5 – Feature & Interaction Preferences / Social & Collaborative Dynamics)*  
 
 
-<img height="1300" alt="VD Map Final" src="https://github.com/user-attachments/assets/7590db56-339d-49a4-84f0-7223ca6895fb" />
+<img height="1200" alt="VD Map Final" src="https://github.com/user-attachments/assets/7590db56-339d-49a4-84f0-7223ca6895fb" />
 
 
 ---
