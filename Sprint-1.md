@@ -295,6 +295,16 @@ These questions provide a comprehensive perspective, covering app performance, u
 ---
 ## 8. Functional Scenarios
 
+# Functional Scenarios (FS)
+
+| ID   | User Story                                                                 | User Action                                                                 | System Response                                                                                                                                         | Execution Context                                                                 |
+|------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| FS1  | As a student feeling stressed, I want to input my current and target mood, so that the app generates an adaptive playlist to help me transition emotionally. | Sofía selects **current = stressed**, **target = calm**, session 30 min, presses **Generate**. | App analyzes mood + history + metadata, creates playlist, starts playback, logs session in Longbook. | Android device, Wi-Fi → 4G switch, low battery.                                    |
+| FS2  | As a multilingual music enthusiast, I want to search for uplifting songs in any language, so that I can discover diverse artists and genres. | Ravi searches *“energía positiva”*, enables “Any Language”, selects genres (Afro-Latin + Alt-Pop), taps **Discover**. | Query expands across languages, filters by tempo/energy/sentiment, displays diverse tracks with flags + lyric snippets, prefetches songs for instant play. | iPhone, strong Wi-Fi, English system language, dark mode.                          |
+| FS3  | As a professional, I want to review my past emotion-based sessions, so that I can reflect on how music influenced my moods. | María opens Longbook, filters by **Calm sessions** (last 30 days), taps past session. | Loads session summary + mood trajectory graph, shows skips/likes, allows replay/annotate, syncs private notes to cloud. | iPad, Wi-Fi, Do Not Disturb, Bluetooth speakers, large text accessibility enabled. |
+| FS4  | As a privacy-conscious listener, I want to disable emotion-tracking features, so that I can use the app as a plain music player. | Diego toggles OFF **Emotion Features** in Settings, plays album from local library. | App hides emotion UI, shows “Emotion Mode Disabled”, plays only local tracks, logs minimal playback data. | Android device in subway (offline mode), wired headphones, 12% battery.             |
+
+
 ---
 ## 9. Quality Scenarios
 
