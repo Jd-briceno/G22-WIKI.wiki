@@ -203,7 +203,7 @@ Unlike direct users of OrbitSounds, Axel plays the role of an **analyst and obse
 - Finds current tools for emotional validation **too rigid or incomplete**.  
 - Needs constant balance between **academic theory and practical impact**.  
 
-<img width="1600" alt="Axel Definitivo" src="https://github.com/user-attachments/assets/0370cffd-b5c1-439a-8bb5-0b09c98033a7" />
+<img width="1400" alt="Axel Definitivo" src="https://github.com/user-attachments/assets/0370cffd-b5c1-439a-8bb5-0b09c98033a7" />
 
 
 
