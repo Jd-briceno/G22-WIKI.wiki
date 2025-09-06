@@ -486,4 +486,4 @@ The VD Map is structured around **5 analytical circles**, each responsible for a
 ---
 ## 10. Ethics Video
 
-- **Ethics video:** [Link to the video](https://youtu.be/fCvr5youoRM)
+- **Ethics video:** [Link to the video](https://youtu.be/asFEdmWf7FI)
