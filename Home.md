@@ -7,3 +7,5 @@ Welcome to the G22-WIKI!
 ### [Micro Sprint 4](https://github.com/Jd-briceno/G22-WIKI/wiki/MS4)
 
 # [Sprint 1](https://github.com/Jd-briceno/G22-WIKI/wiki/Sprint-1)
+
+### [Micro Sprint 6](https://github.com/Jd-briceno/G22-WIKI/wiki/Micro-Sprint-6)
