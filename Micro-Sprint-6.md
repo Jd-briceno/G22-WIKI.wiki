@@ -205,7 +205,8 @@ We will use **outline-style icons** to maintain a clean, minimalist, and modern 
 - **Usage:** Icons will highlight navigation elements, system actions, and functional UI components without overwhelming the visual hierarchy.  
 - **Constellation Icons:** Each constellation will have a dedicated **outline icon**, symbolizing its mythological origin while fitting seamlessly into the iconography system.  
 
-*(Insert Example Icon Set Here)*  
+<img width="1600" alt="Icons Constellations" src="https://github.com/user-attachments/assets/71206548-3d2e-49c6-8b71-5c667859385b" />
+
 
 ---
 
