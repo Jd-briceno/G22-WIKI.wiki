@@ -267,7 +267,7 @@ The UI prototype for OrbitSounds was created in **Figma**, serving as a visual g
 | **Profile**          | User profile, preferences, and account settings.                           |
 | **Friends**          | Social screen to view friends, add, and see who is near.        |
 
-**Prototype Link:** [OrbitSounds Figma Prototype]()  
+**Prototype Link:** [OrbitSounds Figma Prototype](https://www.figma.com/proto/ReOnb2deBNpSpVoOQ3Ux4v/OrbitSounds?page-id=0%3A1&node-id=42-1177&p=f&viewport=-608%2C299%2C0.5&t=gLqLxYToBRcFDj4v-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=42%3A1177)  
 
 This prototype acts as a **bridge between design and development**, allowing stakeholders to test interactions, provide feedback, and validate the UX direction before coding begins.
 
