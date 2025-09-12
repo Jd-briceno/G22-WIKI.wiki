@@ -33,13 +33,14 @@ Each palette is grounded in **colour psychology**, **natural symbolism**, and **
 Palettes (e.g., from *Inside Out* and *Saint Seiya*) enrich the emotional resonance, making the system engaging and familiar.
 
 ---
-
 ## Core Application Palette
 
-<img width="1600" alt="Core Palette" src="https://github.com/user-attachments/assets/8c1b886e-d4c0-4c7b-b03e-ab79e0c6cd86" />
+<img width="1600" alt="Core Palette" src="https://github.com/user-attachments/assets/910f3582-0dee-4af5-8622-ab1c4fc58e42" />
+
+
 
 ### Explanation
-### Dark Blue - #101b39 (Primary Background)
+### Dark Blue - #101B39 (Primary Background)
 **Psychological profile**  
 - Deep, cool blues evoke **security, trust, and calm**. They reduce cognitive arousal and provide a stable visual foundation. Psychologically, dark blue signals competence and containment — useful for interfaces where users should feel safe to explore.  
 - At the perceptual level, dark blue recedes visually, giving space and depth; it supports foreground elements and makes bright accent colours “pop.”
@@ -54,7 +55,7 @@ Palettes (e.g., from *Inside Out* and *Saint Seiya*) enrich the emotional resona
 - Deep surfaces for cards or footers when paired with lighter surfaces.  
 - Elevated overlay/backdrop for modals (when slightly darkened).
 
-###  Dark Grey - #b4b1b8 (Borders, Subtitles)
+###  Dark Grey - #B4B1B8 (Borders, Subtitles)
 **Psychological profile**  
 - Neutral greys are stabilizing and organizational. Mid-tone greys reduce visual competition between elements and provide a clear typographic hierarchy without emotional bias.  
 - This particular mid-dark grey carries slight warmth, which helps it feel supportive rather than clinical.
@@ -67,7 +68,7 @@ Palettes (e.g., from *Inside Out* and *Saint Seiya*) enrich the emotional resona
 - Borders, separators, subtitles, captions, icon strokes, subtle input outlines, and disabled states.  
 - Used as an intermediary tone between the dark background and light foreground content.
 
-### Light Grey - #e9e8ee (Titles, Icons, Light Surfaces)
+### Light Grey - #E9E8EE (Titles, Icons, Light Surfaces)
 **Psychological profile**  
 - Light greys function as **clarity carriers** — they create breathing room, reduce glare when combined with pure white, and act as a soft bright surface that communicates simplicity, cleanliness, and modern neutrality.  
 - Light neutrals support legibility when paired with deep text and reduce the perceived visual weight of heavy information.
