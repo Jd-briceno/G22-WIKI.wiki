@@ -36,7 +36,7 @@ Palettes (e.g., from *Inside Out* and *Saint Seiya*) enrich the emotional resona
 
 ## Core Application Palette
 
-![Core Palette Image Placeholder](path/to/core_palette.png)
+<img width="1600" alt="Core Palette" src="https://github.com/user-attachments/assets/8c1b886e-d4c0-4c7b-b03e-ab79e0c6cd86" />
 
 ### Explanation
 ### Dark Blue - #101b39 (Primary Background)
