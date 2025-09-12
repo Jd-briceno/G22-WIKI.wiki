@@ -195,14 +195,47 @@ This strategy preserves **cohesion** while adding **expressive variety**, allowi
 
 ---
 
-### 2.3 Icons & Images  
-- **Icons:**  
-  - Estilo de íconos usados (lineales, rellenos, minimalistas, etc.).  
-  - Ejemplos visuales.  
+### 2.3 Icons & Images 
 
-- **Images:**  
-  - Tipo de imágenes (fotografía real, ilustraciones, stock, IA, etc.).  
-  - Estilo visual (colores, filtros, consistencia con la identidad del producto).  
+#### Icons  
+We will use **outline-style icons** to maintain a clean, minimalist, and modern identity.  
+- **Source:** HeroIcons and Feather Icons.  
+- **Style:** Line-based (outline), consistent stroke weight, simple geometry.  
+- **Colour:** Icons will primarily use the **light grey from the Core Palette (#E9E8EE)**, ensuring clarity against dark backgrounds.  
+- **Usage:** Icons will highlight navigation elements, system actions, and functional UI components without overwhelming the visual hierarchy.  
+- **Constellation Icons:** Each constellation will have a dedicated **outline icon**, symbolizing its mythological origin while fitting seamlessly into the iconography system.  
+
+*(Insert Example Icon Set Here)*  
+
+---
+
+#### Images  
+The project’s expressive side will rely on **planetary representations** that embody each music genre.  
+
+1. **Planetary Representations (Music Genres)**  
+   - Each **music genre** will be represented by a **glowing abstract planet**, generated with prompts tailored to the genre’s cultural and emotional associations.  
+   - **Prompt Template:**  
+     > "A glowing abstract planet in a modern, minimalist, neon-gradient style, with smooth fluid color patches and subtle glowing rings orbiting around it. The planet should visually represent the music genre [GENRE] through its colours and mood. Use [GENRE-SPECIFIC COLORS]. Add subtle patterns (e.g., dragon scales, floral motifs, graffiti textures) depending on the genre, with glowing accents that resemble energy veins. The rings should look like magical energy, orbiting around the planet. Transparent background, isolated planet, highly detailed, elegant, and atmospheric."  
+
+   - **Example (Medieval Genre):**  
+     > "A glowing abstract planet in a modern, minimalist, neon-gradient style, with smooth fluid color patches and subtle glowing rings orbiting around it. The planet should visually represent the music genre Medieval through its colours and mood. Use rich earthy browns, glowing oranges, deep reds, and golden highlights. Add subtle dragon-scale patterns across the surface, with glowing accents that resemble fire or molten veins. The rings should look like fiery magical energy, orbiting around the planet. Transparent background, isolated planet, highly detailed, elegant, and atmospheric."  
+
+   - **Visual Consistency:**  
+     - **Colours** are tied to genre palettes, reinforcing intuitive recognition.  
+     - **Filters & Style:** Neon gradients, glowing highlights, and abstract minimalism.  
+     - **Format:** Transparent background PNGs or SVGs for flexible integration across UI contexts.  
+     - **Usage:** Genre planets will appear in selection menus, browsing sections, and anywhere a **genre identity** needs to be visually emphasized.  
+
+   <img width="250" alt="Medieval" src="https://github.com/user-attachments/assets/f5015abf-276b-4b1f-80ec-2b6fe4f6610a" />
+
+---
+
+#### Summary  
+- **Icons:** Outline style (HeroIcons, Feather), consistent in line weight and colour (#E9E8EE).  
+- **Constellations:** Represented as unique outline icons, tying mythological symbolism into the minimalist visual system.  
+- **Planets (Genres):** Highly stylized glowing planets, each reflecting genre identity through colour psychology, cultural symbolism, and visual motifs.  
+This approach balances **functional minimalism** (icons) with **expressive atmosphere** (planets), ensuring clarity in navigation while immersing users in a rich aesthetic world.
+
 
 ---
 
