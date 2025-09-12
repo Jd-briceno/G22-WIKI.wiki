@@ -143,7 +143,7 @@ Their colours draw from mythological and heroic associations, inspired by the ar
 ### Combination Colours
 Other constellations derive their hues from combinations of the base palette.  
 For example:  
-<img width="400" alt="Koi COlor palette" src="https://github.com/user-attachments/assets/cfc16178-5a5b-44cd-8065-89fed2a1bbf9" />
+<img width="100" alt="Koi COlor palette" src="https://github.com/user-attachments/assets/cfc16178-5a5b-44cd-8065-89fed2a1bbf9" />
 
 - **Koi (#C75E34):** Fusion of **Phoenix (red-orange fire)** and **Swan (icy blue)** — balancing passion and serenity.  
 - **Turtle, Fox, Heron, Tiger, Cerberus, Dolphin, Whale, Chameleon**: Each emerges from blends of base tones, carrying layered mythological symbolism and chromatic harmony.  
