@@ -86,22 +86,23 @@ Palettes (e.g., from *Inside Out* and *Saint Seiya*) enrich the emotional resona
 
 ## Emotional Palette (Inspired by *Inside Out*)
 
-![Emotions Palette Image Placeholder](path/to/emotions_palette.png)
+<img width="1600" alt="Color palette Emotions" src="https://github.com/user-attachments/assets/2d7481c0-d8e1-4308-8c6f-030e02544c35" />
+
 
 ### Explanation
 Each emotion has a colour that embodies its psychological and cultural associations.  
 Inspired by *Inside Out*, this palette ensures intuitive recognition of feelings within the app.
 
-- **Joy (Bright Yellow):** Optimism, energy, vitality. Comparable to sunlight or cheerful anime openings.  
-- **Fear (Indigo/Purple):** Mystery, alertness, and vigilance. A colour of instinct and the unknown.  
-- **Sadness (Soft Blue):** Calm reflection, melancholy. Resembles quiet rain in *Studio Ghibli* films.  
-- **Anger (Red):** Intensity and explosive energy. Like fire, it conveys raw passion.  
-- **Disgust (Green):** Rejection and defense, but also growth. Associated with acidity, toxicity, and boundaries.  
-- **Boredom (Muted Grey):** Stillness and monotony, highlighting lack of stimulation.  
-- **Nostalgia (Warm Orange/Sepia):** Memory, longing, and comfort. Similar to the glow of old photographs.  
-- **Anxiety (Pale Violet/Blue):** Tension and fragility. Like flickering neon lights at night.  
-- **Embarrassment (Pink):** Vulnerability and tenderness. Comparable to the blush in anime characters.  
-- **Envy (Deep Green):** Desire and ambition. Expresses comparison and yearning.  
+- **Joy (#FECA39):** Optimism, energy, vitality. Comparable to sunlight or cheerful anime openings.  
+- **Fear (#944FBC):** Mystery, alertness, and vigilance. A colour of instinct and the unknown.  
+- **Sadness (#2390D3):** Calm reflection, melancholy. Resembles quiet rain in *Studio Ghibli* films.  
+- **Anger (#FF595D):** Intensity and explosive energy. Like fire, it conveys raw passion.  
+- **Disgust (#91C836):** Rejection and defense, but also growth. Associated with acidity, toxicity, and boundaries.  
+- **Boredom (#A08888):** Stillness and monotony, highlighting lack of stimulation.  
+- **Love(#B53E8E):** Romantic desire and passion.  
+- **Anxiety (#FF924D):** Tension and fragility. Like flickering neon lights at night.  
+- **Embarrassment (#B53F5F):** Vulnerability and tenderness. Comparable to the blush in anime characters.  
+- **Envy (#34C985):** Desire and ambition. Expresses comparison and yearning.  
 
 ---
 
