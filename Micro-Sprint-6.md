@@ -173,10 +173,25 @@ This methodology ensures that each genre is not only heard but **seen** through 
 ---
 
 ### 2.2 Fonts  
-- **Primary Font:** Nombre de la tipografía principal (ej. Roboto, Open Sans).  
-- **Secondary Font:** Nombre de la tipografía secundaria (si aplica).  
-- **Justification:**  
-  Breve explicación de la elección (ej. legibilidad, modernidad, consistencia con el target).  
+
+**Primary Font: Encode Sans Expanded**  
+Encode Sans Expanded will be used as the **primary heading font**. Its wide, clean, and modern design ensures excellent readability at larger sizes. The expanded form creates a sense of openness and clarity, making titles feel strong, confident, and visually distinct. This matches the project’s identity of being both modern and approachable.  
+
+**Secondary Font: Roboto Mono**  
+Roboto Mono will serve as the **secondary font**, primarily for body text, technical content, and areas where consistent spacing is needed (e.g., displaying code, metadata, or system text). Designed by Google, it is widely recognized for its **legibility on screens**, minimalist structure, and highly readable monospaced rhythm. Its simplicity contrasts well with the expanded forms of Encode Sans, creating a balanced typographic hierarchy.  
+
+**Justification**  
+The pairing of Encode Sans Expanded and Roboto Mono is chosen for their complementary aesthetics:  
+- **Encode Sans Expanded** conveys **modernity, clarity, and presence**, ideal for titles and headers.  
+- **Roboto Mono** provides **precision, structure, and legibility**, perfect for continuous reading and technical contexts.  
+
+This combination produces a **cohesive, professional, and accessible design system** across devices and screen sizes. It balances expressive headings with functional body text, reinforcing both style and usability.  
+
+**Special Case: Music Genres**  
+While the primary typographic system will remain consistent with Encode Sans Expanded and Roboto Mono, the **names of the music genres** will adopt a **different, genre-specific font**. This choice ensures that each genre has a unique visual identity tied to its cultural and emotional associations (e.g., bold Gothic-inspired fonts for Metal, ornate serif styles for Classical, handwritten aesthetics for Indie). Only the **genre name** will switch fonts; the rest of the interface will remain in the primary system.  
+
+This strategy preserves **cohesion** while adding **expressive variety**, allowing the user to instantly connect with the spirit of each genre.
+
 
 ---
 
