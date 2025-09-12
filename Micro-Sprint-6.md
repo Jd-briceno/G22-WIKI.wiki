@@ -241,10 +241,36 @@ This approach balances **functional minimalism** (icons) with **expressive atmos
 ---
 
 ### 2.4 UI Prototype  
-- **Tool:** Indica con qué fue realizado el prototipo (ej. Figma, Adobe XD).  
-- **Prototype Link:** [🔗 Enlace al prototipo]  
-- **Screenshots:**  
-  Incluye capturas representativas de las pantallas principales (ej. Home, Login, Reproductor).  
+### 2.4 UI Prototype  
+
+The UI prototype for OrbitSounds was created in **Figma**, serving as a visual guide for the application’s structure, navigation, and interaction flows.  
+
+- **Tool Used:** Figma (collaborative interface design tool).  
+- **Purpose:**  
+  - To define the **layout and hierarchy** of the application before implementation.  
+  - To ensure **consistency in colours, fonts, icons, and imagery** according to the design system.  
+  - To visualize **key user journeys**, including browsing, constellation interactions, and playlist generation.  
+- **Content:**  
+  - Core screens and interactive flows.  
+  - Typography, colour palette, and iconography integrated into mockups.  
+  - Example components such as navigation bars, buttons, and cards.  
+- **Status:** Interactive prototype showing flows between primary screens.  
+
+#### Main Screens & Journeys  
+
+| Screen               | Description                                                                 |
+|-----------------------|-----------------------------------------------------------------------------|
+| **Home**             | Entry point with featured astronaut and quick access to navigation.    |
+| **Library**          | User’s saved playlists, tracks.               |
+| **Emotion Selector** | Journey starting with “How I’m feeling” leading to curated genres (e.g., Medieval). |
+| **Player**           | Playback screen with controls, vinyl/visual representation, and progress bar. |
+| **Profile**          | User profile, preferences, and account settings.                           |
+| **Friends**          | Social screen to view friends, add, and see who is near.        |
+
+**Prototype Link:** [OrbitSounds Figma Prototype]()  
+
+This prototype acts as a **bridge between design and development**, allowing stakeholders to test interactions, provide feedback, and validate the UX direction before coding begins.
+
 
 ---
 
