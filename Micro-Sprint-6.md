@@ -274,16 +274,98 @@ This prototype acts as a **bridge between design and development**, allowing sta
 
 ---
 
-### 2.5 Navigational Patterns  
-- **Structure:**  
-  Describe cómo navega el usuario dentro de la app.  
-  - Ejemplo: Barra inferior de navegación, menú lateral, tabs superiores, navegación jerárquica.  
+### 2.6 Navigational Patterns  
 
-- **Flow Diagram:**  
-  Agrega un esquema de flujo para mostrar la interacción entre pantallas.  
+The navigation system in MelodyMuse is **context-aware**, meaning it adapts based on where the user is and what emotional state the journey requires. Instead of applying a rigid, uniform navigation across all screens, the app reduces friction by balancing **clarity, immersion, and emotional safety**.  
 
 ---
 
-## 3. Observations & Next Steps  
-- Breve reflexión sobre cómo este entregable servirá de retroalimentación para el **MS7** (GUI final).  
-- Indicar qué aspectos esperan fee
+#### 1. Home (Central Hub)  
+- **Primary Role:** Entry point and main dashboard.  
+- **Navigation Behavior:**  
+  - Displays the **Bottom NavBar** (Home, Notifications, Profile).  
+  - Includes **shortcuts/icons** to the four major sections:  
+    - *Stellar Emotions*  
+    - *Star Archive*  
+    - *Captain’s Log*  
+    - *Crew Members*  
+  - Shortcuts appear **only on Home** to avoid clutter elsewhere.  
+- **Why:** Home is designed to feel like a **cosmic control room**, where users can see all possible journeys at a glance.  
+
+---
+
+#### 2. Stellar Emotions (Emotional Journey)  
+- **Primary Role:** Guides the user from current mood → desired mood → musical exploration.  
+- **Navigation Behavior:**  
+  - **Emotion Selection & Constellations:**  
+    - NavBar is present (Home, Notifications, Profile) for stability.  
+    - Emotional slider + knobs show selected emotions, creating a sense of progress.  
+  - **Planets (Genres):**  
+    - NavBar simplifies: only **Home** + **Black Hole icon** remain.  
+    - **Black Hole Escape:** a symbolic "throw everything away" button that closes the app if the user feels overwhelmed (prototype only, not functional yet).  
+  - **Playlist & Player:** Once inside, navigation depends on the Player’s embedded controls (back, next, play/pause).  
+
+---
+
+#### 3. Star Archive (Library)  
+- **Primary Role:** Acts as a library of playlists, albums, and searched tracks.  
+- **Navigation Behavior:**  
+  - NavBar is present (Home, Notifications, Profile).  
+  - Each track is represented as a **vinyl cover**.  
+  - On selection → Pop-up view with vinyl sliding partially out of its sleeve.  
+  - **Play button inside pop-up** leads directly to the Player.  
+- **Why:** The NavBar remains here because it is a **structured, data-heavy space**, and users benefit from consistent quick access.  
+
+---
+
+#### 4. Captain’s Log (Personal Journal)  
+- **Primary Role:** Safe, introspective space for reflection (voice notes, text notes, moods, and listening history).  
+- **Navigation Behavior:**  
+  - NavBar is **removed** entirely.  
+  - Only a **Back Arrow** is displayed at the top.  
+- **Why:** Stripping away the NavBar prevents distraction and conveys **emotional intimacy**, so the user can reflect without interface overload.  
+
+---
+
+#### 5. Crew Members (Friends & Social Interaction)  
+- **Primary Role:** Displays online friends, nearby listeners, and joint session options.  
+- **Navigation Behavior:**  
+  - NavBar is present (Home, Notifications, Profile).  
+  - Clicking a friend → option to start a **shared listening session**.  
+- **Why:** Social interaction benefits from **consistency** — the NavBar ensures users can move quickly back to Home or Notifications without breaking flow.  
+
+---
+
+#### 6. Command Profile (Personal Profile)  
+- **Primary Role:** Central hub for identity, customization, and achievements.  
+- **Navigation Behavior:**  
+  - NavBar is present (Home, Notifications, **Gear Icon instead of Profile**).  
+  - The **Profile button in NavBar changes into a Gear** when inside the Profile.  
+    - Gear = Settings access, symbolizing customization and control.  
+  - Profile displays:  
+    - User avatar (large, editable)  
+    - Title & personal description  
+    - Badges & medals earned  
+    - Friends list  
+- **Why:** The switch from avatar → gear prevents redundancy and reinforces that Profile is an **active customization zone** rather than just an identity snapshot.  
+
+---
+
+#### Navigation Principles Recap  
+- **Minimalism:** Only the essential elements appear in each screen.  
+- **Emotional Awareness:** Certain contexts (e.g., Logbook) strip away distractions.  
+- **Safety Mechanism:** Black Hole exit acknowledges emotional overwhelm.  
+- **Consistency vs Adaptation:** Core navigation (Home, Notifications, Profile) remains stable where needed, but adapts in deeper journeys.  
+
+---
+
+#### Flow Overview (Tree Format)  
+
+- **Home**  
+  - Stellar Emotions  
+    - Emotions → Constellations → Planets (Genres → Subgenres → Playlist → Player)  
+  - Star Archive → Vinyl Library → Track Detail → Player  
+  - Captain’s Log (Back Arrow only)  
+  - Crew Members → Friend Profile → Shared Session → Player  
+  - Command Profile (Gear replaces Profile in NavBar)  
+
