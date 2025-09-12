@@ -108,7 +108,8 @@ Inspired by *Inside Out*, this palette ensures intuitive recognition of feelings
 
 ## Constellation Palette (Inspired by *Saint Seiya*)
 
-![Constellations Palette Image Placeholder](path/to/constellations_palette.png)
+
+<img width="1600" alt="Color Palette Constellations" src="https://github.com/user-attachments/assets/f069232b-4482-4e4a-8880-f5c4446a45c3" />
 
 ### Explanation
 Constellations represent **individual tracks**: self-contained, powerful, and unique. Each shines as a distinct star with its own mythological and psychological meaning.  
