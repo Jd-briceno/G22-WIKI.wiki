@@ -27,90 +27,143 @@ By merging **music discovery, emotional intelligence, and cultural exploration**
 ## 2. UI/UX Design  
 
 ### 2.1 Colour Palette  
-# 🎨 Colour Palette and its Rationale
 
-The colour palette is designed as a symbolic and emotional map, where each constellation, genre, and element resonates with cultural meaning, visual psychology, and astronomical inspiration. Colours were not chosen arbitrarily: they are based on **emotional resonance, contrast theory, and symbolic archetypes**.
-
----
-
-## 🌌 Base Colours
-These foundational tones define the core UI mood of the application.
-
-- ![#101b39](https://via.placeholder.com/20/101b39/000000?text=+) `#101b39` – **Dark Blue**  
-  *Primary background. Inspired by the deep night sky, this blue conveys calmness, depth, and focus. In colour psychology, dark blue is associated with trust and stability, creating a safe visual space.*
-
-- ![#b4b1b8](https://via.placeholder.com/20/b4b1b8/000000?text=+) `#b4b1b8` – **Dark Gray**  
-  *Used for borders and subtitles. Gray provides neutrality and reduces visual noise, supporting contrast balance without drawing too much attention.*
-
-- ![#e9e8ee](https://via.placeholder.com/20/e9e8ee/000000?text=+) `#e9e8ee` – **Light Gray**  
-  *For icons and highlighted titles. Light gray emphasizes important details without overwhelming the user. It enhances accessibility by increasing legibility against the dark background.*
+This document defines the visual identity of OrbitSounds through its colours.  
+Each palette is grounded in **colour psychology**, **natural symbolism**, and **cultural references**.  
+Palettes (e.g., from *Inside Out* and *Saint Seiya*) enrich the emotional resonance, making the system engaging and familiar.
 
 ---
 
-## ✨ Constellation Colours & Rationale
+## Core Application Palette
 
-The constellations follow **mythological symbolism and anime-inspired palettes** (notably *Saint Seiya / Knights of the Zodiac*), where colour becomes an extension of narrative and emotion. Each constellation is tied to an archetype and its palette reflects **cognitive-emotional associations**.
+![Core Palette Image Placeholder](path/to/core_palette.png)
 
-### 🔵 Swan (白鳥座) – Serenity  
-- Colour: ![#A1BBD1](https://via.placeholder.com/20/A1BBD1/000000?text=+) `#A1BBD1`  
-- **Rationale:** Light blue hues are linked to serenity and calmness. Neuroscience studies show that blue tones can lower stress levels and promote focus (Küller et al., *Journal of Environmental Psychology*, 2009).  
-- Symbolism: Grace, elegance, and emotional clarity.
+### Explanation
+### Dark Blue - #101b39 (Primary Background)
+**Psychological profile**  
+- Deep, cool blues evoke **security, trust, and calm**. They reduce cognitive arousal and provide a stable visual foundation. Psychologically, dark blue signals competence and containment — useful for interfaces where users should feel safe to explore.  
+- At the perceptual level, dark blue recedes visually, giving space and depth; it supports foreground elements and makes bright accent colours “pop.”
+
+**Emotional / behavioral effects**  
+- Promotes concentration and prolonged engagement (good for prolonged use sessions).  
+- Minimizes perceived cognitive load when used as a primary background in low- to mid-light environments.  
+- Suggests a premium, composed atmosphere (helps position product tone as careful and thoughtful).
+
+**Semantic UI roles**  
+- Primary application/background canvas (shell, chrome, main nav background).  
+- Deep surfaces for cards or footers when paired with lighter surfaces.  
+- Elevated overlay/backdrop for modals (when slightly darkened).
+
+###  Dark Grey - #b4b1b8 (Borders, Subtitles)
+**Psychological profile**  
+- Neutral greys are stabilizing and organizational. Mid-tone greys reduce visual competition between elements and provide a clear typographic hierarchy without emotional bias.  
+- This particular mid-dark grey carries slight warmth, which helps it feel supportive rather than clinical.
+
+**Emotional / behavioral effects**  
+- Conveys structure, restraint, and clarity. It helps users parse visual information without the emotional weight of saturated colours.  
+- Guides attention subtly — perfect for secondary content that should be readable but not dominant.
+
+**Semantic UI roles**  
+- Borders, separators, subtitles, captions, icon strokes, subtle input outlines, and disabled states.  
+- Used as an intermediary tone between the dark background and light foreground content.
+
+### Light Grey - #e9e8ee (Titles, Icons, Light Surfaces)
+**Psychological profile**  
+- Light greys function as **clarity carriers** — they create breathing room, reduce glare when combined with pure white, and act as a soft bright surface that communicates simplicity, cleanliness, and modern neutrality.  
+- Light neutrals support legibility when paired with deep text and reduce the perceived visual weight of heavy information.
+
+**Emotional / behavioral effects**  
+- Evokes calmness and approachability. It reduces anxiety compared to pure white high-contrast surfaces, while keeping the environment airy.  
+- Encourages scanning and quick comprehension for titles and small UI elements.
+
+**Semantic UI roles**  
+- Titles, iconography, small UI surfaces (cards, secondary panels), background for shorter content blocks, and soft chips/badges in a dark layout.  
+- Works as the principal light surface in a dark-mode-first design.
+
 
 ---
 
-### 🔥 Phoenix (不死鳥座) – Renewal  
-- Colour: ![#D43F00](https://via.placeholder.com/20/D43F00/000000?text=+) `#D43F00`  
-- **Rationale:** Red-orange tones are universally linked to fire, passion, and rebirth. In myth, the Phoenix rises from flames, and in visual cognition, warm reds stimulate alertness and emotional energy (Elliot & Maier, *Psychology of Color*, 2012).  
-- Symbolism: Transformation, resilience, courage after loss.
+## Emotional Palette (Inspired by *Inside Out*)
+
+![Emotions Palette Image Placeholder](path/to/emotions_palette.png)
+
+### Explanation
+Each emotion has a colour that embodies its psychological and cultural associations.  
+Inspired by *Inside Out*, this palette ensures intuitive recognition of feelings within the app.
+
+- **Joy (Bright Yellow):** Optimism, energy, vitality. Comparable to sunlight or cheerful anime openings.  
+- **Fear (Indigo/Purple):** Mystery, alertness, and vigilance. A colour of instinct and the unknown.  
+- **Sadness (Soft Blue):** Calm reflection, melancholy. Resembles quiet rain in *Studio Ghibli* films.  
+- **Anger (Red):** Intensity and explosive energy. Like fire, it conveys raw passion.  
+- **Disgust (Green):** Rejection and defense, but also growth. Associated with acidity, toxicity, and boundaries.  
+- **Boredom (Muted Grey):** Stillness and monotony, highlighting lack of stimulation.  
+- **Nostalgia (Warm Orange/Sepia):** Memory, longing, and comfort. Similar to the glow of old photographs.  
+- **Anxiety (Pale Violet/Blue):** Tension and fragility. Like flickering neon lights at night.  
+- **Embarrassment (Pink):** Vulnerability and tenderness. Comparable to the blush in anime characters.  
+- **Envy (Deep Green):** Desire and ambition. Expresses comparison and yearning.  
 
 ---
 
-### 🐉 Draco (竜座) – Power  
-- Colour: ![#23B8A9](https://via.placeholder.com/20/23B8A9/000000?text=+) `#23B8A9`  
-- **Rationale:** Teal and emerald tones are associated with wisdom, strength, and guardianship. In East Asian symbolism, dragons are linked to cosmic balance and protection. Psychologically, green-blue hues are calming yet authoritative.  
-- Symbolism: Strength, guardianship, ancient wisdom.
+## Constellation Palette (Inspired by *Saint Seiya*)
+
+![Constellations Palette Image Placeholder](path/to/constellations_palette.png)
+
+### Explanation
+Constellations represent **individual tracks**: self-contained, powerful, and unique. Each shines as a distinct star with its own mythological and psychological meaning.  
+Their colours draw from mythological and heroic associations, inspired by the armour (Cloths) in *Saint Seiya*.  
+
+### Base Constellation Colours
+- **Swan (#A1BBD1):**  
+  Icy blue associated with calm, purity, and elegance. In colour psychology, blue conveys serenity and contemplation.  
+  *Cultural reference:* reminiscent of frozen landscapes or the dignified elegance of Hyōga’s Cygnus Cloth in *Saint Seiya*.  
+
+- **Phoenix (#D43F00):**  
+  Fiery red-orange symbolizing rebirth, endurance, and transformation. Red activates urgency, passion, and vitality.  
+  *Cultural reference:* the burning aura of Ikki’s Phoenix Cloth, often shown with explosive flames and revival arcs.  
+
+- **Pegasus (#6664FF):**  
+  Violet-blue suggesting freedom, heroism, and youthful energy. Psychologically, purple evokes imagination and transcendence.  
+  *Cultural reference:* the hopeful energy of Seiya’s Pegasus Cloth, often paired with bright skies and celestial motifs.  
+
+- **Southern Cross (#F8CA00):**  
+  Golden yellow representing guidance, destiny, and divine illumination. Yellow sparks optimism and focus.  
+  *Cultural reference:* golden cosmic imagery used in anime climaxes, symbolizing clarity and higher purpose.  
+
+- **Great Bear (#9D2053):**  
+  Deep magenta-violet associated with strength, endurance, and mystery. Dark tones convey authority and intensity.  
+  *Cultural reference:* evokes mythic power and cosmic weight, like shadowed universes in *Saint Seiya* or noir-style anime.  
+
+- **Draco (#23B8A9):**  
+  Teal green-blue linked to wisdom, guardianship, and balance. Green-blues suggest harmony, resilience, and mythic guardianship.  
+  *Cultural reference:* serpentine dragons in mythology and anime, protectors blending natural power with cosmic mystique.  
+
+### Combination Colours
+Other constellations derive their hues from combinations of the base palette.  
+For example:  
+- **Koi (#C75E34):** Fusion of **Phoenix (red-orange fire)** and **Swan (icy blue)** — balancing passion and serenity.  
+- **Turtle, Fox, Heron, Tiger, Cerberus, Dolphin, Whale, Chameleon**: Each emerges from blends of base tones, carrying layered mythological symbolism and chromatic harmony.  
 
 ---
 
-### 🌠 Pegasus (天馬座) – Ambition  
-- Colour: ![#6664FF](https://via.placeholder.com/20/6664FF/000000?text=+) `#6664FF`  
-- **Rationale:** Violet-blue suggests mystery, freedom, and creativity. In mythology, Pegasus leaps beyond boundaries, and in cognitive science, violet is linked to imagination and transcendence.  
-- Symbolism: Ambition, boundless dreams, freedom of spirit.
+## Genre Palette  
 
----
-
-### 🌌 Great Bear (北斗七星) – Protection  
-- Colour: ![#9D2053](https://via.placeholder.com/20/9D2053/000000?text=+) `#9D2053`  
-- **Rationale:** Deep crimson reflects legacy, protection, and tradition. In both Western and Asian astronomy, Ursa Major (Great Bear / Big Dipper) has guided travellers for millennia. Red tones, though intense, also convey safety and rootedness.  
-- Symbolism: Tradition, protection, cosmic heritage.
-
----
-
-### ⭐ Southern Cross (南十字星) – Guidance  
-- Colour: ![#F8CA00](https://via.placeholder.com/20/F8CA00/000000?text=+) `#F8CA00`  
-- **Rationale:** Bright yellow is universally perceived as a guiding colour due to its visibility in darkness. The Southern Cross has historically guided sailors in the Southern Hemisphere, making yellow a symbolic beacon of orientation and faith.  
-- Symbolism: Guidance, direction, and hope in darkness.
-
----
-
-## 🔗 Paired Constellations (Combinations)
-When constellations merge, their colours are **blended to create hybrid palettes** that symbolize dual emotions (e.g., Wolf = Loyalty from Bear + Southern Cross).  
-This reflects the concept of **additive emotional blending**, where human perception interprets combined colour tones as new symbolic states.
+In addition to the **Core**, **Emotional**, and **Constellation** palettes, OrbitSounds introduces a **Genre Palette**.  
+This palette uses **colour psychology** alongside **cultural and historical cues** to visually represent different musical genres.  
+The intent is to create immediate **familiarity** and recognition — ensuring that when a user sees a colour scheme, they intuitively connect it to the type of music.  
 
 Examples:  
-- **Wolf (Bear + Southern Cross):** Courageous loyalty, blending crimson protection with golden guidance.  
-- **Unicorn (Pegasus + Swan):** Wonder and idealism, merging violet ambition with blue serenity.  
-- **Serpent (Draco + Phoenix):** Passionate power, combining teal wisdom with fiery renewal.  
+- **Medieval/Folk:** Deep red and gold — recalling royal tapestries, historical regalia, and the warmth of firelight.  
+- **Punk:** Red and black — evoking rebellion, underground energy, and the raw aesthetic of counterculture.  
+
+This methodology ensures that each genre is not only heard but **seen** through its colour associations, reinforcing the immersive identity of OrbitSounds.  
 
 ---
 
-## 🧠 Scientific & Psychological Justification
-1. **Colour Psychology:** Each hue is tied to emotional responses (e.g., red = energy, blue = calm).  
-2. **Astronomical Symbolism:** Constellation colours reflect their historical and navigational role in human cultures.  
-3. **Anime & Pop Culture Inspiration:** Palettes (e.g., from *Saint Seiya*) enrich the emotional resonance, making the system engaging and familiar.  
-4. **Neuroaesthetics:** Studies in visual cognition (Zeki, *Inner Vision*, 1999) show that colour directly influences mood, memory, and perception of meaning.
-
----
+## Summary
+- **Core Palette:** Calm, stable, and modern, grounding the app.  
+- **Emotions:** Intuitively expressive, linked to colour psychology and *Inside Out*.  
+- **Constellations:** Heroic, mythic, inspired by *Saint Seiya*; colours expanded with psychological and cultural references.  
+- **Genres:** Represented through colour psychology and cultural archetypes, ensuring familiarity and intuitive recognition.  
 
 ---
 
