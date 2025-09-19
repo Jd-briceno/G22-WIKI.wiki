@@ -1,8 +1,8 @@
 # MS7
 
-### [Flutter Repository:](https://github.com/Jd-briceno/G22-Flutter) 
+### [Flutter Repository](https://github.com/Jd-briceno/G22-Flutter) 
 
-### [Kotlin Repository:](https://github.com/Jd-briceno/G22-Kotlin)
+### [Kotlin Repository](https://github.com/Jd-briceno/G22-Kotlin)
 
 > **Note:**  
 > For this microsprint, we had a sick colleague in the Kotlin subgroup. 
