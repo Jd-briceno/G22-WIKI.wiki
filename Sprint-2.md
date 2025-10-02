@@ -6,25 +6,26 @@
 
 ## 3. Analytics Stack / Pipeline
 
-| Capa                  | Función                                               | Ejemplo de herramientas                         |
-|-----------------------|-------------------------------------------------------|------------------------------------------------|
-| **Recolección de datos** | Capturar eventos de la app (acciones del usuario).     | Firebase Analytics, Segment, RudderStack       |
-| **Ingesta / ETL**        | Transportar datos crudos hacia un almacén.             | Airbyte, Fivetran, APIs directas               |
-| **Almacenamiento**       | Guardar datos en bruto y transformados.                | BigQuery, Snowflake, Redshift                  |
-| **Transformación**       | Limpiar, estandarizar y calcular métricas.             | dbt, SQL scripts                               |
-| **Visualización (BI)**   | Mostrar dashboards e insights.                         | Metabase, Looker Studio, Superset              |
-| **Machine Learning**     | Crear modelos (ej: recomendaciones personalizadas).    | Vertex AI, SageMaker, MLflow, Feast            |
+| Layer                   | Function                                                  | Selected Tools                             |
+|--------------------------|-----------------------------------------------------------|--------------------------------------------|
+| **Data Collection**      | Capture app events and user interactions.                 | Firebase Analytics (Google Analytics for Firebase) |
+| **Operational Database** | Store real-time app data (playlists, Longbook notes, etc).| Cloud Firestore                            |
+| **Ingestion / ETL**      | Export events and Firestore data to the warehouse.        | Native Firebase → BigQuery connector        |
+| **Storage**              | Centralized data warehouse for analytics.                 | BigQuery                                   |
+| **Transformation**       | Clean, standardize, and prepare metrics for dashboards.   | dbt (BigQuery adapter) / SQL Views         |
+| **Visualization (BI)**   | Build dashboards to analyze user behavior & KPIs.         | Looker Studio (Google Data Studio)         |
+| **Machine Learning**     | Train recommendation or mood-prediction models.           | Vertex AI + BigQuery ML (future extension) |
 
 ---
 
-### Flujo del pipeline de datos
+## 2. Data Pipeline Flow
 
-1. **La app móvil (OrbitSounds)** genera eventos (ej: `mood_logged`, `playlist_generated`, `track_skipped`).
-2. Los eventos son enviados al **colector de datos** (Firebase/Segment).
-3. Los datos se almacenan en el **data warehouse** (ej: BigQuery).
-4. Se aplican **transformaciones** (dbt) para construir métricas útiles.
-5. Se exponen en **dashboards BI** (Metabase/Looker Studio).
-6. (Opcional) Se alimenta un **motor de ML** para recomendaciones adaptativas.
+1. **Mobile app (OrbitSounds)** generates events (e.g., `mood_logged`, `playlist_generated`, `track_skipped`).  
+2. **Firebase Analytics** automatically tracks events.  
+3. **Firestore** stores operational data like playlists and Longbook notes.  
+4. Both Analytics and Firestore export data directly to **BigQuery**.  
+5. In **BigQuery**, transformations are applied using **dbt** or SQL views.  
+6. **Looker Studio** connects to BigQuery and visualizes KPIs on dashboards.  
 
 ---
 
