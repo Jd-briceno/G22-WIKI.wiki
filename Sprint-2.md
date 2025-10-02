@@ -4,7 +4,7 @@
 
 The high-level architecture diagram illustrates the logical structure of the application and how the different layers interact with each other and with external services. The primary goal is to decouple the **user interface**, **state management and business logic**, **domain models**, and **external data sources** through well-defined layers.
 
-<img width="1800" alt="High level" src="https://github.com/user-attachments/assets/ebd4e2c3-5029-4672-9dc2-f0e8b7a3523a" />
+<img width="2000" alt="High level" src="https://github.com/user-attachments/assets/ebd4e2c3-5029-4672-9dc2-f0e8b7a3523a" />
 
 
 1. **UI Layer (Pages and Reusable Components)**  
