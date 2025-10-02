@@ -314,5 +314,93 @@ The component diagram represents the modular structure of the application, highl
 - `Services abstract external APIs; use Repository Pattern and return Domain Models`
 - `Domain Models decouple UI from API schemas; ensure type safety`
 
+# Architectural Design Choices
+
+The architectural design choices for this application are based on modern mobile development best practices, aiming for **high modularity, scalability, maintainability, resilience, and testability**. These decisions are reflected in the **high-level architecture, MVVM pattern, data flows, component design, and service abstractions**.
+
+---
+
+## 1. Layered Architecture
+**Rationale:**
+- The application follows a **layered architecture** separating the UI, ViewModel, Services/Repositories, and Domain Models.
+- Each layer has **well-defined responsibilities**:
+  - **UI Layer:** Presentation and user interaction; stateless, binds only to AppState.
+  - **ViewModel (AppState):** Centralized state management, orchestrates all business logic and service calls.
+  - **Services/Repositories:** Encapsulate external APIs, implement reliability and transformation logic.
+  - **Domain Models:** Strongly typed data representations decoupled from API schemas.
+- **Benefits:**
+  - Improves **separation of concerns**, allowing independent development and testing of each layer.
+  - Enhances **maintainability**, since changes in external APIs do not impact UI components directly.
+  - Facilitates **scalability**, as new services or components can be added without refactoring existing layers.
+  - Supports **reactive updates**, ensuring UI automatically reflects state changes without manual intervention.
+
+---
+
+## 2. MVVM (Model-View-ViewModel)
+**Rationale:**
+- Implements **centralized global state** via `AppState`, acting as the single source of truth.
+- UI components (Views) are **stateless** and bind only to observable state from AppState.
+- AppState orchestrates all interactions with Services and updates Domain Models.
+- **Benefits:**
+  - Enables **reactive and declarative UI updates**, consistent with Flutter’s Provider / Notifier pattern.
+  - Reduces **duplication of state management logic** across screens.
+  - Simplifies **unit testing**, as Views can be tested with mock AppState.
+  - Ensures **consistency** and avoids race conditions between screens.
+
+---
+
+## 3. Repository Pattern in Services
+**Rationale:**
+- Each service acts as a **repository/adapter** for external APIs (Firebase, Spotify, Gemini AI, OpenWeather).
+- AppState communicates only with services, which transform raw API responses into Domain Models.
+- Services implement **reliability tactics** such as retry logic, error handling, caching, and failover strategies.
+- **Benefits:**
+  - Abstracts infrastructure and API details from the rest of the app.
+  - Allows **swapping or upgrading APIs** without affecting UI or AppState.
+  - Improves **resilience**, ensuring the application continues operating smoothly despite external API failures.
+  - Facilitates **scalability**, making it simple to add new services or APIs.
+
+---
+
+## 4. Domain Models
+**Rationale:**
+- Domain Models encapsulate API data in **strongly typed, immutable objects**.
+- Decouple external schema changes from business logic and UI.
+- Ensure **data consistency, validation, and transformation** before propagation.
+- **Benefits:**
+  - Enhances **type safety**, reducing runtime errors due to unexpected API responses.
+  - Supports **clean architecture principles**, maintaining separation between infrastructure and application logic.
+  - Improves **modularity**, as the same models can be reused across different services or UI components.
+
+---
+
+## 5. Architectural Tactics and Design Patterns
+- **Centralized State Management (MVVM / AppState):** Ensures a single source of truth, preventing race conditions and redundant state.
+- **Reactive Updates (Provider / Notifier):** UI updates automatically in response to state changes.
+- **Repository Pattern:** Abstracts services, hides API details, and returns Domain Models.
+- **Loose Coupling:** UI components never directly interact with services or models.
+- **Resilience & Reliability:** Services implement retries, error handling, timeouts, and optional caching.
+- **Extensibility:** Supports adding new services, components, or APIs without refactoring existing layers.
+- **Type Safety & Decoupling:** Domain models isolate UI from external schema changes.
+- **Modularity / Separation of Concerns:** Each layer has a clear responsibility, enhancing maintainability, testability, and readability.
+- **Scalability:** Architecture supports integration of additional APIs, features, and AI-driven recommendation engines without impacting existing functionality.
+
+---
+
+## 6. Data Flow and Component Integration
+- **UI → ViewModel → Services → Domain Models → UI**
+- Each layer interacts **only with the adjacent layer**, preserving modularity and clean separation of concerns.
+- Reactive propagation ensures **synchronous UI state** without direct service access.
+- **Implementation Notes:**
+  - User interactions trigger AppState methods.
+  - AppState delegates operations to the appropriate services.
+  - Services return Domain Models, which AppState uses to update UI reactively.
+  - UI components never directly manipulate data or call APIs.
+
+---
+
+**Summary:**  
+This architecture emphasizes **modularity, reactive updates, type safety, scalability, and resilience**. By combining **MVVM, Repository Pattern, centralized state, domain models, and reactive propagation**, the system achieves a **robust, maintainable, and extensible foundation** for a complex music and emotion-driven recommendation application.
+
 
 
