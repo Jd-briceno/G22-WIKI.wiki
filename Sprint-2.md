@@ -58,7 +58,7 @@ The current diagram abstracts the core structure, but the design can be further 
 
 This flexibility ensures that the architecture documentation can grow alongside the application’s complexity and provide a detailed roadmap for developers and stakeholders.
 
-## Rationale – MVVM with Global AppState
+## MVVM with Global AppState
 
 The MVVM architecture implemented in this project follows a **centralized state management pattern** through a global `AppState` object, which functions as the **ViewModel Layer**. This design ensures a single source of truth for application state, avoiding redundancy and minimizing synchronization issues between screens. Below is the rationale for each layer and interaction:
 
@@ -123,7 +123,7 @@ While the current design uses a **single global `AppState`**, the architecture i
 
 This approach strikes a balance between **simplicity (one global ViewModel)** and **scalability (extensible services and models)**, providing both maintainability and adaptability for future project growth.
 
-# Data Flow Rationale
+# Data Flow
 
 ## 1️⃣ Login → Home Flow
 
