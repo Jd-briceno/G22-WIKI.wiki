@@ -151,7 +151,7 @@ This flow represents the authentication and onboarding process from app launch t
 
 This flow covers the emotion-driven music recommendation pipeline, from emotion selection to playlist generation.
 
-<img width="600" alt="Soul Sync Flow" src="https://github.com/user-attachments/assets/67816001-b741-45cd-b74e-e57886dee170" />
+<img width="100" alt="Soul Sync Flow" src="https://github.com/user-attachments/assets/67816001-b741-45cd-b74e-e57886dee170" />
 
 - **User Node (`🧑 User`)**: End user interacting with the emotion-based recommendation system.
 - **Soul Sync Terminal (`✨ Select Current Emotion`)**: Initial input where user specifies current emotional state.
