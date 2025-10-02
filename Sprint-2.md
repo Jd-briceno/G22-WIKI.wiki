@@ -57,3 +57,67 @@ The current diagram abstracts the core structure, but the design can be further 
 - **Models**: to include relationships between entities (e.g., User has Playlists, Playlist has Tracks).  
 
 This flexibility ensures that the architecture documentation can grow alongside the application’s complexity and provide a detailed roadmap for developers and stakeholders.
+
+## Rationale – MVVM with Global AppState
+
+The MVVM architecture implemented in this project follows a **centralized state management pattern** through a global `AppState` object, which functions as the **ViewModel Layer**. This design ensures a single source of truth for application state, avoiding redundancy and minimizing synchronization issues between screens. Below is the rationale for each layer and interaction:
+
+<img width="1800" alt="MVVM" src="https://github.com/user-attachments/assets/d5955d93-0808-4c2e-9823-cc1c30dd66a1" />
+
+
+### 1. UI Layer (Views & Components)
+- **Pages (Home, Login, Signup, Profile, Library, Playlist, Genre, Social Vinyl, Soul Sync Terminal)** represent the **View** in MVVM.  
+- They are **stateless** in nature and rely exclusively on the `AppState` to fetch, update, or listen to state changes.  
+- **Reusable components (Navbar, Search Bar, Player, Radar, TrackTile, etc.)** are designed as modular widgets, ensuring code reusability and reducing UI duplication across screens.  
+- The UI layer **never directly communicates with external APIs or domain models**; it only binds to observable state from the `AppState`.
+
+### 2. ViewModel Layer (AppState)
+- The `AppState` acts as a **centralized ViewModel** that encapsulates all business logic and state transitions.  
+- It uses Flutter’s **state notifier / provider mechanism** to propagate changes reactively to the UI layer.  
+- Responsibilities include:
+  - Authentication state (logged-in user, session validity).  
+  - Music playback state (current track, queue, player progress).  
+  - Integration with external services (Spotify, Gemini, OpenWeather, Firebase).  
+  - Orchestration of multiple asynchronous flows (API calls, Firestore streams).  
+- This avoids creating multiple ViewModels per screen, reducing overhead and complexity, while ensuring **consistent global state** across the app.
+
+### 3. Services Layer
+- The services are **adapters/repositories** that abstract away infrastructure concerns:
+  - `AuthService` handles authentication through Firebase Google Sign-In and Email, as well as simulated Spotify login.  
+  - `SpotifyService` manages music metadata retrieval and streaming integration.  
+  - `WeatherService` fetches contextual environmental data (OpenWeather).  
+  - `GeminiService` acts as an AI-powered recommendation engine (context-aware playlist building, sentiment-based suggestions).  
+- Within this layer, **Firebase submodules** (`Auth`, `Firestore`, `Storage`) act as persistence and user management providers.  
+- Services **never directly expose external APIs to the UI**. Instead, they transform raw responses into domain models.
+
+### 4. Domain Models
+- **Domain Models** (`TrackModel`, `UserModel`, `GeminiModel`, `WeatherModel`) act as **data transfer and transformation objects**.  
+- They guarantee a **strongly typed and decoupled representation of external data**.  
+- The UI and `AppState` **only interact with models**, ensuring that external API schema changes do not propagate to the UI layer.  
+- This creates a **clear separation of concerns** between business logic and presentation.
+
+### 5. Communication Flow
+1. **UI triggers state changes** → via user interactions (e.g., login, search, playlist selection).  
+2. **AppState orchestrates logic** → delegates requests to appropriate services.  
+3. **Services query external APIs or Firebase** → returning strongly typed models.  
+4. **AppState updates the models** → propagates reactive state updates to the UI.  
+5. **UI re-renders declaratively** based on new state without direct API handling.
+
+---
+
+### Architectural Tactics
+- **Centralized State Management:** guarantees consistency and avoids race conditions between multiple screens.  
+- **Repository Pattern in Services:** abstracts infrastructure (APIs, Firebase) behind clean interfaces.  
+- **Model Encapsulation:** isolates external schema evolution from business logic and presentation.  
+- **Reactive Updates (Provider/Notifier):** ensures low-latency synchronization between state changes and UI rendering.  
+- **Loose Coupling:** UI is fully decoupled from data sources, improving maintainability and testability.
+
+---
+
+### Note
+While the current design uses a **single global `AppState`**, the architecture is **extensible**:
+- It can evolve into **multiple ViewModels per screen** if more fine-grained control or modularization becomes necessary.  
+- Additional services (e.g., recommendation engines, payment gateways, analytics) can be integrated into the **Services Layer** without modifying the `UI` or `AppState` contracts.  
+- Future scaling may include **local caching services** or **offline-first tactics** within Firebase or a dedicated repository.  
+
+This approach strikes a balance between **simplicity (one global ViewModel)** and **scalability (extensible services and models)**, providing both maintainability and adaptability for future project growth.
