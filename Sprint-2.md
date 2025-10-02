@@ -122,3 +122,50 @@ While the current design uses a **single global `AppState`**, the architecture i
 - Future scaling may include **local caching services** or **offline-first tactics** within Firebase or a dedicated repository.  
 
 This approach strikes a balance between **simplicity (one global ViewModel)** and **scalability (extensible services and models)**, providing both maintainability and adaptability for future project growth.
+
+# Data Flow Rationale
+
+## 1️⃣ Login → Home Flow
+
+This flow represents the authentication and onboarding process from app launch to Home Screen.
+
+<img width="2000" alt="Data flow_login" src="https://github.com/user-attachments/assets/5d61faaf-d396-442c-9eb4-a4ce22fb8859" />
+
+- **User Node (`🧑 User`)**: End user interacting with the mobile app.
+- **Firebase Authentication (`🔑 AuthStateChanges Stream`)**: Reactive listener for authentication state changes. Enables automatic redirection for already logged-in users or triggers login flow.
+- **Check User Document (`📂 Firestore users/{uid}`)**: Verifies existence and state of the user document. Ensures user-specific data is initialized.
+- **Firestore Users Collection (`🗄️ Firestore`)**: Source of truth for user data, ensuring consistency across devices.
+- **Validate Profile State (`⚖️ Validate Profile State`)**: Business logic layer checking profile completeness. Branches into:
+  - **No Profile (`📄 CompleteProfilePage`)**: First-time user onboarding.
+  - **Incomplete (`📄 FinalDetailsPage`)**: Users who started onboarding but didn’t complete all fields.
+  - **Complete (`🏠 HomeScreen`)**: Fully onboarded users.
+
+**Important Notes:**
+- Reactive design via `AuthStateChanges` stream allows seamless session management.
+- Clear separation of concerns: Authentication, data validation, and profile state are distinct nodes.
+- Branching ensures personalized user flow depending on profile completion.
+
+---
+
+## 2️⃣ Soul Sync → Playlist Flow
+
+This flow covers the emotion-driven music recommendation pipeline, from emotion selection to playlist generation.
+
+<img width="1800" alt="Soul Sync Flow" src="https://github.com/user-attachments/assets/67816001-b741-45cd-b74e-e57886dee170" />
+
+- **User Node (`🧑 User`)**: End user interacting with the emotion-based recommendation system.
+- **Soul Sync Terminal (`✨ Select Current Emotion`)**: Initial input where user specifies current emotional state.
+- **Celestial Signal (`🌌 Desired Emotion Selection`)**: User specifies the target emotion they wish to achieve.
+- **Emotion Rules DB (`🗄️ Firestore emotions/{uid}`)**: Stores mappings between current and desired emotions; enforces transition rules.
+- **Validate Emotion State (`⚖️ Validate Emotion State`)**: Checks if previous steps are completed and guides branching:
+  - **No Genre Selected (`📄 Prompt Genre Selection`)**: User must select music genre/planet.
+  - **Genre Selector (`🪐 Planetary UI`)**: Interactive planetary UI for musical preferences.
+  - **Complete → Playlist Generator (`🎵 Recommendation Engine`)**: Generates playlist based on current + desired emotions and genre.
+- **Playlist Player (`🎶 Home/Now Playing`)**: Delivers final music content to the user.
+
+**Important Notes:**
+- Multi-stage input validation prevents empty or incomplete selections.
+- Firestore acts as a dynamic rule engine for emotion transitions.
+- Modular branching allows independent updates to any node without affecting upstream flow.
+- Color coding in diagrams enhances readability and helps identify user actions, DB access, and validation logic.
+
