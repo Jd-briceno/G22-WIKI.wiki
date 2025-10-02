@@ -404,3 +404,7 @@ This architecture emphasizes **modularity, reactive updates, type safety, scalab
 
 
 
+---
+## Ethics Video
+
+- **Ethics video:** [Link to the video](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_briceno_uniandes_edu_co/Documents/Moviles/Videos/[EthicsSprint2.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/jd_briceno_uniandes_edu_co/Documents/Moviles/Videos/EthicsSprint2.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWNkwu)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWNkwu)
