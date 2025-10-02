@@ -62,7 +62,8 @@ This flexibility ensures that the architecture documentation can grow alongside 
 
 The MVVM architecture implemented in this project follows a **centralized state management pattern** through a global `AppState` object, which functions as the **ViewModel Layer**. This design ensures a single source of truth for application state, avoiding redundancy and minimizing synchronization issues between screens. Below is the rationale for each layer and interaction:
 
-<img width="1800" alt="MVVM" src="https://github.com/user-attachments/assets/d5955d93-0808-4c2e-9823-cc1c30dd66a1" />
+<img width="1800" alt="MVVM" src="https://github.com/user-attachments/assets/4e362200-b9da-497b-a69d-18b864f10761" />
+
 
 
 ### 1. UI Layer (Views & Components)
