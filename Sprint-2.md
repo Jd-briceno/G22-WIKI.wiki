@@ -2,6 +2,26 @@
 
 ## 1. Business Questions (BQ)
 
+### 1. User engagement with genres
+- **Type:** 1  
+- **Question:** What are the most selected music genres by users?  
+- **Relation with the app:** The files `genre_selector.dart` and `complete_profile_page.dart` store the initial user preferences. This allows us to measure which genres are most popular and how the audience is distributed.  
+
+---
+
+### 2. User profile completeness
+- **Type:** 1  
+- **Question:** How many users complete their profiles and set their mood/genre preferences?  
+- **Relation with the app:** In `profile.dart` and `complete_profile_page.dart`, we can check whether users finish setting up their profile. This gives insights into friction during the onboarding process.  
+
+---
+
+### 3. Content consumption behavior
+- **Type:** 2  
+- **Question:** Which types of playlists or celestial signals are most played or revisited by users?  
+- **Relation with the app:** The files `celestial_signal.dart` and `final_detail_page.dart` show how users access specific playlists or emotions. This makes it possible to correlate moods with music consumption.  
+
+
 ## 2. Functionalities
 
 ## 3. Analytics Stack / Pipeline
