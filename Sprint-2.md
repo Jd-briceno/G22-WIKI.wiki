@@ -34,7 +34,8 @@
 
 ### Diagrama del Pipeline
 
-![pipelineDiagram](https://github.com/user-attachments/assets/10ea60ef-7fca-46a2-9bfa-a6973a5230b3)
+
+<img width="3451" height="2358" alt="pipelineDiagram" src="https://github.com/user-attachments/assets/2d92dcd0-2e41-4def-8d2d-fa755bc5f21e" />
 
 
 ## 4. Architecture of the Solution And Rationale for Architectural Design Choices
