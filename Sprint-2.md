@@ -6,10 +6,6 @@
 
 ## 3. Analytics Stack / Pipeline
 
-### Analytics Stack / Pipeline
-
-### Componentes de un Analytics Stack típico
-
 | Capa                  | Función                                               | Ejemplo de herramientas                         |
 |-----------------------|-------------------------------------------------------|------------------------------------------------|
 | **Recolección de datos** | Capturar eventos de la app (acciones del usuario).     | Firebase Analytics, Segment, RudderStack       |
