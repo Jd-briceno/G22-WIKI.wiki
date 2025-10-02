@@ -1,5 +1,44 @@
 # Sprint 2 – App Implementation
 
+## 1. Business Questions (BQ)
+
+## 2. Functionalities
+
+## 3. Analytics Stack / Pipeline
+
+### Analytics Stack / Pipeline
+
+### Componentes de un Analytics Stack típico
+
+| Capa                  | Función                                               | Ejemplo de herramientas                         |
+|-----------------------|-------------------------------------------------------|------------------------------------------------|
+| **Recolección de datos** | Capturar eventos de la app (acciones del usuario).     | Firebase Analytics, Segment, RudderStack       |
+| **Ingesta / ETL**        | Transportar datos crudos hacia un almacén.             | Airbyte, Fivetran, APIs directas               |
+| **Almacenamiento**       | Guardar datos en bruto y transformados.                | BigQuery, Snowflake, Redshift                  |
+| **Transformación**       | Limpiar, estandarizar y calcular métricas.             | dbt, SQL scripts                               |
+| **Visualización (BI)**   | Mostrar dashboards e insights.                         | Metabase, Looker Studio, Superset              |
+| **Machine Learning**     | Crear modelos (ej: recomendaciones personalizadas).    | Vertex AI, SageMaker, MLflow, Feast            |
+
+---
+
+### Flujo del pipeline de datos
+
+1. **La app móvil (OrbitSounds)** genera eventos (ej: `mood_logged`, `playlist_generated`, `track_skipped`).
+2. Los eventos son enviados al **colector de datos** (Firebase/Segment).
+3. Los datos se almacenan en el **data warehouse** (ej: BigQuery).
+4. Se aplican **transformaciones** (dbt) para construir métricas útiles.
+5. Se exponen en **dashboards BI** (Metabase/Looker Studio).
+6. (Opcional) Se alimenta un **motor de ML** para recomendaciones adaptativas.
+
+---
+
+### Diagrama del Pipeline
+
+![pipelineDiagram](https://github.com/user-attachments/assets/10ea60ef-7fca-46a2-9bfa-a6973a5230b3)
+
+
+## 4. Architecture of the Solution And Rationale for Architectural Design Choices
+
 ### High-Level Architecture
 
 The high-level architecture diagram illustrates the logical structure of the application and how the different layers interact with each other and with external services. The primary goal is to decouple the **user interface**, **state management and business logic**, **domain models**, and **external data sources** through well-defined layers.
