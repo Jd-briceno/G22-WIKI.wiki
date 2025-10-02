@@ -169,3 +169,113 @@ This flow covers the emotion-driven music recommendation pipeline, from emotion 
 - Modular branching allows independent updates to any node without affecting upstream flow.
 - Color coding in diagrams enhances readability and helps identify user actions, DB access, and validation logic.
 
+# Component Diagram Rationale
+
+The component diagram represents the modular structure of the application, highlighting the interactions between UI components, the global ViewModel (AppState), service adapters, and domain models. The rationale provided here explains the architectural decisions, design patterns, and important technical considerations.
+<img width="2000" alt="Components" src="https://github.com/user-attachments/assets/40c9f367-160b-4e13-97f5-d9e6bb2a8db1" />
+
+
+
+---
+
+## 1. UI Components (Green: `#00C853`)
+
+**Elements:**  
+`LoginPage`, `SignupPage`, `HomeScreen`, `ProfilePage`, `PlaylistScreen`, `GenreSelectorPage`, `SoulSyncTerminal`, `CelestialSignalPage`, `SocialVinylPage`
+
+**Rationale:**
+
+- The UI components are stateless and only interact with the `AppState` for data and state changes. This ensures a **clear separation of concerns**, where the UI layer does not handle business logic or service communication.
+- Stateless UI improves **testability** and **reusability**, as components can be rendered with mock state for unit testing without side effects.
+- All user interactions (button presses, selections, swipes) are propagated to the ViewModel, adhering to the **MVVM design pattern**.
+- The green color visually differentiates the presentation layer from the ViewModel (blue) and services (orange), aiding clarity in architectural documentation.
+
+**Important Notes:**
+- UI layer never directly communicates with external APIs.
+- All asynchronous operations and persistence logic are delegated to services through the AppState.
+
+---
+
+## 2. ViewModel (`AppState`) (Blue: `#2962FF`)
+
+**Element:**  
+`AppState (Global ViewModel)`
+
+**Rationale:**
+
+- Serves as the **single source of truth** for the entire application state, encompassing authentication, music playback, user preferences, and interaction state with external APIs.
+- Implements **centralized state management** using reactive patterns (e.g., Flutter Provider / Notifier) to propagate changes efficiently to UI components.
+- Encapsulates all business logic and orchestrates service calls, maintaining **low coupling** between the UI and service layers.
+- Acts as the orchestrator for asynchronous flows, error handling, and retries, ensuring **robustness**.
+- The global ViewModel simplifies state synchronization across multiple screens, preventing race conditions and duplicated state management.
+
+**Important Notes:**
+- Avoids multiple per-screen ViewModels for simplicity, but design remains extensible.
+- Ensures UI updates are **declarative and reactive**, consistent with modern Flutter architectures.
+
+---
+
+## 3. Services (Orange: `#FF6D00`)
+
+**Elements:**  
+`AuthService`, `SpotifyService`, `GeminiService`, `WeatherService`, `FirestoreService`
+
+**Rationale:**
+
+- Each service acts as a **repository/adapter**, encapsulating all external API interactions.
+- **Repository Pattern** hides implementation details from the ViewModel, returning domain models instead of raw API responses.
+- Services manage **reliability tactics**, including:
+  - Retry logic for transient failures.
+  - Error handling for API and network failures.
+  - Data transformation and validation.
+- Services provide a **layer of abstraction**, decoupling external schemas (Firebase, Spotify, AI engine, OpenWeather) from application logic.
+- Orange color visually distinguishes services as infrastructure adapters between the ViewModel and data layer.
+
+**Important Notes:**
+- UI never accesses services directly; all service calls are orchestrated by AppState.
+- Design allows **swapping or extending services** (e.g., replacing SpotifyService with another music provider) without modifying UI logic.
+
+---
+
+## 4. Domain Models (Purple: `#6A1B9A`)
+
+**Elements:**  
+`UserModel`, `TrackModel`, `GeminiModel`, `WeatherModel`
+
+**Rationale:**
+
+- Domain models encapsulate data returned by services into **strongly typed objects**.
+- Decouples external API schemas from the application, providing **type safety** and **data consistency**.
+- Ensures that changes in third-party APIs do not propagate to the UI, adhering to **clean architecture principles**.
+- Supports **data transformation and enrichment**, allowing services to pre-process raw API data before it reaches the ViewModel.
+
+**Important Notes:**
+- Models are immutable where appropriate to ensure state consistency.
+- All interaction with models occurs via AppState, avoiding direct mutation by the UI or other services.
+
+---
+
+## 5. Data Flow Overview
+
+1. UI components observe `AppState` for reactive updates.
+2. User interactions trigger methods on `AppState`.
+3. `AppState` delegates requests to the appropriate service(s).
+4. Services fetch/process data from external APIs (Firebase, Spotify, AI, OpenWeather) and return domain models.
+5. `AppState` updates models and propagates changes to the UI components.
+
+**Key Benefits:**
+- High **modularity** and **separation of concerns**.
+- Extensible architecture allows new services, UI components, or models without refactoring existing layers.
+- Clear **responsibility boundaries** enhance maintainability, testability, and reliability.
+
+---
+
+## 6. Notes at the left (white: `#FFFF`)
+
+- `UI layer only observes AppState; never accesses Services directly`
+- `AppState orchestrates all service calls; acts as single source of truth`
+- `Services abstract external APIs; use Repository Pattern and return Domain Models`
+- `Domain Models decouple UI from API schemas; ensure type safety`
+
+
+
