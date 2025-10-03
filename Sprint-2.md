@@ -21,6 +21,70 @@
 - **Question:** Which types of playlists or celestial signals are most played or revisited by users?  
 - **Relation with the app:** The files `celestial_signal.dart` and `final_detail_page.dart` show how users access specific playlists or emotions. This makes it possible to correlate moods with music consumption.  
 
+# Business Questions (BQ)
+
+## FinalDetailsPage – Emotion Input (Knobs + Slider)
+
+1. Accuracy of emotion-based playlist recommendations  
+Type: 2  
+Question: How accurately do users perceive the emotion-based playlist recommendations reflect their current mood?  
+Relation with the app: The FinalDetailsPage allows users to register their current emotion using two knobs and a slider. This data lets us measure if playlist recommendations match the user’s actual mood.
+
+2. UI element usage for mood input  
+Type: 2  
+Question: Which UI elements are most frequently used to select or adjust mood inputs?  
+Relation with the app: Tracking whether users interact more with the knobs or the slider helps optimize UI/UX design.
+
+3. Preferred input method  
+Type: 2  
+Question: Which input method (knobs vs. slider) do users prefer for registering their mood?  
+Relation with the app: By measuring the frequency of use for each input method, we can highlight or simplify the preferred option.
+
+4. Manual vs. automatic playback sessions  
+Type: 3  
+Question: What fraction of playback sessions start with manual emotional input versus automatic recommendations?  
+Relation with the app: The data from FinalDetailsPage allows us to see how often users manually select their mood, shaping future feature priorities.
+
+5. Mood adjustments before playback  
+Type: 3  
+Question: How often do users adjust their mood input multiple times before starting playback?  
+Relation with the app: This shows the level of interaction and engagement with the mood registration feature.
+
+6. Correlation of mood input and playlist selection  
+Type: 3  
+Question: Are mood inputs correlated with specific playlist selections?  
+Relation with the app: Helps analyze if registering an emotion actually influences the music playback experience.
+
+7. Social features and retention  
+Type: 5  
+Question: Which social features (friend playlists, shared sessions) drive the highest retention?  
+Relation with the app: By combining profile data with social interactions, we can identify segments of users who stay engaged due to social features.
+
+8. Optimizing emotion-based recommendations  
+Type: 5  
+Question: How can emotion-based playlist recommendations be optimized using user profile and mood input data?  
+Relation with the app: Cross-referencing profile attributes (gender, country, interests) with mood data enables personalized recommendations and potential monetization through wellness or lifestyle apps.
+
+---
+
+## Longbook Page – User Engagement (New Feature)
+
+1. Interaction after reminder notification  
+Type: 2  
+Question: How many users interact with the Longbook after receiving a reminder notification?  
+Relation with the app: By tracking when notifications are sent and whether users open the Longbook page afterward, we can measure the effectiveness of nudges and improve engagement.
+
+2. Weekly engagement in the first month  
+Type: 3  
+Question: What percentage of users engage with the Longbook at least once per week during their first month of usage?  
+Relation with the app: Each Longbook visit is recorded, allowing us to calculate weekly engagement and perceived value of the feature.
+
+3. Adoption of new features  
+Type: 3  
+Question: Which new app features (e.g., mood challenges, collaborative sessions) receive the highest adoption within 30 days of release?  
+Relation with the app: Since Longbook is a new feature, we can track early adoption rates compared to other new features to evaluate success.
+
+
 
 ## 2. Functionalities
 
