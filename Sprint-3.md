@@ -156,3 +156,12 @@ final prefs = await SharedPreferences.getInstance();
 prefs.setString('last_genre', 'lofi');
 ```
 
+p---------
+
+
+|| Layer Type || Implementation Type || Tool/Library || Description ||
+|:–|:–|:–|:–|
+| Image Caching | Network-level | cached_network_image | Stores fetched images locally for faster loading. |
+| Playlist Data | Local key/value | Hive boxes per genre | Caches playlists and metadata per user preference. |
+| Memory Cache (planned) | In-memory LRU map | Custom | Holds recently accessed tracks in memory. |
+| Offline Consistency | Eventual synchronization | Internal logic | Cache updated automatically on next online session. |
