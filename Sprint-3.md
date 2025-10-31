@@ -155,13 +155,98 @@ A lightweight, key-value configuration system used for storing simple user data 
 final prefs = await SharedPreferences.getInstance();
 prefs.setString('last_genre', 'lofi');
 ```
+---
 
-p---------
+# 🧩 Multithreading and Caching Strategies
 
+## 1. Overview
 
-|| Layer Type || Implementation Type || Tool/Library || Description ||
-|:–|:–|:–|:–|
-| Image Caching | Network-level | cached_network_image | Stores fetched images locally for faster loading. |
-| Playlist Data | Local key/value | Hive boxes per genre | Caches playlists and metadata per user preference. |
-| Memory Cache (planned) | In-memory LRU map | Custom | Holds recently accessed tracks in memory. |
-| Offline Consistency | Eventual synchronization | Internal logic | Cache updated automatically on next online session. |
+MelodyMuse is a Flutter-based music discovery app that maintains smooth performance under variable network conditions.  
+It leverages isolates, StreamControllers, and asynchronous operations to keep the UI responsive even when the network is unstable.
+
+We implemented a multi-layer concurrency and caching strategy combining:
+
+- Background processing using isolates  
+- Real-time UI updates via StreamControllers  
+- Async/await logic with graceful recovery  
+- Local caching with Hive  
+- Eventual synchronization when connectivity returns  
+
+---
+
+## 2. Isolates (compute)
+
+Used for heavy background processing tasks, such as assembling playlist data objects.
+
+```dart
+return await compute(_buildPlaylistInBackground, {
+  'id': _uuid.v4(),
+  'tracks': finalTracks,
+  'title': "ARES Sound Lab",
+  'description': "AI-generated playlist based on your taste 🎧",
+});
+```
+
+---
+
+## 3. StreamControllers
+
+Enable real-time, event-driven UI updates (e.g., progress indicators or dynamic loading).
+
+```dart
+_progressController.add(completed / totalSongs);
+```
+
+---
+
+## 4. Futures + async/await
+
+Maintain readable asynchronous logic while handling:
+- Timeouts  
+- Retries  
+- Error recovery  
+
+This ensures predictable async workflows and smooth navigation.
+
+---
+
+## 5. Caching Strategies
+
+Layer | Type | Implementation
+------|------|----------------
+Image Caching | Network-level | cached_network_image  
+Playlist Data | Local key/value | Hive boxes per genre  
+Memory Cache (planned) | In-memory LRU map | Custom  
+Offline Consistency | Eventual synchronization | Cache updated on next online session  
+
+**Example (Cache Update):**
+
+```dart
+await Hive.box('playlists').put('last_updated', DateTime.now().toString());
+```
+
+---
+
+## 6. Example of Eventual Connectivity Flow
+
+1. User opens PlaylistScreen → app fetches data from Ares & Spotify APIs  
+2. Tracks and playlists are stored in Hive cache  
+3. User loses connection → app loads cached playlists  
+4. User continues browsing offline  
+5. Connection restored → cached data syncs silently in the background  
+
+---
+
+## 7. Why This Design
+
+We adopted eventual consistency instead of strict consistency because:
+- Music data can tolerate small sync delays  
+- User experience continuity is prioritized  
+- Offline-first ensures usability anytime  
+- Async + isolates keep navigation and playback lag-free  
+
+---
+
+## 8. Summary
+
+This architecture ensures seamless performance, resilience under poor connectivity, and efficient background data processing — core to MelodyMuse’s smooth user experience.
