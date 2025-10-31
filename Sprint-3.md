@@ -250,3 +250,8 @@ We adopted eventual consistency instead of strict consistency because:
 ## 8. Summary
 
 This architecture ensures seamless performance, resilience under poor connectivity, and efficient background data processing — core to MelodyMuse’s smooth user experience.
+
+---
+## Ethics Video
+
+- **Ethics video:** [Link to the video]()
