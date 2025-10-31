@@ -42,6 +42,8 @@ The app anticipates and manages the following **realistic network scenarios**:
 // Example: Stream-based progress during playlist generation
 _progressController.add(completed / futures.length);
 
+```
+
 # 🟡 Slow / Intermittent Network
 
 Uses `Future` and `Future.withTimeout()` to prevent indefinite waiting.
@@ -60,6 +62,8 @@ try {
   // Retry or fallback to cache
 }
 
+```
+
 ## 🔴 Offline Mode
 
 When connectivity is lost, the app automatically falls back to **cached data** stored locally using the **Hive** key-value database.
@@ -77,6 +81,7 @@ if (cached.isNotEmpty) {
   // Display cached playlists
   return cached.map((json) => Track.fromJson(json)).toList();
 }
+```
 
 # 🟢 Reconnection Scenario – Eventual Connectivity Design
 
@@ -102,6 +107,7 @@ if (isOnline) {
   await syncCachedDataWithServer();
   await sendPendingAnalyticsLogs();
 }
+```
 
 ## 🧠 Explanation
 
@@ -148,4 +154,5 @@ A lightweight, key-value configuration system used for storing simple user data 
 ```dart
 final prefs = await SharedPreferences.getInstance();
 prefs.setString('last_genre', 'lofi');
+```
 
