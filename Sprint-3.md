@@ -109,16 +109,6 @@ While offline, the user’s medals, goals, and progress are safely stored in loc
 | Hive | Persistent cache for medal icons and metadata | settings / trackCache boxes |
 | SQLite | Structured user data and goal tracking | local_db (user_profile) |
 
-### Hierarchy
-Achievements Storage
-├─ SharedPreferences
-│ ├─ cached_achievements → medals earned offline
-│ └─ cached_goals → progress toward goals
-├─ Hive
-│ └─ settings → badge visuals and properties
-└─ SQLite
-└─ user_profile → structured user information
-
 ### Why This Design?
 - Enables **instant offline display** of earned medals.  
 - Protects progress against data loss during app restarts.  
