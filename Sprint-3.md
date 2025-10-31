@@ -1,6 +1,182 @@
+# Sprint 3 – App Implementation and Definition
+---
+
 ## Ethics Video
 
 - **Ethics video:** [Link to the video]()
+
+---
+
+## 1. Features list
+
+### List of Implemented Features (IF) – Emotional Music App
+
+1. **Login & Registration**  
+   - Users can securely log in or register to the app using authentication features. Authentication flows are fully functional.
+
+2. **Emotion Selection – Current Mood**  
+   - Users select their current emotions using interactive knobs and a slider. Multiple emotions can be selected simultaneously, and the input accurately records user mood.  
+
+3. **Emotion Selection – Desired Mood**  
+   - Users select the mood they want to achieve using the Constellation Emotion Selector. Selecting multiple constellations can combine emotions to generate a new one.  
+
+4. **Mood-to-Music Engine**  
+   - Generates playlists that guide users from their current mood to their desired mood. The playlist adapts dynamically based on selected genre.  
+
+5. **Planetary Genre Navigation**  
+   - Users choose music genres by exploring planets representing each genre. The visual style and ambient sounds reflect the selected genre.  
+
+6. **Vinyl Nebula Library**  
+   - Users browse a floating collection of vinyl records to select tracks or albums. Search functionality is implemented and works correctly.  
+
+7. **Longbook – Audio & Text Notes**  
+   - Users can record voice notes and add text notes associated with their emotions or playlists. All recording and playback functionality works.    
+
+8. **Context-Based Home Screen**  
+    - Home screen adapts visuals based on time, weather, and location. For example, star colors change dynamically to enhance user experience.  
+
+9. **Playlist Adaptation & Tags**  
+    - Playlists adjust based on selected genres and any relevant tags. The adaptation works and is reflected in the user interface.  
+
+10. **Achievements**  
+    - Users can now earn badges and medals based on their listening milestones, engagement levels, and emotional interactions within the app.  
+
+11. **Artificial Intelligence (AI)**  
+    - Two AI-driven modules have been integrated: one for emotion-based recommendations and another for building adaptive playlists that evolve from each user’s listening history and mood patterns.  
+
+12. **Sign Out Functionality**  
+    - A new option allows users to securely sign out from their accounts, ensuring session privacy and proper authentication flow management.
+
+---
+## 2. Business Questions
+
+## Type 3 – Features Analysis
+
+- **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
+  - **Why Type 3?** This examines the value of the Longbook as a feature, helping decide if it supports retention or needs changes.  
+
+## Type 4 – Benefits from Data
+
+- **Question 1:** What are the geographical patterns of user engagement across different cities and times?  
+  - **Why Type 4?** This uses engagement data to identify regional patterns, opening opportunities for location-based monetization.
+
+
+
+
+---
+## 3. Eventual connectivity
+
+This section focuses on the **Sign Out** feature, ensuring secure and consistent user session management even when connectivity is lost during the logout process.
+
+The app adopts an **eventual consistency model** that guarantees user session termination and data cleanup, even under unstable or delayed network conditions.  
+If a logout request occurs while offline, it is queued locally and executed automatically once the network is restored.
+
+### Overview
+- Logout events are registered locally when the network is unavailable.  
+- The system uses `connectivity_plus` to detect reconnection events.  
+- Cached session flags and tokens are invalidated once synchronization is complete.  
+- Firebase Authentication handles final remote sign-out confirmation.
+
+### Managed Scenarios
+
+| Id | Event Description | System Response | Caching + Retrieval | Storage Type |
+|----|--------------------|------------------|----------------------|---------------|
+| SO-1 | User attempts sign out while offline | Mark session as “pending logout” and clear local credentials | Queue logout → retry on reconnect | SharedPreferences |
+| SO-2 | Connection lost mid-logout | Save token invalidation state locally | Resume process when back online | SharedPreferences |
+| SO-3 | Connectivity restored | Execute pending sign-out on Firebase and clear session | Update Firestore + local cache | Firebase / SharedPreferences |
+
+### Why This Design?
+- Prevents incomplete logout or residual sessions after connection loss.  
+- Maintains user privacy by locally invalidating credentials immediately.  
+- Guarantees eventual synchronization with Firebase Authentication.
+
+
+
+
+--
+## 4. Local storage
+
+This section details how the **Achievements (Medals)** feature uses a layered storage model to maintain persistence, fast loading, and data reliability.
+
+Local storage allows the medals screen to display progress instantly, even without internet access.  
+While offline, the user’s medals, goals, and progress are safely stored in local databases until they are synchronized.
+
+### Storage Layers
+
+| Layer | Purpose | Technology |
+|--------|----------|-------------|
+| SharedPreferences | Temporary medal unlocks and goal progress | cached_achievements / cached_goals |
+| Hive | Persistent cache for medal icons and metadata | settings / trackCache boxes |
+| SQLite | Structured user data and goal tracking | local_db (user_profile) |
+
+### Hierarchy
+Achievements Storage
+├─ SharedPreferences
+│ ├─ cached_achievements → medals earned offline
+│ └─ cached_goals → progress toward goals
+├─ Hive
+│ └─ settings → badge visuals and properties
+└─ SQLite
+└─ user_profile → structured user information
+
+### Why This Design?
+- Enables **instant offline display** of earned medals.  
+- Protects progress against data loss during app restarts.  
+- Optimizes data access by separating temporary and persistent layers.
+
+
+
+
+
+
+--
+## 5. Multi-threading
+
+This section explains how **Ares AI** uses concurrency to deliver real-time intelligent recommendations and playlist generation without impacting app performance.
+
+Both the **AresRecommendationScreen** and **AresPlaylistGeneratorService** leverage Flutter’s asynchronous tools (`Isolates`, `StreamControllers`, and `Futures`) to manage heavy computations and API calls efficiently.
+
+### Core Design
+- `AresPlaylistGeneratorService` runs playlist construction in background isolates using `compute()`.  
+- `AresRecommendationScreen` uses `StreamControllers` to deliver live progress and smooth UI updates.  
+- `async/await` ensures deterministic async flow and error handling.
+
+### Why This Design?
+- Prevents UI freezing during playlist generation and Ares AI data fusion.  
+- Keeps the recommendation interface responsive under variable latency.  
+- Enables real-time progress feedback and adaptive recommendation building.
+
+
+
+--
+## 6. Caching 
+
+This section explains how the **Achievements (Medals)** feature uses caching to ensure fast data access and consistent offline performance.
+
+When a medal is unlocked, it is immediately cached locally for display.  
+Medal icons, descriptions, and goal metadata are preloaded and stored persistently to guarantee that the Achievements screen loads even when offline.
+
+### Caching Strategy
+
+| Data | Cache Layer | Purpose |
+|-------|--------------|----------|
+| Earned medals | SharedPreferences | Temporary offline storage until sync |
+| Badge icons and metadata | Hive | Persistent visual cache |
+| Goal progress | SQLite | Persistent progress recovery |
+
+### Behavior
+1. The app caches new medals locally as they are earned.  
+2. If offline, medals remain visible and are queued for sync.  
+3. Upon reconnection, cached medals are uploaded to Firestore, and the local queue is cleared.
+
+### Why This Design?
+- Guarantees continuous access to medals and progress.  
+- Reduces latency by loading from cache first.  
+- Reinforces motivation by maintaining visual feedback offline.
+
+
+
+
 
 ---
 
