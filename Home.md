@@ -13,3 +13,5 @@ Welcome to the G22-WIKI!
 ### [Micro Sprint 7](https://github.com/Jd-briceno/G22-WIKI/wiki/Micro-Sprint-7)
 
 # [Sprint 2](https://github.com/Jd-briceno/G22-WIKI/wiki/Sprint-2)
+
+# [Sprint 3](https://github.com/Jd-briceno/G22-WIKI/wiki/Sprint-3)
