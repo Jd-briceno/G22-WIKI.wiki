@@ -262,7 +262,7 @@ This design ensures a **smooth, transparent recovery** from offline periods, mai
 
 ---
 
-## 🔄 Synchronization Workflow
+## Synchronization Workflow
 
 Once the device detects an active internet connection:
 
@@ -281,13 +281,13 @@ if (isOnline) {
 }
 ```
 
-## 🧠 Explanation
+## Explanation
 
 - **syncCachedDataWithServer()** handles the replay of stored network calls, ensuring the client-side cache matches the server state.
 
 - **sendPendingAnalyticsLogs()** flushes any locally queued events to Firebase, preserving data integrity for analytics pipelines.
 
-# ⚙️ 4. Connectivity Strategies Summary
+# 4. Connectivity Strategies Summary
 
 The following table summarizes the **core design strategies** implemented in **MelodyMuse** to ensure seamless performance under variable connectivity conditions and to maintain **eventual consistency** across app states.
 
@@ -304,7 +304,7 @@ These combined strategies enable **eventual consistency**, ensuring the system *
 
 ---
 
-# 💾 5. Local Storage Strategies
+# 5. Local Storage Strategies
 
 MelodyMuse adopts a **multi-tiered local persistence model**, providing flexibility, speed, and scalability. This design ensures that every layer of storage — from quick access to relational data — is handled by the most appropriate technology.
 
@@ -319,7 +319,7 @@ This structure ensures **different data types** (structured, unstructured, or tr
 
 ---
 
-### 🧩 Example: Shared Preferences Usage
+### Example: Shared Preferences Usage
 
 A lightweight, key-value configuration system used for storing simple user data such as preferences, theme, or last accessed playlist.
 
@@ -329,7 +329,7 @@ prefs.setString('last_genre', 'lofi');
 ```
 ---
 
-# 🧩 Multithreading and Caching Strategies
+# Multithreading and Caching Strategies
 
 ## 1. Overview
 
