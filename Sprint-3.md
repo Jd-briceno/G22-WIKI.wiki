@@ -149,6 +149,12 @@ Both the **AresRecommendationScreen** and **AresPlaylistGeneratorService** lever
 
 
 
+In Kotlin, we’ll apply structured concurrency to keep background work predictable and lifecycle-aware.
+
+a) Image Analysis (StellarEmotionsViewModel): Launch image processing on Dispatchers.Default due to being a potentionally slow process. Use withTimeoutOrNull for long tasks. Avoids ANRs/OOM, stable performance, cancelable work.
+b) Parallel Queries (LibraryViewModel): Launch searches with async inside coroutineScope/supervisorScope. Handle each failure individually and set short timeouts with local fallbacks. Use a Semaphore or limited pool to control concurrent API calls. Faster results, robust against partial errors.
+c) Firebase / Constellations (ConstellationsViewModel): Wrap Firebase callbacks with suspendCancellableCoroutine. Emit cached data first, then fetch updates on IO (flowOn(IO)). Run timestamp parsing on Default and limit concurrency for large datasets. Responsive UI, efficient background work, fewer reads.
+
 --
 ## 6. Caching 
 
@@ -231,7 +237,7 @@ _progressController.add(completed / futures.length);
 
 Uses `Future` and `Future.withTimeout()` to prevent indefinite waiting.
 
-Handles partial results gracefully — users see partial playlists as tracks load.
+Handles partial results gracefully, users see partial playlists as tracks load.
 
 Employs retry logic with exponential backoff for failed API calls.
 
@@ -317,7 +323,7 @@ These combined strategies enable **eventual consistency**, ensuring the system *
 
 # 5. Local Storage Strategies
 
-MelodyMuse adopts a **multi-tiered local persistence model**, providing flexibility, speed, and scalability. This design ensures that every layer of storage — from quick access to relational data — is handled by the most appropriate technology.
+Adopts a **multi-tiered local persistence model**, providing flexibility, speed, and scalability. This design ensures that every layer of storage, from quick access to relational data, is handled by the most appropriate technology.
 
 | **Type** | **Usage** | **Technology** |
 |-----------|------------|----------------|
@@ -344,7 +350,7 @@ prefs.setString('last_genre', 'lofi');
 
 ## 1. Overview
 
-MelodyMuse is a Flutter-based music discovery app that maintains smooth performance under variable network conditions.  
+Our app is a music discovery app that needs to maintain smooth performance under variable network conditions.  
 It leverages isolates, StreamControllers, and asynchronous operations to keep the UI responsive even when the network is unstable.
 
 We implemented a multi-layer concurrency and caching strategy combining:
@@ -432,4 +438,4 @@ We adopted eventual consistency instead of strict consistency because:
 
 ## 8. Summary
 
-This architecture ensures seamless performance, resilience under poor connectivity, and efficient background data processing — core to MelodyMuse’s smooth user experience.
+This architecture ensures seamless performance, resilience under poor connectivity, and efficient background data processing, core to smooth user experience.
