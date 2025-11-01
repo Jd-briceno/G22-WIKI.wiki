@@ -63,6 +63,9 @@
 - **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
   - **Why Type 3?** This examines the value of the Longbook as a feature, helping decide if it supports retention or needs changes.  
 
+- **Question 2:** How often do users register current emotions with each type of selector?  
+  - **Why Type 3?** With the introduction of emotion detection using the camera, it becomes even more valuable to identify users' usage pattern. This could help identify useful patterns like for example users not finding certain selectors valuable or convenient, or using certain types of selectors more than others depending on their mood/energy/time of the day, etc. This way, we can make strategic decisions regarding these features.
+
 ## Type 4 – Benefits from Data
 
 - **Question 1:** What are the geographical patterns of user engagement across different cities and times?  
