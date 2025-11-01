@@ -170,7 +170,7 @@ Medal icons, descriptions, and goal metadata are preloaded and stored persistent
 
 ---
 
-# 🎯 Design Solutions with Eventual Connectivity Strategies
+# Design Solutions with Eventual Connectivity Strategies
 
 ## 1. Overview
 
