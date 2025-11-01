@@ -216,7 +216,7 @@ _progressController.add(completed / futures.length);
 
 ```
 
-# 🟡 Slow / Intermittent Network
+### 🟡 Slow / Intermittent Network
 
 Uses `Future` and `Future.withTimeout()` to prevent indefinite waiting.
 
@@ -236,7 +236,7 @@ try {
 
 ```
 
-## 🔴 Offline Mode
+### 🔴 Offline Mode
 
 When connectivity is lost, the app automatically falls back to **cached data** stored locally using the **Hive** key-value database.
 
@@ -255,7 +255,7 @@ if (cached.isNotEmpty) {
 }
 ```
 
-# 🟢 Reconnection Scenario – Eventual Connectivity Design
+### 🟢 Reconnection Scenario – Eventual Connectivity Design
 
 When the app regains connectivity, **all deferred and locally cached actions are synchronized** to restore full consistency between the local state and the remote services (Ares AI, Spotify API, Firebase, etc.).  
 This design ensures a **smooth, transparent recovery** from offline periods, maintaining user trust and application reliability.
