@@ -147,7 +147,7 @@ Both the **AresRecommendationScreen** and **AresPlaylistGeneratorService** lever
 - Keeps the recommendation interface responsive under variable latency.  
 - Enables real-time progress feedback and adaptive recommendation building.
 
-
+--
 
 In Kotlin, we’ll apply structured concurrency to keep background work predictable and lifecycle-aware.
 
@@ -155,7 +155,7 @@ a) Image Analysis (StellarEmotionsViewModel): Launch image processing on Dispatc
 b) Parallel Queries (LibraryViewModel): Launch searches with async inside coroutineScope/supervisorScope. Handle each failure individually and set short timeouts with local fallbacks. Use a Semaphore or limited pool to control concurrent API calls. Faster results, robust against partial errors.
 c) Firebase / Constellations (ConstellationsViewModel): Wrap Firebase callbacks with suspendCancellableCoroutine. Emit cached data first, then fetch updates on IO (flowOn(IO)). Run timestamp parsing on Default and limit concurrency for large datasets. Responsive UI, efficient background work, fewer reads.
 
---
+
 ## 6. Caching 
 
 This section explains how the **Achievements (Medals)** feature uses caching to ensure fast data access and consistent offline performance.
