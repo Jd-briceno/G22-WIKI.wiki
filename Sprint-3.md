@@ -50,6 +50,11 @@
 ---
 ## 2. Business Questions
 
+## Type 2 – Direct User Experience Improvement  
+
+- **Question 1:** Which interests are most frequently selected by new users during onboarding?  
+  - **Why Type 2?** This focuses on improving the user experience by identifying which moods or contexts (e.g., “Workout”, “Relax”, “Study”) users select most often. These insights help refine onboarding defaults and personalize the recommendation flow, enhancing engagement and satisfaction rather than performance or monetization.
+
 ## Type 3 – Features Analysis
 
 - **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?  
