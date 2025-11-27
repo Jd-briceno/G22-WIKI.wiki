@@ -15,3 +15,5 @@ Welcome to the G22-WIKI!
 # [Sprint 2](https://github.com/Jd-briceno/G22-WIKI/wiki/Sprint-2)
 
 # [Sprint 3](https://github.com/Jd-briceno/G22-WIKI/wiki/Sprint-3)
+
+# [Sprint 4](https://github.com/Jd-briceno/G22-WIKI/wiki/Sprint-4)
