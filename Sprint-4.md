@@ -84,7 +84,9 @@ It delivers a unique emotional-wellness experience for users and provides a stro
 
 micro optimizations
 
-<img width="2046" height="202" alt="image" src="https://github.com/user-attachments/assets/d38a0839-c71e-457f-9965-bf5ab2ca6a08" />
+Flutter DevTools
+Before
+<img width="1202" height="195" alt="image" src="https://github.com/user-attachments/assets/d5baa9ae-2fdb-4b31-86ab-64b69b0b262e" />
 
 
 ---
