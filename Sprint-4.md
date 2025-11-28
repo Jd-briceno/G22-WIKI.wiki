@@ -207,7 +207,7 @@ All changes were validated using Flutter DevTools before and after the implement
 <img width="1104" height="156" alt="image" src="https://github.com/user-attachments/assets/3100c67a-6b35-4999-bfef-9020f2579eb8" />
 <img width="683" height="511" alt="image" src="https://github.com/user-attachments/assets/13e9e863-0827-4d2c-a25f-0839207e2d5c" />
 
-
+Figure 4 and 5. Profiling of PlaylistScreen after micro-optimizations, showing more stable frame work and smoother interaction.
 
 ---
 
