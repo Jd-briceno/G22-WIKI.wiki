@@ -86,7 +86,7 @@ micro optimizations
 
 Flutter DevTools
 Before
-<img width="1202" height="195" alt="image" src="https://github.com/user-attachments/assets/d5baa9ae-2fdb-4b31-86ab-64b69b0b262e" />
+<img width="1002" height="195" alt="image" src="https://github.com/user-attachments/assets/d5baa9ae-2fdb-4b31-86ab-64b69b0b262e" />
 
 
 ---
