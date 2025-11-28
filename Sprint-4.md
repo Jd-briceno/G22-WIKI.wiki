@@ -82,14 +82,14 @@ It delivers a unique emotional-wellness experience for users and provides a stro
 
 ---
 
-micro optimizations
+## Micro optimizations
 
 > **Note:**  
-> Images takes around 3~5 seconds to render in good quality. 
+> Images takes around 3~5 seconds to render in good quality. If zoomed can be watch good
 
 
 Flutter DevTools
-Before
+### Before
 
 <img width="1002" height="195" alt="image" src="https://github.com/user-attachments/assets/d5baa9ae-2fdb-4b31-86ab-64b69b0b262e" />
 <img width="930" height="757" alt="image" src="https://github.com/user-attachments/assets/57ef91ea-226d-4b77-90e5-c8c5516a2679" />
@@ -97,6 +97,114 @@ Before
 <img width="2560" height="500" alt="image" src="https://github.com/user-attachments/assets/711a0076-d8c6-4221-9a49-f3d47f2e940d" />
 
 
+Figure 1, 2 and 3. Baseline profiling of PlaylistScreen before micro-optimizations (Flutter DevTools – Timeline Events).
+
+### Changes
+
+
+## Micro-optimizations and Performance Profiling (PlaylistScreen)
+
+To address the requirement of designing, implementing and justifying micro-optimizations, we focused on the `PlaylistScreen`, the view that shows the generated playlist, total duration, user feedback stars and the full track list. This screen is a good candidate for optimization because it combines data loading, a long list of tracks and several UI widgets.
+
+We followed the required workflow: **profiling → optimization → profiling again**.
+
+### 1. Baseline profiling (before optimization)
+
+We ran the app in **profile mode** (`flutter run --profile`) and used **Flutter DevTools → Performance → Timeline Events** while:
+
+- Navigating to the `PlaylistScreen`.
+- Scrolling through the track list.
+- Interacting with the rating stars and action buttons.
+
+In the baseline capture (Figure 1) we observed:
+
+- Long stretches of work in the `Frame` / `Frame Request Pending` lanes.
+- Noticeable activity when building the full playlist UI and handling image loading.
+- Dense blocks of events when entering the screen and scrolling through the list.
+
+These patterns indicated that the screen was doing more work than necessary on some frames.
+
+### 2. Implemented micro-optimizations in `PlaylistScreen`
+
+We applied a set of small, local optimizations:
+
+- **Keep screen alive between navigations**
+
+  ```dart
+  class _PlaylistScreenState extends State<PlaylistScreen>
+      with SingleTickerProviderStateMixin, AutomaticKeepAliveClientMixin {
+
+    @override
+    bool get wantKeepAlive => true;
+
+    @override
+    Widget build(BuildContext context) {
+      super.build(context);
+      ...
+    }
+  }
+
+
+This avoids rebuilding the entire PlaylistScreen from scratch every time the user navigates away and comes back, reducing redundant layout and build work.
+     •	Reusable text styles (less object churn on rebuilds)
+
+
+
+static const TextStyle _descriptionTextStyle = TextStyle(
+  fontSize: 16,
+  color: Colors.white70,
+);
+
+static const TextStyle _questionTextStyle = TextStyle(
+  color: Colors.white,
+  fontSize: 16,
+);
+
+static const TextStyle _durationTextStyle = TextStyle(
+  fontSize: 14,
+  fontStyle: FontStyle.italic,
+  color: Colors.greenAccent,
+);
+
+
+These styles are reused in the description, feedback question and total duration text instead of creating new TextStyle objects inside build(). This reduces small but frequent allocations on every rebuild.
+
+     •	Smoother list rendering with ListView.builder and cacheExtent
+
+
+ListView.builder(
+  shrinkWrap: true,
+  physics: const NeverScrollableScrollPhysics(),
+  cacheExtent: 600,
+  itemCount: tracks.length,
+  ...
+);
+
+By increasing cacheExtent we pre-cache items just outside the visible area, making the scroll through the track list smoother and reducing hitches when more tracks appear.
+
+These changes are minimal from a code-maintenance point of view, but they directly target common Flutter performance bottlenecks on list-heavy screens.
+
+3. Profiling after optimization
+
+We ran the app again in profile mode and repeated exactly the same interaction flow on PlaylistScreen, capturing a new timeline (Figure 2).
+
+In the post-optimization capture we observed:
+	•	More even frame times and fewer long stretches of Frame Request Pending.
+	•	Shorter bursts of work when entering the playlist and scrolling.
+	•	Subjectively smoother scrolling and interaction when rating the playlist and exploring the tracks.
+
+4. Justification
+
+The micro-optimizations on PlaylistScreen:
+	•	Reduce unnecessary rebuilds when returning to the screen.
+	•	Lower per-frame allocation overhead by reusing text styles.
+	•	Improve perceived smoothness when scrolling the track list.
+
+All changes were validated using Flutter DevTools before and after the implementation, satisfying the course requirement of “evaluate → optimize → re-evaluate” while keeping the codebase readable and easy to extend.
+
+
+<img width="1104" height="156" alt="image" src="https://github.com/user-attachments/assets/3100c67a-6b35-4999-bfef-9020f2579eb8" />
+<img width="683" height="511" alt="image" src="https://github.com/user-attachments/assets/13e9e863-0827-4d2c-a25f-0839207e2d5c" />
 
 
 
