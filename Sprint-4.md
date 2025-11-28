@@ -84,8 +84,13 @@ It delivers a unique emotional-wellness experience for users and provides a stro
 
 micro optimizations
 
+> **Note:**  
+> Images takes around 2~3 seconds to render in good quality. 
+
+
 Flutter DevTools
 Before
+
 <img width="1002" height="195" alt="image" src="https://github.com/user-attachments/assets/d5baa9ae-2fdb-4b31-86ab-64b69b0b262e" />
 
 
