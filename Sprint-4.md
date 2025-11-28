@@ -3,7 +3,7 @@
 
 ## Ethics Video
 
-- **Ethics video:** [Link to the video]()
+- **Ethics video:** [Link to the video](https://www.youtube.com/watch?v=0glUb6Ln-3I)
 
 ---
 
