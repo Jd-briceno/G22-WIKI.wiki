@@ -149,7 +149,7 @@ This avoids rebuilding the entire PlaylistScreen from scratch every time the use
      •	Reusable text styles (less object churn on rebuilds)
 
 
-
+```
 static const TextStyle _descriptionTextStyle = TextStyle(
   fontSize: 16,
   color: Colors.white70,
