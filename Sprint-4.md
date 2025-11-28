@@ -146,7 +146,7 @@ We applied a set of small, local optimizations:
 
 
 This avoids rebuilding the entire PlaylistScreen from scratch every time the user navigates away and comes back, reducing redundant layout and build work.
-     •	Reusable text styles (less object churn on rebuilds)
+ - Reusable text styles (less object churn on rebuilds)
 
 
 ```
@@ -169,7 +169,7 @@ static const TextStyle _durationTextStyle = TextStyle(
 
 These styles are reused in the description, feedback question and total duration text instead of creating new TextStyle objects inside build(). This reduces small but frequent allocations on every rebuild.
 
-     •	Smoother list rendering with ListView.builder and cacheExtent
+- Smoother list rendering with ListView.builder and cacheExtent
 
 ```
 ListView.builder(
