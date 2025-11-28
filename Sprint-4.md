@@ -102,7 +102,7 @@ Figure 1, 2 and 3. Baseline profiling of PlaylistScreen before micro-optimizatio
 ### Changes
 
 
-## Micro-optimizations and Performance Profiling (PlaylistScreen)
+## Micro-optimizations and Performance Profiling
 
 To address the requirement of designing, implementing and justifying micro-optimizations, we focused on the `PlaylistScreen`, the view that shows the generated playlist, total duration, user feedback stars and the full track list. This screen is a good candidate for optimization because it combines data loading, a long list of tracks and several UI widgets.
 
