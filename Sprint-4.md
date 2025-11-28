@@ -138,7 +138,7 @@ class _PlaylistScreenState extends State<PlaylistScreen>
     ...
   }
 }
-
+```
 
 - Prevents full-screen rebuild when navigating away and back.
 - Reduces redundant layout and build work.
