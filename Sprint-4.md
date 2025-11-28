@@ -143,7 +143,7 @@ class _PlaylistScreenState extends State<PlaylistScreen>
 - Prevents full-screen rebuild when navigating away and back.
 - Reduces redundant layout and build work.
 
-⸻
+---
 
 3.2 Reusable Text Styles (Reduced Object Creation)
 
@@ -168,7 +168,7 @@ static const TextStyle _durationTextStyle = TextStyle(
 - Eliminates repetitive creation of new TextStyle objects inside build().
 - Minimizes per-frame allocations and pressure on the garbage collector.
 
-⸻
+---
 
 3.3 Improved List Rendering with ListView.builder and cacheExtent
 
@@ -185,7 +185,7 @@ ListView.builder(
 - Preloads items near the viewport to reduce scroll jank.
 - Provides smoother scrolling when browsing the track list.
 
-⸻
+---
 
 4. Profiling After Optimization
 
@@ -201,7 +201,7 @@ Observed improvements
 - Shorter bursts of work when entering the playlist and scrolling.
 - Subjectively smoother scrolling and interaction when rating the playlist and exploring tracks.
 
-⸻
+---
 
 ## 5. Before vs After Comparison
 
