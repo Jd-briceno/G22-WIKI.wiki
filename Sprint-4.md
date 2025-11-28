@@ -94,7 +94,7 @@ Before
 <img width="1002" height="195" alt="image" src="https://github.com/user-attachments/assets/d5baa9ae-2fdb-4b31-86ab-64b69b0b262e" />
 <img width="930" height="757" alt="image" src="https://github.com/user-attachments/assets/57ef91ea-226d-4b77-90e5-c8c5516a2679" />
 
-<img width="2560" height="1200" alt="image" src="https://github.com/user-attachments/assets/711a0076-d8c6-4221-9a49-f3d47f2e940d" />
+<img width="2560" height="500" alt="image" src="https://github.com/user-attachments/assets/711a0076-d8c6-4221-9a49-f3d47f2e940d" />
 
 
 
