@@ -85,7 +85,7 @@ It delivers a unique emotional-wellness experience for users and provides a stro
 ## Micro optimizations
 
 > **Note:**  
-> Images takes around 3~5 seconds to render in good quality. If zoomed can be watch good
+> Images takes around 3~5 seconds to render in good quality. If you zoomed can see it clearly.
 
 
 Flutter DevTools
