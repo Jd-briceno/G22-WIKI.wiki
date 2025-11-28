@@ -165,13 +165,13 @@ static const TextStyle _durationTextStyle = TextStyle(
   fontStyle: FontStyle.italic,
   color: Colors.greenAccent,
 );
-
+```
 
 These styles are reused in the description, feedback question and total duration text instead of creating new TextStyle objects inside build(). This reduces small but frequent allocations on every rebuild.
 
      •	Smoother list rendering with ListView.builder and cacheExtent
 
-
+```
 ListView.builder(
   shrinkWrap: true,
   physics: const NeverScrollableScrollPhysics(),
@@ -179,6 +179,7 @@ ListView.builder(
   itemCount: tracks.length,
   ...
 );
+```
 
 By increasing cacheExtent we pre-cache items just outside the visible area, making the scroll through the track list smoother and reducing hitches when more tracks appear.
 
