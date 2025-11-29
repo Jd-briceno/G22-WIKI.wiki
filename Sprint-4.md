@@ -386,8 +386,8 @@ This ensures consistent performance improvements across all Spotify API interact
 After applying the optimizations, we ran the app again in **profile mode** and repeated the same interaction sequence with the Ares feature (AI-powered music recommendations).
 
 ### Android Profiler – CPU Profiling (Tracing)
+<img width="1303" height="789" alt="CPU hotspots despues" src="https://github.com/user-attachments/assets/58b99961-b856-4c82-8a1d-ba1d4d6cf111" />
 
-![Post-Optimization Profiling](INSERT_IMAGE_URL_2_HERE)
 
 **Figure 2.** Post-optimization profiling of `SpotifyService.searchTracks()`, showing significant performance improvements.
 
