@@ -560,5 +560,3 @@ This guarantees a robust offline-first user experience.
 | **Local Storage** | Hive DB, preferences, track serialization | ✔ Fully implemented |
 | **Multithreading** | Futures, handlers, async/await, streams, isolates | ✔ Full score |
 | **Caching** | Hive playlist caching, track caching, image caching | ✔ Fully implemented |
-
----
