@@ -289,8 +289,18 @@ This ensures the codebase remains efficient, maintainable, and aligned with the 
 11. **Artificial Intelligence (AI)**  
     - Two AI-driven modules have been integrated: one for emotion-based recommendations and another for building adaptive playlists that evolve from each user’s listening history and mood patterns.  
 
-13. **New functionality**  
-    - Description.
+12. **Music from Mood Input**  
+    - Write how you feel or want to feel, and Ares will generate a playlist that matches your emotional state using AI-powered curation.
+
+13. **3 Playlists from Ares**
+    - Ares creates three distinct playlists—Rebirth Mix, Reflection Mix, and Energy Surge—based on the last three sessions' songs and emotions.
+
+14. **Emotional Timeline**
+    - Presents an AI-generated overview of your weekly sessions, highlighting the emotional trends and shifts in your listening journey.
+
+15. **Mood Echo**
+    - Uses the music and emotions from your last session to generate insightful reflections and context-aware recommendations powered by AI.
+
 
 ---
 
