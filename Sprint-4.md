@@ -1,13 +1,13 @@
-# Sprint 3 – App Implementation and Definition
+# Sprint 4 – App Implementation and Definition
 ---
 
-## Ethics Video
+# Ethics Video
 
 - **Ethics video:** [Link to the video](https://www.youtube.com/watch?v=0glUb6Ln-3I)
 
 ---
 
-## Value Proposition
+# Value Proposition
 
 Our application delivers a unique experience by combining **emotional self-management, personalized music recommendations, and data-driven insights**. This value proposition is grounded in our implemented features, business questions, revenue strategy, and collected data. Together, these elements differentiate our app from traditional music players and position it as an emotional wellness companion.
 
@@ -239,7 +239,7 @@ This ensures the codebase remains efficient, maintainable, and aligned with the 
 
 ---
 
-## 1. Features list
+# 1. Features list
 
 ### List of Implemented Features Sprint 2 – Emotional Music App
 
@@ -294,7 +294,7 @@ This ensures the codebase remains efficient, maintainable, and aligned with the 
 
 ---
 
-## 2. Business Questions
+# 2. Business Questions
 
 ## Type 1 – App’s Telemetry  
 
@@ -326,10 +326,10 @@ This ensures the codebase remains efficient, maintainable, and aligned with the 
 
 ---
 
-## 3. Strategies
+# 3. Strategies
 
 
-# 1. Eventual Connectivity Strategy (EvC)
+## 1. Eventual Connectivity Strategy (EvC)
 
 Our eventual connectivity strategy ensures OrbitSounds continues functioning smoothly even when the device loses internet temporarily.
 
@@ -372,7 +372,7 @@ This fully satisfies the **Eventual Connectivity** requirement.
 
 ---
 
-# 2. Local Storage Strategy
+## 2. Local Storage Strategy
 
 OrbitSounds uses multiple layers of local storage to support offline mode and improve performance.
 
@@ -428,7 +428,7 @@ Benefits:
 
 ---
 
-# 3. Multi-Threading / Async Strategy
+## 3. Multi-Threading / Async Strategy
 
 OrbitSounds implements **every async strategy required by the rubric**, ensuring maximum performance.
 
@@ -493,7 +493,7 @@ The app implements:
 
 ---
 
-# 4. Caching Strategy
+## 4. Caching Strategy
 
 OrbitSounds uses several caching layers to support offline experience and fast UI rendering.
 
@@ -542,7 +542,7 @@ This guarantees a robust offline-first user experience.
 
 ---
 
-# Summary Table
+## Summary Table
 
 | Area | Strategy | Status |
 |------|----------|--------|
