@@ -296,27 +296,33 @@ This ensures the codebase remains efficient, maintainable, and aligned with the 
 
 ## 2. Business Questions
 
-Type 1 – App’s Telemetry
-Question 1: What is the average time users spend per session listening to music in the app?
-Question 2: How often does the app accomplish its goal of loading playlists within 6 seconds after a mood input?
+## Type 1 – App’s Telemetry  
 
-Type 2 – Direct User Experience Improvement
-Question 1: How accurately do users perceive the emotion-based playlist recommendations reflect their current mood?
-Question 3: How many users complete mood selection in under 5 seconds?
-Question 4: What fraction of users complete a user‑initiated playlist creation (or mood‑based playlist) at least once within their first 30 days?
+- **Question 1:** What is the average time users spend per session listening to music in the app?
+- **Question 2:** How often does the app accomplish its goal of loading playlists within 6 seconds after a mood input?
 
-Type 3 – Features Analysis
-Question 1: What percentage of users engage with the Longbook at least once per week during their first month of usage?
-Question 2: What proportion of playback sessions are initiated via manual emotional input versus AI-assisted recommendations?
-Question 3: Which newly launched user-facing features (e.g., ARES recommendations, Longbook journaling, Achievements, Playlist Library) show the highest user engagement or retention within the first 30 days post-release?
-Question 4: What percentage of users evolve into AI-personalized listeners—preferring Ares-generated playlists shaped by their mood, likes, and listening patterns—after 30 days of app usage?
+## Type 2 – Direct User Experience Improvement  
 
-Type 4 – Benefits from Data
-Question 1: What are the geographical patterns of user engagement across different countries and times?
+- **Question 1:** Which interests are most frequently selected by new users during onboarding?  
+- **Question 2:** How many users complete mood selection in under 5 seconds?
+- **Question 3:** What fraction of users complete a user‑initiated playlist creation (or mood‑based playlist) at least once within their first 30 days?
 
-Type 5 – Mixed / Strategic Insight
-Question 1: What user behaviours or feature combinations most strongly predict long‑term retention across the app, and how can we use those insights to design targeted onboarding or re‑engagement flows?
-Question 2: How can aggregated emotional and behavioral data from users be leveraged to identify emerging content trends and create monetization opportunities through partnerships with artists, music labels, or lifestyle brands?
+## Type 3 – Features Analysis 
+
+- **Question 1:** What percentage of users engage with the Longbook at least once per week during their first month of usage?
+- **Question 2:** What proportion of playback sessions are initiated via manual emotional input versus AI-assisted recommendations?
+- **Question 3:** Which newly launched user-facing features (e.g., ARES recommendations, Longbook journaling, Achievements, Playlist Library) show the highest user engagement or retention within the first 30 days post-release?
+- **Question 4:** What percentage of users evolve into AI-personalized listeners—preferring Ares-generated playlists shaped by their mood, likes, and listening patterns—after 30 days of app usage?
+
+## Type 4 – Benefits from Data
+
+- **Question 1:** What are the geographical patterns of user engagement across different countries and times? 
+
+
+## Type 5 – Mixed / Strategic Insight
+
+- **Question 1:** What user behaviours or feature combinations most strongly predict long‑term retention across the app, and how can we use those insights to design targeted onboarding or re‑engagement flows?
+- **Question 2:** How can aggregated emotional and behavioral data from users be leveraged to identify emerging content trends and create monetization opportunities through partnerships with artists, music labels, or lifestyle brands?
 
 ---
 
